@@ -5,6 +5,13 @@ on:
     - cron: '0 */4 * * *'  # Runs every 4 hours
   workflow_dispatch:         # Also allows manual trigger
 
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scrape
+  cancel-in-progress: false
+
 jobs:
   daily-scrape:
     runs-on: ubuntu-latest
@@ -12,10 +19,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -35,4 +42,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git
+          git add articles_*.json historical_articles.json daily_brief.txt
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Auto-update articles and daily brief ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+          git pull --rebase origin main
+          git push origin HEAD:main
