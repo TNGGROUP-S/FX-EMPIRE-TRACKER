@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 04, 2026 — 10:11
+Generated: December 04, 2026 — 20:39
 Articles from: 2026-10-05 to today
 ======================================================================
 
@@ -4013,7 +4013,7 @@ If youâd like to know more about technical analysis and how traders use it,
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: CHRISTOPHER LEWIS
-Articles in last 60 days: 183
+Articles in last 60 days: 189
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold Price Forecast – Gold Continues to Hug Trendline
@@ -8859,9 +8859,175 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 --------------------------------------------------
 
+Title : Weekly Oil Forecast: Brent Nears $90 as WTI Slides Toward $80
+Date  : 2026-12-04
+
+Thecrude oilmarket has spent this week trying to determine whether renewed threats to international shipping and evidence that the U.S. commercial petroleum system is becoming better supplied can be reconciled.
+
+The distinction between commercial stocks and government reserves is especially important because the improvement in readily available inventories has occurred alongside a reduction in the countryâs emergency buffer. TheEIAâs December 2 weekly inventory tablesshow that commercial crude stocks increased by 3.288 million barrels in the week ending November 27, reaching 422.194 million barrels over the same reporting period. Strategic Petroleum Reserve inventories decreased by 3.007 million barrels to 270.458 million. Combined commercial and strategic crude inventories subsequently increased by only 281,000 barrels.
+
+This is a more nuanced picture than the headline commercial inventory build could suggest. Although private-sector inventories provide a useful cushion for refineries, the country has not accumulated an equivalent amount of additional crude overall. The numbers alone do not establish how much of the commercial increase came directly from government releases, but they demonstrate why the two inventory categories need to be considered together.
+
+The location of stockpiles also has a major influence. TheEIAâs regional inventory breakdownshows that Gulf Coast crude stocks increased from 234.68 million to 237.861 million barrels, while Cushing inventories fell from 25.613 million to 25.023 million barrels. The immediate delivery hub for WTI therefore remains somewhat different than the broader national picture.
+
+As reported on Wednesday byReuters, renewed shipping disruptions initially supported the market despite rising domestic stocks. That tension illustrates why a single American inventory statistic does not necessarily explain every move in crude futures.
+
+Going into next week, the issue for WTI is whether refiners and exporters can absorb the additional Gulf Coast supplies. Another commercial build accompanied by declining strategic reserves would indicate that the domestic marketâs apparent improvement needs to be watched very carefully. Conversely, stronger commercial activity without further depletion of emergency inventories would offer more convincing evidence of an overall improving supply position.
+
+It is worth noting that the week for WTI had initially started out positive but has fallen rather precipitously. The $80 level below still offers some psychological and perhaps even structural support, so Iâll be watching that area to see its reaction.
+
+ForBrent, one of the most consequential developments occurred before Mondayâs trading session. At its November 29 meeting,OPEC and its partnersendorsed a capacity assessment as the basis for future production allocations but allowed further discussions through March of next year. The group expects to decide subsequent production requirements at its June 6 meeting, unless conditions justify a meeting sooner.
+
+The significance is that the market does not have a definitive production allocation framework for the subsequent period of time. Traders can form expectations about additional barrels reaching the market next year, but an anticipated increase in supply is not the same thing as a binding production decision.
+
+The uncertainty is particularly relevant given theIEAâs November 13 oil market report, which estimated worldwide oil demand would contract by 2.7 million barrels per day this year before expanding by 2 million barrels per day next year. The agency also estimated a supply recovery of 6.6 million barrels per day next year. These obviously are forecasts and not realized balances, but they give us a framework from which to operate.
+
+Another complication is the physical location of global oil inventories. The same EIA assessment recorded an October increase of 52 million barrels in observed worldwide stocks, even though oil aboard vessels at sea increased by 86 million barrels. The implied reduction elsewhere illustrates how rising aggregate inventories can conceal a deterioration in supplies held on land. Cargoes at sea are not necessarily immediately accessible to refiners.
+
+On Friday morning,Reuters reportedthat preliminary vessel-tracking estimates still place November Gulf loadings above 80% of their pre-war level. That helps explain why shipping threats have not necessarily translated into a sustained scarcity premium. The next week will be all about the distinction between fresh geopolitical headlines and evidence that export volumes are actually deteriorating. A persistent reduction in delivery cargoes could challenge the expectations of ample future supply.
+
+The chart itself showed a break early during the week, but we have since collapsed. At this point, it looks like the Brent market could very well go looking toward the $85 level for support. It is worth noting that we are sitting just above $90, which has a certain amount of psychology attached to it. So that is also an area that Iâd be watching.
+
+--------------------------------------------------
+
+Title : Oil Prices Fall as Brent Nears $90, and WTI Traders Watch $80
+Date  : 2026-12-04
+
+TheWest Texas Intermediatecrude oil market continues to face mounting domestic supply pressure heading into the weekend. The most significant development is not simply that inventories have increased, but that the accumulation has now persisted for 4 consecutive weeks. The Energy Information Administrationâs December 2 inventory data showed commercial crude inventories reaching422,194,000 barrelsfor the week ending November 27, compared with 409,760,000 barrels at the end of October. This represents an accumulation of approximately 12.4 million barrels over 4 weeks.
+
+This consistent accumulation deserves some attention because it suggests that the domestic petroleum balance has become a lot less restrictive than it was earlier this autumn. However, the headline inventory doesnât tell the entire story. The geographical distribution of those supplies also can become important. The EIAâs commercial crude inventory breakdown shows that inventories at Cushing, Oklahoma, have declined from approximately27.4 million barrelson November 6 to 25 million barrels on November 27. Cushing, of course, is particularly relevant in this circumstance due to the fact that it is the physical delivery location for WTI futures.
+
+Looking at the charts, the WTI market has fallen rather significantly over the last couple of days. Consequently, traders are dealing with 2 potentially conflicting signals at the moment. National inventories are increasing, but supplies at a strategically important delivery hub have declined. If divergence continues in this scenario, it could influence the relationship between near-term futures contracts and contracts further down the curve, as it would allow for delivery to take place in the future.
+
+Refined petroleum inventories are another consideration to keep in the back of our mind. According to Oil & Gas Journalâs December 2 coverage of the EIA report, gasoline and distillate production remained substantial during the latest reporting period. If inventories of finished products accumulate faster than consumption, refiners may eventually have less incentive to maintain elevated crude processing rates.
+
+The fundamental question for WTI heading into December is whether domestic inventory accumulation continues despite international supply uncertainty. A sustained build in national inventories could suggest that the American market itself is becoming progressively less dependent on resolution of overseas disruptions and imports.
+
+Looking at the charts, the WTI market has fallen rather significantly over the last couple of days, which would have been exacerbated by the jobs report on Friday. Ultimately, though, I look at the $80 level underneath as a potential support level that I might play off of if I get the proper price action.
+
+TheBrent crudemarket remains considerably more exposed to international transportation conditions and the availability of Middle Eastern exports, as one would expect. Although geopolitical developments continue to attract considerable attention, the underlying global petroleum balance has already undergone a particularly meaningful adjustment.
+
+The International Energy Agencyâs November Oil Market Report, published on November 13, estimated that global crude and liquid supply increased by 2.3 million barrels per day in October, following an increase of 3 million barrels per day in September. October supply reached approximately105.4 million barrels per day.
+
+These figures provide context for interpreting the geopolitical headlines. The existence of transportation disruptions doesnât necessarily mean that worldwide oil availability continues to deteriorate. In fact, the recovery in global supply suggests that producers and transportation networks have demonstrated some ability to adapt to the conflict in the Middle East.
+
+Nevertheless, freight expenses remain a significant consideration. The IEAâs assessment of international oil transportation indicated that shipping costs between the Middle East and Asia remained unusually elevated during its November reporting period. Higher transportation costs can support delivered crude prices even when aggregate production is increasing. This creates a distinction between the availability of oil at its production location and its availability to an individual refinery.
+
+Demand is another important consideration. The IEAâs November report forecasts a contraction in worldwide petroleum consumption during 2026, followed by a recovery next year. These projections remain conditional rather than an established outcome, obviously. However, they highlight the possibility that improving supply could encounter an international economy that remains sensitive to elevated energy costs and, in fact, could be struggling to absorb them.
+
+Heading into next week, the Brent-WTI differential could become particularly informative. A widening premium for Brent would be consistent with international transport constraints becoming more significant relative to American domestic availability. A narrowing differential would suggest that improving global supply is reducing the importance of these constraints.
+
+The Brent market has fallen somewhat during the trading session here on Friday as well, as we are threatening the $90 level. I do believe that the $90 level is minor support, and underneath there we have even more support at the $85 level. Short-term bounces could be bought into, I suppose, but one would have to be very nimble to take advantage of them.
+
+--------------------------------------------------
+
+Title : Silver Rallies After US Job Losses, but Iâd Sell Weakness Near $47.50
+Date  : 2026-12-04
+
+Silverfaces quite a bit of tension between its monetary characteristics and its role as an industrial asset. The disappointing American payroll announcement this morning provides a new macroeconomic catalyst, but the more distinctive question for silver is whether changing industrial consumption will limit the durability of any precious metals recovery.
+
+TheSilver Institute and Metals FocusNovember 12 interim assessment estimates a 35 million-ounce global deficit for the year. Total industrial demand is projected at 640 million ounces, including 492 million ounces outside photovoltaic. The latter category is forecast to grow 4.5% even as aggregate industrial consumption declines 3%. These are industry estimates for the year, not a measurement.
+
+The numbers highlight a distinction that is quite often overlooked when discussing renewable energy. Growth in solar installations does not necessarily produce an equivalent increase in demand for silver. The amount of metal used in each device is variable, and therefore, if manufacturers reduce the silver content of individual cells, consumption may not be as strong as the 4.5% would suggest.
+
+Substitution is also influenced by the economics of manufacturing. An alternative metal that is unattractive when silver is inexpensive might become commercially viable following a sustainable price increase. That is one of the things going on in the silver market at the moment as far as industrial consumption is concerned. Once manufacturers commit capital to a new production process, a later decline in silver prices may not immediately reverse the change.
+
+The November industry assessment projects mine supply of 834 million ounces and recycling of 210 million ounces. The latter is expected to rise 6%. This provides a reminder that the physical supply response is not limited to new mining projects.
+
+Mining projects do take years to develop, and much silver is recovered alongside other metals as a byproduct. Consequently, a higher silver price does not necessarily prompt an immediate or proportionate increase in mine output. Recycling can respond through different channels: industrial scrap collection, recovery of metal from obsolete equipment, or sales of existing jewelry or other fabricated products.
+
+An annual deficit should also be distinguished from an immediate shortage. A market can draw down accumulated inventories to bridge the gap between annual production and consumption. The location, ownership, and accessibility of those stocks continue to determine whether the individual user will obtain metal promptly. Inventory held as a long-term investment is not necessarily offered for sale at prevailing prices.
+
+Todayâs macroeconomic catalyst,Associated Press coverageof the November U.S. employment report, stated a 6,000 payroll-position loss. The weaker headline induces a little bit of uncertainty about future Federal Reserve policy, but silver is exposed to both sides of that uncertainty. A reduction in expected interest rates may improve the attractiveness of owning precious metals, while concerns about economic growth can restrain expectations for industrial purchases, cutting silver both ways.
+
+The dual exposure can produce different reactions in silver and gold. If a deterioration in economic expectations dominates, gold may attract defensive demand without an equivalent increase in silver. This is something that we will have to watch over the next several sessions, as the report was so shocking.
+
+Conversely, an environment where financing costs ease while industrial orders remain resilient could favor both markets, with a potentially stronger industrial contribution to silver. The gold-to-silver ratio provides one way of monitoring that relative performance, although it cannot necessarily identify the cause of the move itself. A changing ratio could reflect positioning, liquidity, or differences in physical demand, so I only read so much into it.
+
+Looking at the silver chart, it is obvious that so far the reaction to the U.S. jobs number has been positive, as traders are betting on lower interest rates. That being said, we are also heading into the weekend, and short covering does make a certain amount of sense.
+
+I am still looking for selling opportunities, especially near the $47.50 level. That being said, I will be a seller of short-term signs of exhaustion unless we start to see yields unravel in America, something that does not look like it is happening very quickly.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold Faces $3,800 Resistance After US Payrolls Fall by 6,000
+Date  : 2026-12-04
+
+Thegoldmarket has a lot to think about during the trading session here on Friday as it faces a potentially important reassessment of American monetary policy following the release of Novemberâs employment figures. Although inflation remains an important consideration, deteriorating employment growth could complicate the Federal Reserveâs ability to maintain a restrictive policy stance.
+
+TheBureau of Labor Statisticsâ November employment situation report, published at 8:30 a.m. Eastern this morning, showed a loss of 6,000 nonfarm payroll jobs. The unemployment rate remained at 4%. The BLS also indicated that employment growth had averaged 67,000 per month during the preceding 12 months. The comparison is particularly important because it suggests that employment momentum has deteriorated relative to its recent trend.
+
+Goldâs fundamental outlook will depend heavily on how financial markets interpret the relationship between weaker employment and persistent inflation. A weaker employment report does not automatically guarantee that the Federal Reserve will adopt a more accommodative stance. Central bankers will have to balance employment against price stability, particularly when energy costs remain capable of generating inflationary pressure quite quickly at the drop of a hat.
+
+However, deteriorating employment growth introduces an additional constraint on monetary tightening. If policymakers become increasingly concerned about the consequences of restrictive financial conditions, investors may begin reducing their expectations for more rate increases. This could benefit gold through lower expected real interest rates, although the actual move will depend on what happens to both nominal Treasury yields and inflation expectations.
+
+Gold, of course, doesnât generate any type of income stream, so the attractiveness of holding physical bullion changes when investors can earn substantial inflation-adjusted returns from simply holding government bonds. When those returns decline, then the relative disadvantage associated with holding gold becomes a lot less significant.
+
+TheBLS earnings tablesshowed average hourly earnings increasing from $38.02 to $38.10. This amounts to an approximately 0.2% gain on a monthly basis. Although that increase is relatively modest, it illustrates why central bankers may require additional evidence before concluding that inflationary pressures have been sufficiently contained.
+
+For gold traders, the most useful development could be a sustained deterioration in employment conditions accompanied by moderating wage growth and lower inflation-adjusted bond yields. A single disappointing employment report is not as persuasive as several economic indicators pointing in the same direction, so at this point in time, I do not look at this as something thatâs going to change the longer-term outlook.
+
+Another consideration is the relationship between gold and alternative investment assets. Weakness was reported in cryptocurrency markets alongside shifting monetary policy expectations as relevant developments during goldâs recent recovery, according to Reutersâ December 3 precious metals coverage.
+
+This raises the possibility that some investors may have been reconsidering their exposure to highly volatile assets such as Bitcoin. However, itâs important not to assume that every dollar leaving cryptocurrency markets necessarily enters precious metals. Goldâs ability to attract sustained investment demand will therefore depend partly on the alternatives available to investors.
+
+Before todayâs announcement,Reuters stated that dollar strength was continuing to weigh on gold. A stronger dollar increases the local-currency cost of purchasing gold for many international investors who have to convert in the first place. This can restrain physical demand, especially in price-sensitive markets. Regardless, the relationship between gold and the dollar isnât always inverse. During periods of financial uncertainty, we can see both move in the same direction. The reaction of the Treasury market to todayâs employment release will subsequently be more informative than the payroll headline alone.
+
+Looking at the charts, we have recovered quite nicely from the initial plunge during Asian trading, but quite frankly, we have a long way to go before the trend changes. The $3,800 level above continues to be resistance from what I can see, and on signs of weakness, Iâm not afraid to short the market for a short-timeframe trade. If we can get a daily close above $3,850, then we can start to think about whether or not the trend is in the process of changing. I suspect that signal will show itself in the bond market.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : What I Am Watching Today: EUR/USD, USD/JPY, USD/CAD, and NASDAQ 100
+Date  : 2026-12-04
+
+Theeurois where I start, and we have rallied a bit after the jobs report in the United States came out much weaker than anticipated. The Bureau of Labor Statisticsâ November employment report stated that theUnited States lost 6,000 jobsin November while the unemployment rate fell to 4%. The September and October numbers were revised downward by a combined 17,000 jobs.
+
+This does challenge the increasingly hawkish expectations surrounding the Federal Reserve that have supported the U.S. dollar over the recent weeks. That being said, I donât think anything changes because Eurostatâs inflation flash estimate this week has shown Europeaninflation cooling offas well. I look at this bounce as an opportunity to short the euro. I wonât hesitate to do it at the first signs of exhaustion on short-term charts.
+
+TheU.S. dollarhas been all over the place against the Japanese yen. Over the last couple of days, we have seen this market break above the Â¥160 level, and that does cause a certain amount of issues due to the fact that the Bank of Japan continues to threaten the idea of intervention. That being said, if the yields in America continue to fall, that could push this pair back below Â¥160.
+
+The interest rate differential is still huge, though, and I still remain bullish of this market longer term. I look at this as another reason to get involved. Weâll have to wait and see if I can add to my long position already. There is a threat of intervention, and that is something that really needs to be paid close attention to. The complication that is also coming to the forefront is a little bit of deterioration in broader risk appetite. Early European session action certainly saw that playing out.
+
+TheU.S. dollar against the Canadian dollarshould be interesting because the Canadians actually came in with employment doing better than anticipated. The previousStatistics Canada Labour Force Surveyshowed Canadian unemployment increasing to 6.7% in October. But we have done better, and it did come out higher than anticipated as far as jobs added in Canada, while, of course, the United States missed.
+
+This should cause a little bit of a dip. This should also be a buying opportunity. Iâm watching this 1.42 level very closely. Keep in mind energy prices also work against Canada at the moment, so weâll have to wait and see. I do think, given enough time, we get a buying opportunity.
+
+TheNasdaq 100faces a couple of different things: weaker employment growth and renewed concerns surrounding the technology sector. TheNVIDIA regulatory uncertaintyand concerns emerging through the AI sector continue to be a big problem here. That, of course, is going to be the main story.
+
+Iâm watching the 27,000 level for support. As long as it holds, I might have interest in trying to get long here for a short-term bounce trade. After all, Wall Street loves poor employment. It gives them a reason to start pushing the lower interest rate narrative. I donât think weâre there, but the initial reaction could very well favor that.
+
+--------------------------------------------------
+
+Title : Natural Gas Retreats From $3.70 as Warm Forecasts Threaten the Rally
+Date  : 2026-12-04
+
+NYMEX Januarynatural gassettled at $3.659 during Thursdayâs close, up about $0.11 and giving the prompt contract gains of nearly $0.30 over three sessions. The contract briefly broke above the $3.70 level in early Friday trading before pulling back a bit. It is near its 10-month high, with Henry Hub spot gas sitting near $3.20.
+
+The EIA reported a24 Bcf withdrawalfor the week to November 27, leaving 3,834 Bcf in storage. That is 2%, or 96 Bcf, above the five-year average of 3,738 Bcf and 91 Bcf below a year earlier. The draw was slightly larger than the 23 Bcf Reuters pull, but well short of the 40 Bcf five-year average. Thesurplus widenedfrom 2.1% a week earlier, while theMidwest accounted for 13 Bcfof the decline. Reuters credited near-record LNG flows and higher demand forecasts with supporting prices.
+
+Supply remains strong. LSEG estimates Lower 48 output at 115.73 Bcf per day so far in December, up from 114.88 Bcf per day in November and on track for a monthly record. BNEF puts Thursdayâs dry gas production at115.3 Bcf per day, up 3.6% from a year ago. Gas rigs fell by 1 to 127 in the November 25 Baker Hughes count. Todayâscount is still coming. Energy Edge, citing Bank of America, saysEGTS receipt cutsstarting December 4 could trim about 0.5 Bcf per day in the Northeast.
+
+LNG feed gas is averaging 19.9 Bcf per day so far in December, on pace to beat Novemberâs record of 19.6 Bcf per day. LSEG sees total demand, including exports, rising from 126.7 Bcf per day this week to 129.1 Bcf per day next week. Europeâs storage was only 64% full on December 1, against a five-year norm of 83%. High prices are starting to cost demand. âThese high prices have resulted insome demand destruction in some industries,â said Exxon Mobilâs Andrew Barry.
+
+The strength is concentrated at the front of the curve.Forecasters expect mostly warmer-than-normal weather through December 18. Commodity Weather Group sees above-normal temperatures across the eastern half of the U.S. through December 12. Warm weather in the main heating region is by far the biggest bearish factor that natural gas deals with at the moment.
+
+Prior settlement data show January at $3.659, February at $3.177, and March at $2.41, a January-to-March spread of about $1.25. The premium leaves January exposed if the cold does not arrive quickly.
+
+Managed money was240,300 contracts net shorton November 24, or 15.3% of open interest. That is the largest net short in CFTC data since January 2024. Barchartâs funds measure, which uses a different trader category, shows a similar 235,912 contracts. Todayâs CFTC report covers December 1, after the rally began. Short covering is the likeliest explanation for the rally against a widening storage surplus.
+
+Looking at the charts, this is a market that remains very much buy-the-dip, with the $3.30 level below being a potential support area. The $3.70 level seems to be resistance. A clean break above there could open up a pathway for traders to go looking for the $4 level over time. I remain bullish, but do not want to get overexposed at the moment.
+
+If youâd like to know more about how to trade natural gas, please visit oureducational area.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 136
+Articles in last 60 days: 139
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Nasdaq Index: Big Tech and Software Deals Drive Fresh Record High
@@ -16048,6 +16214,169 @@ If youâd like to know more about how toSpot gold, please visit our educatio
 
 --------------------------------------------------
 
+Title : Nasdaq Index: Nvidia Slides 8% as Traders Question AI Growth Outlook
+Date  : 2026-12-04
+
+TheNasdaq Compositeis leading the stock market lower Friday as selling spreads throughNvidiaand other artificial intelligence stocks. Lower Treasury yields following a surprise drop in U.S. employment have not been enough to offset the pressure on technology shares.
+
+At 17:51 GMT, theS&P 500 Indexwas trading at 7308.85, down 97.13 or 1.31%. At 17:52 GMT, the Nasdaq Composite was at 24216.74, down 556.28 or 2.25%. TheDow Jones Industrial Averagewas trading near unchanged.
+
+Nvidia shares dropped 8% after Semafor reported that the chipmaker is expected to delay its 10-Q filing, citing sources. The stock was already under pressure after The Wall Street Journal reported that OpenAI was struggling to meet its internal fourth-quarter revenue targets.
+
+The selling reached other companies tied to the AI trade.BroadcomandAMDfell 8% each,Micronlost 6%, and theiShares Semiconductor ETFdropped 5%.CoreWeavewas down 11%.
+
+The losses show how quickly concerns about AI spending and growth can spread across the companies that have benefited from the buildout. Fridayâs decline also puts the recent stock market rebound under pressure despite a drop in Treasury yields.
+
+U.S. employers cut 6,000 jobs in November, surprising economists who had expected a gain of 86,000. The unemployment rate fell to 4.0% from 4.1%.
+
+Treasury yieldsdeclined after the report, but traders continue to expect the Federal Reserve to raise interest rates next Wednesday. CME FedWatch showed roughly a 95% probability of a quarter-point hike from the current target range of 3.75% to 4.00%.
+
+The weaker jobs number may influence expectations for interest rates in early 2027, but the immediate decline in yields has not stopped the selling in AI-related stocks.
+
+TheS&P 500 Indexis sharply lower on Friday. The main trend is down according to the daily swing chart.
+
+A new main top has formed at 7427.36. A trade through this level will change the main trend to up. A move through 6970.11 will signal a resumption of the downtrend, while taking out 6882.66 will reaffirm the downtrend.
+
+The minor trend changed to up last Friday when buyers took out 7295.60. The move through the next minor top at 7415.64 on Tuesday reaffirmed the minor uptrend.
+
+The long-term retracement zone at 7080.71 to 6900.45 is the major support zone. The rally started when buyers were able to move back above this area.
+
+The S&P 500 Index is trading below the price cluster formed by the 200-day moving average at 7367.32 and the intermediate 50% level at 7363.59. Potential support is a pair of 50% levels at 7198.74 and 7155.01.
+
+TheNasdaq Composite Indexis sharply lower on Friday. The main trend is down according to the daily swing chart.
+
+The main trend will change to up when buyers take out the last main top at 26587.34. A trade through 22632.40 will signal a resumption of the downtrend. Taking out 22513.01 will reaffirm the downtrend.
+
+A new minor top has formed at 24865.43. The index also broke below 24491.31, the level I was watching to gauge the strength of my upside bias.
+
+The long-term retracement zone at 24206.50 to 23376.67 is support. The index has tested the upper level at 24206.50, with a pair of 50% levels at 23748.97 and 23689.22 forming a potential support cluster inside the zone.
+
+The intermediate retracement zone at 25117.88 to 25732.63 is resistance. The 200-day moving average at 25221.96 forms a potential resistance cluster with the intermediate 50% level at 25117.88. The 50-day moving average at 25696.79 forms another potential resistance cluster with the intermediate 61.8% level at 25732.63.
+
+My bias has shifted to the downside in the S&P 500 Index. A sustained move below the 50% level at 7363.59 and the 200-day moving average at 7367.32 could lead to a test of the 50% levels at 7198.74 and 7155.01. A recovery above the moving average would weaken my bearish outlook. Taking out 7427.36 would change the main trend to up.
+
+My bias has also shifted to the downside in the Nasdaq Composite Index after the break below 24491.31. A sustained move below the long-term 50% level at 24206.50 could extend the selling into the support cluster at 23748.97 to 23689.22. Holding above 24206.50 could produce a rebound, but buyers would have to take out the minor top at 24865.43 to improve the outlook.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Nasdaq Index and S&P500: Nvidia Plunges 7% as AI Concerns Hit Tech Stocks
+Date  : 2026-12-04
+
+Nvidiais dragging the Nasdaq lower Friday as traders deal with two fresh concerns about the AI trade. The S&P 500 is also down, while the Dow is holding higher. An unexpected loss of U.S. jobs has brought Treasury yields down, but that has not stopped the selling in chip stocks.
+
+TheNasdaq Compositefell 1.6%, and theS&P 500lost 0.8%. TheDowgained 67 points, or 0.1%.
+
+Nvidia shares dropped 7% after Semafor reported that the company is expected to delay its 10-Q filing, citing sources. The stock was already under pressure after The Wall Street Journal reported that OpenAI was struggling to meet internal fourth-quarter revenue targets.
+
+The selling spread across the chip group.AMDfell 7%, whileMicronandBroadcomlost 5% each. TheiShares Semiconductor ETFdropped 5%, and neocloud companyCoreWeavefell 9%.
+
+TheU.S. economy lost 6,000 jobs in November,well short of the 86,000 gain economists had expected. The unemployment rate fell to 4.0% from 4.1%.
+
+Treasury yieldsfell after the report, but traders are still pricing in a quarter-point rate hike at next weekâs Federal Reserve meeting. CME FedWatch showed roughly a 95% chance of that move.
+
+Lower yields may be helping some stocks hold up, but the Dowâs gain and the Nasdaqâs decline show where the pressure is concentrated today.
+
+TheS&P 500 Indexis lower shortly after the opening on Friday. The main trend is down according to the daily swing chart.
+
+A new main top has formed at 7427.36. A trade through this level will change the main trend to up. A move through 6970.11 will signal a resumption of the downtrend, while taking out 6882.66 will reaffirm the downtrend.
+
+The minor trend changed to up last Friday when buyers took out 7295.60. The move through the next minor top at 7415.64 on Tuesday reaffirmed the minor uptrend.
+
+The long-term retracement zone at 7080.71 to 6900.45 is the major support zone. The rally started when buyers were able to move back above this area.
+
+The S&P 500 Index opened below the price cluster formed by the 200-day moving average at 7367.62 and the intermediate 50% level at 7363.59. The index is testing the cluster shortly after the opening.
+
+Potential support is a pair of 50% levels at 7198.74 and 7155.01. On the upside, the next resistance above the new main top at 7427.36 is 7477.08.
+
+TheNasdaq Composite Indexis sharply lower shortly after the opening on Friday. The main trend is down according to the daily swing chart.
+
+The main trend will change to up when buyers take out the last main top at 26587.34. A trade through 22632.40 will signal a resumption of the downtrend. Taking out 22513.01 will reaffirm the downtrend.
+
+A new minor top has formed at 24865.43. The index also broke below 24491.31, the level I was watching to gauge the strength of my upside bias.
+
+The long-term retracement zone at 24206.50 to 23376.67 is support. The index is trading above the upper level at 24206.50, with a pair of 50% levels at 23748.97 and 23689.22 forming a potential support cluster inside the zone.
+
+The intermediate retracement zone at 25117.88 to 25732.63 is resistance. The 200-day moving average at 25223.06 forms a potential resistance cluster with the intermediate 50% level at 25117.88. The 50-day moving average at 25701.19 forms another potential resistance cluster with the intermediate 61.8% level at 25732.63.
+
+My bias shifted to the upside on Thursday following the recovery of the 200-day moving average. Fridayâs opening below the moving average and the 50% level at 7363.59 has weakened my outlook. Iâll be watching trader reaction to the cluster as the market tests it shortly after the opening.
+
+A sustained move above the 200-day moving average at 7367.62 and the 50% level at 7363.59 could bring buyers back, with the new main top at 7427.36 the next major level to watch. Taking it out will change the main trend to up and could bring resistance at 7477.08 into play.
+
+A sustained move below the cluster could put the 50% levels at 7198.74 and 7155.01 on the radar.
+
+My bullish bias has weakened after the Nasdaq Composite Index opened below 24491.31, the level I was watching on Thursday. The new minor top at 24865.43 is the first level Iâll be watching on a recovery.
+
+A continued break could lead to a test of the long-term 50% level at 24206.50. If that level fails as support, the selling could extend into the support cluster at 23748.97 to 23689.22.
+
+A recovery through 24865.43 could improve my outlook. The intermediate 50% level at 25117.88 and the 200-day moving average at 25223.06 remain potential resistance.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Nasdaq 100 and S&P500: Chip Stocks Tumble Ahead of Non-Farm Payrolls Report
+Date  : 2026-12-04
+
+December E-mini Nasdaq-100 futuresare leading stock index futures lower Friday after a report that OpenAI is struggling to meet its internal revenue targets. Chip stocks are taking the biggest hit ahead of the November jobs report, giving traders two problems to deal with before the opening bell.
+
+The Wall Street Journal reported that OpenAI was falling behind its fourth-quarter revenue targets, citing people familiar with the matter. The report put pressure on semiconductor and neocloud stocks as traders also assessed Nvidia CEO Jensen Huangâs congressional testimony.
+
+At 12:46 GMT, December E-mini S&P 500 Index futures were trading at 7378.25, down 37.25 or 0.50%. At 12:50 GMT, December E-mini Nasdaq-100 Index futures were at 27237.50, down 419.00 or 1.52%.
+
+The iShares Semiconductor ETF was down about 5% in premarket trading, while the VanEck Semiconductor ETF fell 4.5%. Arm and Marvell dropped more than 6%, and AMD, Intel and Lam Research were each down more than 5%. Nvidia and Broadcom lost about 4%.
+
+The selling comes after chip and cybersecurity stocks helped the market recover from early weakness Thursday. The S&P 500 finished slightly higher, and the Nasdaq Composite also gained. The Dow was the weakest of the major averages, falling about 100 points.
+
+Despite Fridayâs early decline, the major averages remained on track for weekly gains through Thursdayâs close. The S&P 500 was up 1.5%, the Nasdaq had gained 2.7% and the Dow was ahead 0.8%.
+
+The November non-farm payrolls report is due at 13:30 GMT. Economists surveyed by Dow Jones expect employers to have added 86,000 jobs, with the unemployment rate holding at 4.1%. Average hourly earnings are expected to rise 0.3% from October.
+
+The Federal Reserve is scheduled to make its next interest rate decision on December 9. Fed funds futures show a roughly 92% chance of a quarter-point rate hike, according to CME FedWatch.
+
+A stronger jobs number or firm wage growth could keep pressure on the Fed to raise rates, while a sharp miss could raise concerns about the economy. Traders will also get the University of Michigan consumer sentiment report later Friday.
+
+December E-mini S&P 500 Index futuresare lower early Friday after failing to take out the previous minor top at 7440.50. The main trend is down according to the daily swing chart.
+
+A trade through 7674.75 will change the main trend to up. A move through 6982.50 will signal a resumption of the downtrend, while a break through 6898.00 will reaffirm the downtrend.
+
+The minor trend changed to up when buyers took out 7313.25. A trade through 7438.25 will reaffirm the minor uptrend.
+
+The long-term retracement zone is 7185.00 to 7015.25. The market found support at 6982.50 after briefly breaking below this zone. The subsequent rally put December E-mini S&P 500 Index futures back above the upper end of the zone at 7185.00.
+
+The intermediate range is 7904.00 to 6898.00. Its retracement zone at 7401.00 to 7515.75 is resistance. The 200-day moving average at 7468.81 falls inside this zone.
+
+Potential support is a pair of 50% levels at 7210.50 and 7168.25. They surround the long-term 50% level at 7185.00.
+
+December E-mini Nasdaq-100 Index futuresare sharply lower early Friday after reaching 27792.75 earlier in the week. The main trend is down according to the daily swing chart.
+
+A trade through 27792.75 will change the main trend to up. A move through 25027.50 will signal a resumption of the downtrend, while taking out 24976.50 will reaffirm the bearish move.
+
+The minor trend is down. It changed to down earlier today when sellers took otu the swing bottom at 27012.00.
+
+The long-term retracement zone at 27585.00 to 26633.50 continues to play an important role. December E-mini Nasdaq-100 Index futures are back inside the zone after failing to sustain the rally above 27585.00.
+
+The intermediate range is 31616.50 to 24976.50. Its retracement zone at 28296.50 to 29080.00 is a potential upside target. Inside this zone are the 200-day moving average at 28606.59 and the 50-day moving average at 28860.86.
+
+Potential support below the long-term zone is a pair of 50% levels at 26410.25 and 26384.75, followed by 26052.25.
+
+My bias has been to the upside following the formation of the secondary higher bottom at 6982.50 and the change in the minor trend. However, Fridayâs break below the intermediate 50% level at 7401.00 has weakened my outlook.
+
+A sustained move back over 7401.00 could put 7440.50 and the 200-day moving average at 7468.81 back on the radar. Overcoming the moving average could bring in stronger buying that could lift December E-mini S&P 500 Index futures toward 7515.75.
+
+A sustained move under 7401.00 could encourage a further pullback into the 50% levels at 7210.50 and 7168.25, with the long-term 50% level at 7185.00 between them.
+
+My bias has also been to the upside in December E-mini Nasdaq-100 Index futures following the higher bottom at 25027.50 and the earlier change in the minor trend. However, the break back below 27585.00 and through 27012.00 has weakened that outlook.
+
+A failure to recover 27585.00 could lead to a pullback into the long-term 61.8% level at 26633.50, followed by the support levels at 26410.25 and 26384.75.
+
+A sustained move back over 27585.00 would be the first sign of renewed strength. Taking out 27792.75 and the main top at 27838.00 would strengthen the outlook and could put the intermediate retracement zone at 28296.50 to 29080.00 back in focus.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
 Articles in last 60 days: 112
@@ -21237,7 +21566,7 @@ Read more:Silver Hits $46 Despite Dollar and Yield Gains
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: VLADIMIR ZERNOV
-Articles in last 60 days: 174
+Articles in last 60 days: 178
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : U.S. Dollar Tests New Highs As Traders Focus On ISM Services PMI: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY
@@ -26543,5 +26872,129 @@ From the technical point of view, platinum climbed above the resistance level at
 On the support side, a move below the $1280 level will push platinum towards the support, which is located near recent lows in the $1200 â $1220 range. A move below $1200 will indicate that platinum is ready to gain additional downside momentum.
 
 If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : NASDAQ Index, SP500, Dow Jones Forecasts â NASDAQ Retreats As Nvidia Dives 7%
+Date  : 2026-12-04
+
+SP500is losing ground as traders focus on the weak Non Farm Payrolls report and react to the pullback in the tech sector.
+
+Non Farm Payrolls report indicated that U.S. economy lost 6,000 jobs in November, compared to analyst forecast of +90,000. The previous report was revised from 165,000 to 144,000. Iâd note that the probability of a 50 bps rate hike at the upcoming meeting has slightly declined according toFedWatch Tool.However, there were no major changes in Fed policy outlook after the release of the report.
+
+Unemployment Rate decreased from 4.1% in October to 4.0% in November as Participation Rate pulled back from 61.9% to 61.8%. The better-than-expected Unemployment Rate report did not provide any support to stocks as traders focused on weak NFP data.
+
+Today, traders also had a chance to take a look at theMichigan Consumer Sentimentreport. The report showed that Michigan Consumer Sentiment improved from 51.5 in November to 55.7 in December, exceeding the analyst forecast of 53.
+
+Current Economic Conditions increased from 49.4 in November to 50.8 in December, while Index of Consumer Expectations grew from 52.9 to 58.8.
+
+Year-ahead inflation expectations declined from 3.7% in November to 3.5% in December. Long-run inflation expectations decreased from 3.3% to 3.2%. Falling inflation expectations are bullish for stocks, but Iâd note that they remain well above Fedâs 2% inflation target.
+
+Tech stocks were among the biggest losers today asNvidiadid not file its quarterly 10-Q report. The stock is down by -7% as traders wait for the 10-Q filing. According to a Wall Street Journal report, Open AI was trailing its revenue target for the final quarter of this year. The report put additional pressure on AI stocks.
+
+Healthcare stocks gained ground as demand for safe-haven assets increased. Basic materials stocks have also gained upside momentum as precious metals rebounded from session lows and moved higher after NFP report.
+
+Currently, SP500 is trying to settle below the support level at 7300 â 7310. If SP500 manages to settle below 7300, it will head towards the next support, which is located in the 7200 â 7210 range. RSI is in the moderate territory, so there is plenty of room to gain momentum in the near term.
+
+NASDAQsuffered a sell-off as traders focused on Nvidiaâs problems.CoreWeave, which was down by -11%, was the biggest loser in the NASDAQ index today.Strategypulled back by -9% as Bitcoin declined below the psychologically important $50,000 level. Cryptocurrencies remain under pressure amid worries about threats to encryption.
+
+NASDAQ declined below the previous support at 27,200 â 27,250 and is trying to settle below the 50 MA at 26,830. If NASDAQ declines below the 50 MA, it will head towards the next support level, which is located in the 26,550 â 26,600 range.
+
+Dow Jonesmoved lower amid broad pullback in the equity markets. Nvidia was the biggest loser in the Dow Jones index today. Rising demand for healthcare and consumer stocks provided some support to the index but failed to push Dow Jones into positive territory.
+
+The nearest support level for Dow Jones is located in the 50,600 â 50,700 range. A successful test of this level will push Dow Jones towards the next support at 49,800 â 49,900.
+
+For a look at all of todayâs economic events, check out oureconomic calendar.
+
+--------------------------------------------------
+
+Title : Natural Gas, WTI Oil, Brent Oil Forecasts â Oil Retreats As Traders Close Positions Ahead Of The Weekend
+Date  : 2026-12-04
+
+Natural gasis losing ground as traders focus on warmer weather outlook and bet that demand will not increase in the near term.
+
+From the technical point of view, natural gas made an attempt to settle above the resistance level at $3.65 â $3.68 but failed to develop sufficient upside momentum and pulled back. Currently, natural gas is trying to settle below the 50 MA at $3.59. If natural gas settles below the 50 MA, it will head towards the support level, which is located in the $3.40 â $3.43 range. RSI is in the moderate territory, so there is plenty of room to gain momentum in case the right catalysts emerge.
+
+On the upside, natural gas needs to settle above the $3.68 level to have a chance to gain upside momentum in the near term. In this case, natural gas will head towards the next resistance at $3.85 â $3.88.
+
+WTI oilis losing ground as traders focus on the disappointingNon Farm Payrollsreport and bet that oil supply will continue to grow despite Iranâs attacks on tankers in the Strait of Hormuz.
+
+According to recent reports, November oil-related traffic in the Gulf was above 80% of pre-war levels. At this point, traders are not ready to bet that U.S. will restart the military operation against Iran.
+
+Oil prices remain volatile, but it looks that oil markets need strong catalysts to gain sustainable upside momentum. Attacks on tankers in the Strait of Hormuz lift prices for a few days, but the market starts moving lower when traders focus on rising global supply.
+
+From the technical point of view, WTI oil attempts to settle below the support level at $83.00 â $83.50. A move below the $83.50 level will push WTI oil towards the support at $78.50 â $79.00.
+
+On the upside, a move above the $85.00 level will open the way to the test of the resistance level at $87.50 â $88.00. If WTI oil climbs above the $88.00 level, it will head towards the 50 MA at $91.18.
+
+Brent oilis moving lower amid lack of additional positive catalysts for oil markets. Speculative traders close their long positions ahead of the weekend. The pullback in U.S. equity markets served as an additional negative catalyst for oil prices. Traders worry that the slowdown of the AI sector will hurt global economy and reduce demand for energy.
+
+Currently, Brent oil is trying to settle below the support level at $91.00 â $91.50. In case Brent oil manages to settle below the $91.00 level, it will head towards the next support, which is located in the $86.50 â $87.00 range.
+
+On the upside, Brent  oil needs to stay above the $91.50 level to have a chance to gain upside momentum in the near term. In this case, Brent oil will move towards the next resistance at $95.50 â $96.00.
+
+If youâd like to know more about how commodity markets work, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold (XAUUSD), Silver, Platinum Forecasts â Gold Rebounds From Session Lows After NFP Report
+Date  : 2026-12-04
+
+Goldrebounded from session lows and moved higher as traders focused on the disappointingNon Farm Payrollsreport. The report showed that U.S. economy lost -6,000 jobs in November, while analysts expected that it would add +90,000 jobs.
+
+Treasury yields pulled back as bond traders focus on the weak job market data. The yield of 2-year Treasuries pulled below the 4.80% level, while the yield of 10-year Treasuries settled near 5.00%.
+
+FedWatch Toolindicates that the probability of a 50 bps rate hike at the upcoming meeting declined from 7.5% to 5.4%, while the probability of a 25 bps rate hike increased from 92.5% to 84.8%. Traders expect that Fed will raise the federal funds rate despite weak job market data. However, the disappointing report provided significant support to gold markets as traders bet that job market weakness may change the longer-term Fed policy outlook.
+
+U.S. dollar pulled back from yearly highs as forex traders focused on the pullback in Treasury yields. Weaker dollar served as an additional positive catalyst for gold markets.
+
+The nearest resistance level for gold is located in the $3780 â $3800 range. In case gold manages to settle above the $3800 level, it will head towards the next resistance at $3910 â $3930. RSI is in the moderate territory, so there is plenty of room to gain momentum in the near term.
+
+Silvergained ground as traders focused on weaker dollar and falling Treasury yields. Gold/silver ratio remained stuck near the 81.50 level, which was neutral for silver.
+
+Silver settled above the support at $44.50 â $45.00 and is trying to settle above the $46.00 level. In case this attempt is successful, silver will head towards the nearest resistance, which is located in the $47.00 â $47.50 range. A successful test of this level will open the way to the test of the next resistance at $50.00 â $50.50.
+
+On the support side, the nearest support level for silver is located in the $44.50 â $45.00 range. If silver declines below the $44.50 level, it will head towards the $42.00 level.
+
+Platinummoved higher amid rising demand for precious metals. Palladium markets were up by +2.2%, which was bullish for platinum. Oil prices pulled back by -1.7%, providing additional support to platinum markets. High oil prices hurt global economy and may reduce demand for platinum, so the pullback in the oil markets often serves as a bullish catalyst.
+
+Platinum failed to settle below the support at $1280 â $1300 and rebounded towards the $1350 level. If platinum climbs above $1350, it will head towards the resistance at $1380 â $1400. A move above the $1400 level will push platinum towards the 50 MA at $1501.
+
+On the support side, a successful test of the support at $1280 â $1300 will push platinum towards the next support level at $1200 â $1220.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY
+Date  : 2026-12-04
+
+U.S. Dollar Index pulls back as traders react to the disappointingNon Farm Payrollsreport. The report indicated that U.S. economy lost -6,000 jobs in November, compared to analyst forecast of +90,000. The previous report was revised from 165,000 to 144,000.
+
+Unemployment Rate declined from 4.1% in October to 4% in November as Participation Rate fell from 61.9% to 61.8%.
+
+Traders also had a chance to take a look at the Michigan Consumer Sentiment report for December. The report indicated that Michigan Consumer Sentiment increased from 51.5 to 55.7, compared to analyst consensus of 53.
+
+Currently, U.S. Dollar Index is trying to settle below the support at 104.60 â 104.75. In case this attempt is successful, U.S. Dollar Index will head towards the 50 MA at 104.35. If U.S. Dollar Index pulls back below the 50 MA, it will move towards the next support at 103.15 â 103.30.
+
+EUR/USDrebounds as traders focus on U.S. job market data and react to the Euro Area Retail Sales report. The report showed that Euro Area Retail Sales increased by +0.4% month-over-month in October, in line with analyst estimates.
+
+In case EUR/USD manages to settle above the 1.0850 level, it will head towards the resistance level at 1.0885 â 1.0900. On the support side, a successful test of the support at 1.0780 â 1.0800 will open the way to the test of the next support level at 1.0715 â 1.0730.
+
+GBP/USDgained upside momentum, supported by the Non Farm Payrolls report. Traders bet that Fed may be less hawkish after the surprising report.
+
+GBP/USD climbed back above the support level at 1.2960 â 1.2975 and is trying to settle above the 1.3000 level. In case this attempt is successful, GBP/USD will move towards the resistance level at 1.3040 â 1.3055. RSI is in the moderate territory, so there is plenty of room to gain momentum in case the right catalysts emerge.
+
+USD/CADpulled back as traders focused on Non Farm Payrolls data and reacted to job market reports from Canada. Employment Change report showed that employment increased by +23,900 in November, compared to analyst forecast of +20,000.
+
+From the technical point of view, USD/CAD attempts to settle below the support level at 1.4185 â 1.4200. If USD/CAD manages to settle below the 1.4185 level, it will head towards the next support, which is located in the 1.4100 â 1.4115 range.
+
+USD/JPYis losing some ground as traders focus on the pullback in Treasury yields. The yield of 2-year Treasuries declined below the 4.80% level, while the yield of 10-year Treasuries settled near 5.00%.
+
+The nearest support level for USD/JPY is located in the 160.00 â 160.50 range. If USD/JPY manages to settle below 160.00, it will head towards the next support level at 158.00 â 158.50.
+
+On the upside, a move above the 161.00 level will open the way to the test of the nearest resistance level at 162.00 â 162.50.
+
+If youâd like to know more about how to trade forex, please visit oureducational area.
 
 --------------------------------------------------
