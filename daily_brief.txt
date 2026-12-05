@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 05, 2026 — 07:19
+Generated: December 05, 2026 — 16:59
 Articles from: 2026-10-06 to today
 ======================================================================
 
@@ -16199,7 +16199,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 109
+Articles in last 60 days: 110
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Platinum Price Forecast: Strong Dollar Limits Recovery Below $1,900
@@ -21292,6 +21292,63 @@ Gold and silver continued to rise over the course of Thursday. All eyes will be 
 The gold price must hold the $3,660 level and the silver price must hold the $44 level to continue the upside rally. Gold may face strong resistance at $3,850-$3,870 while silver may face resistance at $49-$50.
 
 Read more:Silver Hits $46 Despite Dollar and Yield Gains
+
+--------------------------------------------------
+
+Title : Nasdaq 100 Forecast: AI Selloff Raises Risk of a Drop to 23,500
+Date  : 2026-12-05
+
+TheNasdaq 100remains under pressure as the doubts about the level of profits that can be generated from large expenditure on AI continue to weigh on the index. There is also doubt over the cost of semiconductors and other goods with the potential introduction of further tariffs, and persistent inflation keeps interest rates high. Weaker-than-expected US employment figures have reduced the likelihood of rapid increases in interest rates. But the Fed decision on 9 December may determine the near-term direction of the index. The trend remains bullish in the long term, with the possibility of short-term corrections.
+
+On December 4, Trump highlighted the role of tariffs when he visitedTaiwan Semiconductor Manufacturing Company (TSMC)at one of its plants in Arizona. TSMC said it expected to invest further $100 billion in the US, bringing its total planned investment to $265 billion, and on that day broke ground on a fifth plant. He therefore suggested that tariffs would encourage more production in the US.
+
+Many key Nasdaq companies rely heavily on TSMC to supply them with chips. So more domestic production may be beneficial. But it will be many years before all these new plants are up and running, and there needs to be reasonable certainty of sufficient future demand. The sell-down in many AI-related stocks on Friday suggests that announcements of large future spending are not enough. I think higher expected future earnings are required.
+
+Trade risks are still elevated. As set out in a notice in the Federal Register on December 3, the proposedChina tariffscould be as high as 20% on wide range of products, subject to various exceptions and offsets. The rate could be as high as 40% under the other option. All of these would be subject to comment and further action. Under a parallel proposal for Taiwan, semiconductors covered by current Section 232 duties would be excluded. So there would be a range of impacts on different types of semiconductors and other electronics.
+
+Input costs have increased for manufacturers generally, as shown by the ISM survey. The chart below shows that the prices-paid index dropped in November to 70.2. But this still indicates widespread price increases. Higher costs of inputs would tend to erode profits and lead to higher selling prices, potentially depressing demand at current high levels of interest rates.
+
+The employment data released on Friday dropped the expectations for a rapid increase in interest rates. The chart below shows that the US payrolls dropped by 6,000 in November against the expectations of 90,000 gains. There was a revision down by a combined 78,000 in September and October.
+
+Job growth averaged only 47,000 per month over the 3-month period. It therefore suggests a general slowing rather than any widespread pick-up, which is a cause for concern about the level of future consumer expenditure, and hence corporate revenues.
+
+The unemployment rate dropped to 4% from 4.1% as seen in the chart below.
+
+But the labor force shrank by 178,000. The chart below shows that the labor force participation dropped to 61.8% while the employment to population rate remains at 59.3%. This suggests that fewer people in the labor force supported the lower unemployment. They provide little evidence of a strong rise in household employment.
+
+Wages continued to rise only moderately. Average hourly earnings rose 0.2% in November and 3% over the past 12 months, as shown in the chart below. So there is little sign of a rapid build-up in wage costs. However, weak wage growth could dampen household spending as well as help ease price inflation.
+
+The market still expects the Fed to raise interest rates by 25 basis points at the next meeting on 8-9 December 2026. However, the market now reduces the expectations to two further 25 basis point hikes in 2027 as compared with two before the release ofjobs data.
+
+The BEA increased its estimate of annualized GDP growth in Q3 to 4.3%, largely on strong investment and consumption. This is a positive for corporate profits but raises further questions over the speed at which inflation can fall to desired level. The latest ISM figures are also consistent with continued strong growth in manufacturing.
+
+Inflation remains high. PCE inflation remains well above the 2% target set by the Fed. Therefore, the weak payrolls data may reduce the expectations for rate hikes without ending the tightening cycle.
+
+The Nasdaq index dropped 2.63% on Friday to close the week at 26,887. Much of the broad-based fall was due to weak performance in many AI-related stocks, amid doubts about the level of profits to be derived from large outlays on chips, data centres and so on. So the level of conviction about profits to come from the tech sector will be a key factor.
+
+There will need to be convincing evidence of adequate levels of demand to underpin the expected level of profits. Large expenditure on data centres and other AI applications will drive significant sales to many chip producers.
+
+But it is the end-user who must earn an acceptable return on the expenditure. Any letdown in this area could see reduced capital expenditure and lower sales and profit forecasts. In my view, the market needs evidence of sustained demand and healthy profit margins to sustain a strong recovery in the index.
+
+As can be seen from the chart, a number of stocks in the Nasdaq 100 fell over the course of last week. The biggest decliners in the Nasdaq 100 last week wereStrategy (MSTR)with a loss of 21.10%,Dexcom (DXCM)with a loss of 14.83%,Copart (CPRT)with a loss of 14.52%, andQualcomm (QCOM)with a loss of 9.65%, whileMicrosoft (MSFT)lost 8.69%. These stocks also remained negative over the course of past three months as seen in the chart below.
+
+The poor performance of Qualcomm also highlights weakness in parts of semiconductor sector. Gains in some of the key technology names should provide further support to wider recovery in the Nasdaq 100.
+
+The monthly chart for the Nasdaq 100 shows that the index remains strongly bullish in the long term. This correction remains the opportunity for long-term investors within broader bullish trend. The chart shows that the index has started correcting from extremely overbought levels as indicated by the RSI. The next big support in the Nasdaq 100 remains at 23,500, as seen by the red trendline.
+
+The index dropped 4.81% in November and failed to close below the blue trendline, which is considered immediate trend support. If the index continues to drop below 26,500, it may face strong support near the support zone of 24,500-23,500. The index also closed above the 20-month SMA in November and remains bullish.
+
+The weekly chart below also highlights importance of the 23,500 level. The chart below shows that the index hit the 50-week SMA at 27,757 last week and triggered another drop on Friday. But the index was able to close the week above 26,200. The shadows on the weekly candle suggest pressure in the short term.
+
+A break below 25,300 next week will likely push the index towards 23,500. A break below 23,500 will open the way for further drop towards 21,000. The 200-week SMA shows the support of 21,000 on the weekly chart.
+
+The daily chart below also highlights the importance of the 23,500 level. The ascending broadening wedge pattern that stretches from July 2025 also shows this support. The lower descending trendline of the broadening wedge pattern that stretches from the highs of June 2026 also shows this support.
+
+The important resistance level in the Nasdaq 100 is 28,000. As long as the index remains below this level and fails to break above it, it will likely open the way for further drop towards 23,500.
+
+Jobs and inflation both look set to continue weighing on the Nasdaq 100. On the one hand, soft employment figures suggest that the scope for further rate increases may be limited. On the other hand, tariffs are likely to be inflationary. The Fedâs decision and comments on future rates on 9 December will be important.
+
+Investors also need to be more convinced that the enormous expenditure on semiconductors and related data centres is going to translate into good revenue and profit growth. The trend for the Nasdaq 100 remains upward in the long term, but the key resistance for the index is 28,000. A break above 28,000 may open the way for further upside. But a break below 25,300 may push the index toward the key support of 23,500. A failure to hold 23,500 will suggest deeper decline to 21,000.
 
 --------------------------------------------------
 
