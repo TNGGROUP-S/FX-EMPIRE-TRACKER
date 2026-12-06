@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 06, 2026 — 01:35
+Generated: December 06, 2026 — 13:10
 Articles from: 2026-10-07 to today
 ======================================================================
 
@@ -8757,7 +8757,7 @@ If youâd like to know more about how to trade natural gas, please visit our
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 134
+Articles in last 60 days: 135
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver (XAG) Forecast: Fed Minutes and 10-Year Auction Test XAGUSD Sellers
@@ -15827,6 +15827,57 @@ The long-term range is $67.55 to $38.20. Its retracement zone is the next potent
 My bias has been to the upside since the confirmation of the closing price reversal bottom at $38.20 on November 25. It strengthened when both the minor and main trends turned up. It will strengthen further if buyers can overcome the minor top at $46.83 and the intermediate 61.8% level at $47.80. The latter is a potential trigger point for an acceleration to the upside with the next target the potential price cluster formed by the 50-day moving average at $52.20 and the long-term 50% level at $52.88.
 
 My outlook will weaken and I may consider the short side if the main bottom at $42.24 fails. The main trend will be down at this point. Taking out the short-term 61.8% level at $41.50 will reaffirm my downside bias. This move will put both the July 31, 2025 main bottom at $38.21 and the current main bottom at $38.20 on the radar.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Dow Jones: Nvidia Sell-Off and Weak Jobs Data Put 49,900 in Focus
+Date  : 2026-12-06
+
+TheDow Jones Industrial Averagefell 396.08 points, or 0.77%, on Friday, December 4, 2026, closing at 50,760.79. The drop wiped out the blue-chip indexâs earlier gains for the week, leaving it down just 14.15 points over the five-day stretch.
+
+Two major news stories drove the pullback. First, fresh doubts hit the artificial intelligence industry following reports thatNvidiadelayed a key regulatory filing amid an export probe and that OpenAI was falling behind its revenue targets. Investors questioned whether massive spending on AI chips and data centers will pay off fast enough. Second, a surprisingly weakU.S. jobs reportshowed November nonfarm payrolls unexpectedly shrank by 6,000, raising fresh concerns about the broader economy.
+
+Technology was the heaviest drag on the index. Nvidia led the decline, tumbling nearly 8%, whileMicrosoftdropped roughly 3.7%. Together, those two tech giants accounted for well over half of the Dowâs afternoon point losses. Consumer and financial stocks also weighed on the average, withNikefalling about 3.7% andGoldman Sachssliding roughly 2.7%.
+
+Not every sector struggled, however. The weak jobs report pushed bond yields lower, which raised hopes for cheaper mortgage rates and helped lift housing-related stocks. Consumer staples and traditional companies likeIBMalso held up better, cushioning the Dow from an even steeper sell-off.
+
+TheDow Jones Industrial Averageposted an outside move reversal on Friday after an early session rally failed. The session started with the market on the strong side of the 200-day moving average at 50812.11, but ran into headwinds as it neared the 50-day moving average at 51491.60. It finished the day on the weak side of the 200-day moving average.
+
+The main trend is down according to the daily swing chart. A trade through 51429.33 will change the main trend to up. A trade through the main bottom at 47998.86 will reaffirm the downtrend.
+
+The intermediate range is 54744.33 to 47998.86. Its retracement zone is 51371.60 to 52167.56. It stopped the rally at 51429.33 on December 2.
+
+The long-term range is 45057.28 to 54744.33. Its retracement zone is 49900.81 to 48757.73. Inside this zone is the short-term retracement zone at 49714.10 to 49309.30.
+
+Additional support is the December 31, 2025 close at 48063.28. The November 20 main bottom at 47998.86 came in slightly under this level.
+
+December E-mini Dow futuresfinished lower on Friday, giving back early gains after being rejected by the 200-day moving average at 51460. The subsequent sell-off dropped the Dow back toward the long-term retracement zone.
+
+The main trend is down according to the daily swing chart. A trade through 52850 will change the main trend to up. Taking out 48054 will reaffirm the downtrend.
+
+Taking out 50680 on Monday will turn 51496 into a new main top. If this occurs then a trade through 51496 will change the main trend to up.
+
+The long-term retracement zone is 50766 to 49699.
+
+The short-term retracement zone is 49775 to 49369. Inside this zone is the long-term 61.8% level at 49699 and the December 31, 2025 close at 49643, making it a major support cluster and possible value area for counter-trend traders.
+
+On the upside, the 200-day moving average at 51460 and the 50-day moving average at 51661 are potential resistance as well as potential trigger points for an upside breakout. Above the moving averages is the intermediate retracement zone at 51669 to 52522.
+
+Dow Jones Industrial Average (DJI)
+
+The downtrend on the main swing chart and the close under the 200-day moving average at 50812.11 are giving me a downside bias at the start of trading on Monday. Iâm looking for the selling pressure to extend to the downside with the long-term 50% level at 49900.81 my first target. This is followed by the short-term retracement zone at 49714.10 to 49309.30.
+
+Recapturing the 200-day moving average will weaken my near-term outlook. Iâll likely change my bias to the upside if buyers can take out the main top at 51429.33 and overcome the 50-day moving average at 51491.60.
+
+December E-mini Dow Jones Industrial Average
+
+With the main trend down and the E-mini Dow futures trading on the bearish side of both the 200-day moving average at 51460 and the 50-day moving average at 51661, my bias for Monday is to the downside.
+
+My bias will strengthen if sellers can sustain a move below the long-term 50% level at 50766. This could trigger the start of a steep break into the potential support cluster at 49775 to 49369. We could see a technical bounce on the first test of this area, but if it fails to hold then look for the selling to possibly extend into the minor bottom at 48942 and the main bottom at 48054.
+
+Overcoming the 200-day moving average, the 50-day moving average and the intermediate 50% level at 51669 will likely shift my bias to the upside and put the intermediate 61.8% level at 52522 on the radar.
 
 More Information in ourEconomic Calendar.
 
