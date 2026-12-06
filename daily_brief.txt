@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 06, 2026 — 13:10
+Generated: December 06, 2026 — 22:43
 Articles from: 2026-10-07 to today
 ======================================================================
 
@@ -8757,7 +8757,7 @@ If youâd like to know more about how to trade natural gas, please visit our
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 135
+Articles in last 60 days: 137
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver (XAG) Forecast: Fed Minutes and 10-Year Auction Test XAGUSD Sellers
@@ -15883,9 +15883,125 @@ More Information in ourEconomic Calendar.
 
 --------------------------------------------------
 
+Title : S&P500: Forecast Turns Bearish as AI Selling Drives Index Below 200-Day Average
+Date  : 2026-12-06
+
+TheS&P 500 Indexfell 108.91 points, or 1.5%, on Friday, December 4, 2026, closing at 7,297.07 after sliding from Thursdayâs finish of 7,405.98. Broad selling pressure hit major artificial intelligence and chip stocks, pulling the index lower even though advancing issues outnumbered decliners across the broader market.
+
+Reports thatOpenAIâsrevenue growth had stalled near $50 billionâroughly 20% below internal goalsâsparked fresh doubts about returns on massive AI spending. Heavyweight chipmakers and cloud infrastructure companies took the brunt of the pressure, withNvidiadropping 7.8% amid ongoing scrutiny around CEO Jensen Huang, whileBroadcom,AMD, andOraclealso posted steep losses as investors worried about high capital costs and slower near-term payoffs.
+
+Traders also digested a surprisingly weak November jobs report showingnonfarm payrollsfell by 6,000 instead of posting expected gains. The softer hiring figures helped ease Treasury yields slightly as investors weighed slowing job growth against expectations for anotherFederal Reserveinterest rate hike next week.
+
+Outside mega-cap technology, many stocks held up much better throughout the session, showing buyers remained willing to support industrials, materials, and other non-tech shares even as AI leaders weighed heavily on the headline index.
+
+TheS&P 500 Indexplunged on Friday after failing to hold the 200-day moving average at 7367.26 and the intermediate 50% level at 7363.59.
+
+The main trend is down according to the daily swing chart. A trade through the new main top at 7427.36 will change the main trend to up. Taking out the main bottom at 6882.66 will reaffirm the downtrend.
+
+The intermediate range is 7844.51 to 6882.66. Its retracement zone at 7363.59 to 7477.08 is resistance. It stopped the rally last week at 7427.36.
+
+The short-term range is 6882.66 to 7427.36. Its retracement zone at 7155.01 to 7090.74 is the first downside target. The long-term retracement zone at 7080.71 to 6900.45 is the second downside target zone.
+
+The short-term 61.8% level at 7090.74 and the long-term 50% level at 7080.71 combine to form a support cluster. If tested, a technical bounce is possible.
+
+December E-mini S&P 500 Index futuresdropped sharply on Friday after failing to sustain a rally on the strong side of the intermediate 50% level at 7401.00. The selling pressure was strong enough to take out all of the weekâs previous gains and daily lows.
+
+The main trend is down according to the daily swing chart. A trade through the new main top at 7438.25 will change the main trend to up. Taking out 6898.00 will reaffirm the downtrend.
+
+The intermediate range is 7904.00 to 6898.00. Its retracement zone at 7401.00 to 7515.75 is resistance. It stopped the market at 7438.25 on December 2.
+
+The long-term retracement zone at 7185.00 to 7015.25 is potential support. Inside this zone is the short-term retracement zone at 7168.25 to 7104.50.
+
+On the upside, in addition to the intermediate retracement zone, resistance is the 200-day moving average at 7468.44 and the 50-day moving average at 7595.37.
+
+My bias changed to the downside on Friday with the failure at the 200-day moving average at 7367.26 and the break under the intermediate 50% level at 7363.59. If the downside momentum created by the move continues, then look for the selling to possibly extend into the short-term retracement zone at 7155.01 to 7090.74. Iâll be looking for counter-trend traders on a test of the zone and especially where the short-term 61.8% level at 7090.74 forms a tight support cluster with the long-term 50% level at 7080.71.
+
+Overcoming the 200-day moving average will weaken my bearish outlook, while a trade through the main swing top at 7427.36 will likely change my bias to the upside.
+
+The inability to overcome the 200-day moving average at 7468.44, the break under the intermediate 50% level at 7401.00 and the downtrend on the main swing chart are driving my current bearish outlook.
+
+If the downside momentum continues on Monday, then look for an initial break into the support cluster formed by the long-term 50% level at 7185.00 and the short-term 50% level at 7168.25. A technical bounce is possible on the first test of this area. If 7168.25 fails, then look for the selling to possibly extend into the short-term 61.8% level at 7104.50, followed by the long-term 61.8% level at 7015.25.
+
+My bias will weaken if buyers overcome the intermediate 50% level at 7401.00. The trend will change to up if buyers take out 7438.25, but my bias wonât turn bullish until traders overtake the 200-day moving average at 7468.44.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound
+Date  : 2026-12-06
+
+TheDow Jones Industrial Averageclosed at 50,760.79, down 0.03% for the week. TheNasdaq Compositefinished at 24,186.78, up 0.24%, while theS&P 500closed at 7,297.07, down 0.01%.
+
+TheFederal Reserveâs final meeting of 2026is the weekâs main event. Traders expect a rate hike Wednesday, but Fridayâs unexpected drop in November payrolls has raised questions about how much further the Fed will tighten in 2027.
+
+AI spending remains a major earnings theme as investors question whether data center investments will meet expectations and keep driving profits.Broadcomâsresults and guidance will provide an update on demand for AI networking.Nvidiaâsdecline on Friday renewed concerns about the AI trade after a report that the company was delaying its quarterly filing. Broadcomâs results and guidance will be the next major test of sentiment for AI stocks.
+
+The Fedâs decision and economic projections arrive Wednesday, followed by the November Consumer Price Index on Thursday. Broadcom and Costco also report results during the week.
+
+Hello Group (MOMO), est. EPS $1.34
+
+20:00 GMT: Consumer Credit m/m, forecast 14.2B (prior 27.8B)
+
+Toll Brothers (TOL), est. EPS $4.87
+
+Academy Sports + Outdoors (ASO), est. EPS $1.32AutoZone (AZO), est. EPS $35.24Brady (BRC), est. EPS $1.41Core & Main (CNM), est. EPS $0.88G-III Apparel (GIII), est. EPS $1.43Korn/Ferry (KFY), est. EPS $1.36Ollieâs Bargain Outlet (OLLI), est. EPS $0.78SailPoint (SAIL), est. EPS $0.08Sunbelt Rentals Holdings (SUNB), est. EPS $1.26United Natural Foods (UNFI), est. EPS $0.66Wiley (WLY), est. EPS $1.24Yext (YEXT), est. EPS $0.19
+
+11:00 GMT: NFIB Small Business Index, forecast 98.3 (prior 97.8)13:15 GMT: ADP Weekly Employment ChangeADP Weekly Employment Change, November 14, prior 21.0K13:30 GMT: Revised Nonfarm Productivity q/q, forecast 4.3% (prior 3.6%)13:30 GMT: Revised Unit Labor Costs q/q, forecast -1.4% (prior -0.7%)13:30 GMT: Trade Balance, forecast -119.4B (prior -105.0B)18:01 GMT: 10-year Bond Auction, prior 5.02|2.521:30 GMT: API Weekly Statistical Bulletin
+
+AeroVironment (AVAV), est. EPS $0.42Braze (BRZE), est. EPS $0.14Caseyâs General (CASY), est. EPS $5.77Lululemon Athletica (LULU), est. EPS $1.01Navan (NAVN), est. EPS $0.12Petco Health and Wellness (WOOF), est. EPS $0.04Synopsys (SNPS), est. EPS $4.12
+
+Earnings Before the OpenChewy (CHWY), est. EPS $0.19Photronics (PLAB), est. EPS $0.48The Campbellâs Company (CPB), est. EPS $0.42
+
+15:00 GMT: Existing Home Sales, forecast 3.67B (prior 3.75M)15:00 GMT: Final Wholesale Inventories m/m, forecast 0.9% (prior 0.9%)15:30 GMT: Crude Oil Inventories, prior 3.3M19:00 GMT: Federal Funds Rate, forecast 4.25% (prior 4.00%)19:00 GMT: FOMC Economic Projections19:00 GMT: FOMC Statement19:30 GMT: FOMC Press Conference
+
+Broadcom (AVGO), est. EPS $3.83
+
+Analysts expect fiscal fourth-quarter revenue of $34.5 billion. Susquehanna anticipates modest upside to results and guidance, driven primarily by AI networking. Investors will also watch the companyâs AI revenue outlook and the potential impact of state-level data center moratoriums.
+
+Adobe (ADBE), est. EPS $6.33Jack In The Box (JACK), est. EPS $0.42Oxford Industries (OXM), est. EPS -$1.31Vail Resorts (MTN), est. EPS -$5.54
+
+Birkenstock Holding (BIRK), est. EPS $0.47Ciena (CIEN), est. EPS $2.08Lovesac (LOVE), est. EPS -$0.69
+
+13:30 GMT: Core CPI m/m, forecast 0.2% (prior 0.3%)13:30 GMT: Core CPI y/y, forecast 2.9% (prior 2.6%)13:30 GMT: CPI m/m, forecast -0.1% (prior 0.4%)13:30 GMT: CPI y/y, forecast 3.7% (prior 3.7%)13:30 GMT: Unemployment Claims, forecast 193K (prior 181K)15:30 GMT: Natural Gas Storage, prior -24B18:01 GMT: 30-year Bond Auction, prior 5.44|2.419:00 GMT: Federal Budget Balance, prior -404.1B
+
+Costco Wholesale (COST), est. EPS $4.93
+
+Wall Street expects fiscal 2027 first-quarter revenue of $74.8 billion. Investors will focus on membership fee income as paid member growth moderates and whether Costco can sustain core comparable sales growth in the 6% to 7% range.
+
+Planet Labs (PL), est. EPS -$0.02Stitch Fix (SFIX), est. EPS -$0.08
+
+No reports scheduled
+
+14:40 GMT: FOMC Member Barkin Speaks14:40 GMT: FOMC Member Goolsbee Speaks19:00 GMT: FOMC Member Waller Speaks19:15 GMT: FOMC Member Cook Speaks
+
+No reports scheduled
+
+Federal Funds Rate, 19:00 GMTFOMC Economic Projections, 19:00 GMTFOMC Statement, 19:00 GMTFOMC Press Conference, 19:30 GMT
+
+FOMC Member Barkin Speaks, 14:40 GMTFOMC Member Goolsbee Speaks, 14:40 GMTFOMC Member Waller Speaks, 19:00 GMTFOMC Member Cook Speaks, 19:15 GMT
+
+Traders expect a quarter-point rate hike Wednesday and will focus on policymakersâ projections and Fed Chair Kevin Warshâs comments for guidance on further increases in 2027. Fridayâs speeches provide additional opportunities to hear from Fed officials.
+
+Dow Jones: 50,760.79 (-0.03%), Support: 52-week SMA 50,394.57, 49,900.81, 48,757.73, 46,998.86, 45,678.06, 45,057.28, 43,538.41; Resistance: 50,871.60, 51,988.44, 53,710.61, 54,744.33
+
+Nasdaq: 24,186.78 (+0.24%), Support: 23,376.67, 22513.01, 21,253.39, 20,690.25, 19,726.62; Resistance: 24,207.00, 52-week SMA 24,755.08, 25,117.88, 25,732.63, 27,722.75
+
+S&P 500: 7,297.07 (-0.01%), Support: 52-week SMA 7,258.18, 7,080.72, 6,900.46, 6,882.66, 6,339.78, 6,316.91, 5,984.66; Resistance: 7,363.59, 7,477.09, 7,844.52
+
+The Dow Jones Industrial Average and S&P 500 closed above their 52-week SMAs, while the Nasdaq Composite closed below its 52-week SMA.
+
+Wednesdayâs Fed decision, projections and press conference will lead the calendar, followed by Thursdayâs CPI report. Broadcomâs results will test AI sentiment, whileCostcoâsreport will provide an update on membership income and comparable sales.
+
+Traders will watch the Fedâs outlook for 2027 rate hikes and the marketâs response to Broadcomâs results. The Dow and S&P 500 are holding above their 52-week SMAs, while the Nasdaq remains below its average. Failure to hold the weekly support levels would put the recent rebound under pressure.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 109
+Articles in last 60 days: 111
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -21028,6 +21144,136 @@ The important resistance level in the Nasdaq 100 is 28,000. As long as the index
 Jobs and inflation both look set to continue weighing on the Nasdaq 100. On the one hand, soft employment figures suggest that the scope for further rate increases may be limited. On the other hand, tariffs are likely to be inflationary. The Fedâs decision and comments on future rates on 9 December will be important.
 
 Investors also need to be more convinced that the enormous expenditure on semiconductors and related data centres is going to translate into good revenue and profit growth. The trend for the Nasdaq 100 remains upward in the long term, but the key resistance for the index is 28,000. A break above 28,000 may open the way for further upside. But a break below 25,300 may push the index toward the key support of 23,500. A failure to hold 23,500 will suggest deeper decline to 21,000.
+
+--------------------------------------------------
+
+Title : Silver Price Forecast: Gold-to-Silver Ratio Backs Recovery Outlook
+Date  : 2026-12-06
+
+Silver (XAG)has recovered from the lows of November after the soft employment numbers and more modest wage increases, which cast some doubt on the pace of further interest rate hikes. Comments at the December 9 FOMC meeting may therefore be significant in setting the tone for 2027. The decline in thegold-to-silver ratioindicates that silver is starting to outperform gold. There is scope for substantial further gains on the longer-term timeframes, but the silver price must break through the $50 to $55 area to open the way for further upside.
+
+Silver was higher on Friday, December 4, following weaker than expected job creation. The spot silver price gained over 6% last week and closed the week at $46.36 per ounce. The latest employment data has been discussed inprevious analysis.
+
+Non-farm payrolls declined by 6,000 as compared with the gain of 144,000 in October. Wages increased 3.0% over the year, compared with 3.2% in the preceding month. This suggests a continued slowing of wage growth. A gradual decline in the annual rate of wage growth would likely be seen as a reason for the Fed to be cautious on further rate increases. This would be supportive of silver.
+
+The US dollar and US bond yields dropped on Friday after the release of jobs data. The US dollar index was down 0.10% at 104.95 but was up close to 1% on the week. The 2-year US Treasury yield was down to 4.81% and the 10-year US Treasury yield was down to 5.02%.
+
+More important than the hike itself may be the tone of the Fedâs statement on December 9. The target range for the federal funds rate is 3.75-4.00%, so a 25 bp rise would take it to 4.00-4.25%. Inflation is running sufficiently high to justify further rises.
+
+Headline and core PCE prices in October rose 3.8% and 3.3% year-on-year, respectively. TheCPI data for Novemberwill be published on December 10, the day after the Fedâs decision. So silver may continue to rally following a 25 basis point rise if the Fed implies a smaller number of future rate rises than the market currently expects, but drop if it implies more.
+
+Short positions held by funds may also provide a source of buying pressure for silver. Managed money was net short 1,137 contracts as at 1 December, up from 915 on 24 November. If prices continue to recover, some of these may be bought back.
+
+The manufacturing sector should remain broadly supportive of silver demand. The ISM Manufacturing index was 55.4 in November, which is little changed from 55.5 and indicates expansion.
+
+The new orders sub-index increased to 56.9 from 55.5, which also indicates increased orders. Continued expansion of factories and stronger orders may support demand for silver in electronics and other industrial uses.
+
+The quarterly chart for silver shows that the silver price hit the long term support region near $37.50 in Q4 2026 and rebounded higher. This support is important because it is defined by ascending triangle pattern that was broken in 2025.
+
+This correction in silver in 2026 may be considered a retracement towards the breakout area. It offers good opportunities for long-term silver investors. The price has recovered above the $42 level of the red trend line after hitting the $37.50 support zone. This trend line stretches from the highs of 1980.
+
+In order to remain bullish in 2026, the silver price must close above the $50 area to support strong rally. However, if silver prices surge from current levels and close above the $60 level in Q4 2026, it will open the way for surge in early 2027. The formation of a cup and handle pattern in silver within the ascending triangle pattern also supports the strong bullish outlook.
+
+The importance of the $50 zone is also seen on the quarterly line chart. The chart shows the formation of cup and handle pattern. The price is currently above the neckline of this pattern. If prices remain above the $50 level on a closing basis in Q4, this will likely open the way for positive momentum in 2027. But the correction in 2026 was deep so prices may need time to consolidate before sustained recovery.
+
+To further understand the long-term bullish price action in the silver market, the monthly chart below shows the formation of an inverted head and shoulders pattern from September 2020 to May 2024.
+
+The price broke above the neckline of this pattern at the $28 level in May 2024. After consolidating above this neckline until April 2025, the price broke above the $35 level and surged higher to mark a record high in January 2026.
+
+After marking the record high in January, silver prices have remained within descending channel pattern. The recent low at $38.19 in November formed at the lower boundary of this pattern and was followed by strong rebound. The price has also formed bullish hammer candles on theweekly and daily charts. This suggests a strong rally in silver prices in December 2026.
+
+A break above this descending channel pattern at the $55 area will likely open the way for strong surge in silver prices towards the $70 level. A confirmed break above $70 will open the way for another rally towards record high. On the other hand, if prices break below $40, it will likely suggest another round of correction towards the $35 area before marking a final bottom.
+
+The gold to silver ratio helps assess the performance of silver relative togold (XAU). The ratio often peaks when gold and silver prices form a bottom. Similarly, a low in the ratio can signal major peak in gold and silver prices. The chart shows that silver prices formed a low in 2023 while the ratio formed a peak, followed by strong rally.
+
+The formation of a peak in the ratio in October 2008 also confirmed a strong bottom in gold and silver prices. The major peaks in the ratio in March 2020 and April 2025 also coincided with strong bottoms in gold and silver prices.
+
+Similarly, when the ratio formed a low at 30.48 in April 2011, the silver price peaked near $50. When the ratio formed a low at 43.408 in January 2026, the silver price peaked at $120 and began a correction of more than 50%.
+
+Based on these observations, silver prices may form a major low when the gold to silver ratio forms a major peak. It is interesting to note that the ratio formed a high at 89.71 which acted as resistance in November 2026. Then the ratio began a correction towards 82 in December. If the ratio continues to drop from this level and breaks below the 73 area, it will likely strengthen the case for bottom in silver prices and a strong rally.
+
+The importance of resistance in the gold to silver ratio is also highlighted in the weekly chart. The ratio has formed an ascending channel pattern from the lows of April 2011. It reached the key resistance area in November 2026 after marking low in January 2026. The ratio is now dropping from this resistance area and moving lower. If it breaks below the 73 level, it may increase the possibility of stronger rally in silver prices.
+
+Silver was supported by signs of softening job creation, the correction in the US dollar and US bond yields on Friday. The next move in silver prices may be impacted by the Fedâs projections about the interest rates during the upcoming Fed meeting. There would be scope for silver to rise further after the 25 basis points increase if the Fed implied that rate rises would be more measured during 2027. On the other hand, if inflation continues to run high, interest rates may remain at higher levels.
+
+From a technical perspective, the outlook for silver remains bullish in the long term. The price is moving to $50. A close above $50 in Q4 2026 would suggest the possibility of a strong rally in 2027. A break above $55 will open the way for a rally towards $60 and $70. A break below the 73 level in the gold-to-silver ratio would increase the possibility of a stronger rally in silver prices. On the other hand, a break below $40 in spot silver will suggest that silver price may drop towards $35 before moving higher.
+
+Read more:Silver Hits $46 Despite Dollar and Yield Gains
+
+--------------------------------------------------
+
+Title : Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs
+Date  : 2026-12-06
+
+The Federal Reserve is widely expected to hike rates by 25 basis points at the December meeting. The soft employment data and the deceleration of wage growth all point to the need for prudence on the part of the Fed. But the robust demand for many types of services and inflation running well above target would support higher rates. The bigger question is the potential path for rates over 2027. Therefore, the Fedâs guidance on this may be more important to the US dollar than the December decision.
+
+The Fedâs current target range is 3.75%-4.00%. A quarter-point increase atDecember 8-9 FOMC meetingwould take this to 4.00%-4.25%. As of Dec 4, CME was implying 94.6% chance of this increase, versus only 5.4% for a rise of half a percentage point. These odds are constantly shifting as traders alter their views.
+
+The disappointing employment report will encourage the Fed to be careful. But just one employment report is not enough to offset the elevated levels of inflation and robust demand for many services. In my view, the data supports quarter-point increase and makes it harder to justify a faster increase.
+
+The projections for the interest rates for 2027 will matter more than the decision itself. The market will look at how many rate hikes are projected over coming years. The CPI data for November will be released on 10 December after the Fedâs decision. This data could influence expectations for later meetings.
+
+US nonfarm payrolls fell by 6,000 in November as per the latest data for November from the BLS. October had seen an increase of 144,000 jobs. Payroll growth has averaged just 47,000 per month over the last 3 months. At this rate, itâs questionable whether the Fed should be raising rates by much more.
+
+On an annual basis, employment is up about 0.48% year on year as seen in the chart below. This is slightly below the 0.51% increase over the 12 months to October. However, the positive picture over 12 months should not disguise the weakness of the most recent print.
+
+The unemployment rate dropped to 4% in November as compared to 4.1% in October and 4.5% in the previous year. The labor force participation rate also dropped to 61.8% as compared with 62.5% last year. The drop in participation can reduce unemployment without strong hiring. The Fed needs to look at both statistics before concluding that employment conditions have improved.
+
+The average workweek for all private industries was 34.4 hours, unchanged for the third consecutive month. The average was 34.3 hours for July. But the overtime in manufacturing rose to 3.2 hours in November as compared with 3.1 hours in October and 3.0 hours in September. This indicates that there might be increased activities in the factories but no clear sign of lengthening workweeks overall.
+
+The chart below shows that the combined jobs in manufacturing and construction show a strong uptrend, which suggests strong growth in the cyclical sector. The jobs increased by 13,000 in manufacturing to 12.697 million and by 8,000 in construction to 8.372 million. This data argues against reading too much significance into overall decline in employment in November.
+
+Job vacancies continued to rise, with 7.739 million reported in October, compared with 7.525 million in September and 7.190 million in August. So there is considerable appetite for labor, despite the rather low level of net job growth. All of this argues for some prudence in reading too much into any single monthâs payrolls.
+
+The average hourly earnings increased 0.2% in November to $38.10 an hour. This represents an increase of 3.0% from year earlier, which implies some easing of wage gains. This suggests that the wage growth is moderating and eases the possibility of larger rate increase. But it is clearly not enough to conclude that inflation will fall to 2%.
+
+On a six-month basis, the picture is a bit stronger. Annualizing the increase from $37.49 in May to $38.10 in November yields about 3.3%. This is above the latest annual growth rate but it does not show a sharp surge in wages. This means that the Fed may look further to the inflation reports to understand the latest trends of inflation as the oil prices remain volatile.
+
+The Services PMI increased to 55.8 in November as compared with 54.5 in the previous month. This is the highest level since February. The reading remains above 50 consistently which indicates growth in the sector. The increase suggests that the economy still has enough demand to absorb some additional tightening.
+
+The component measuring new orders increased sharply to 61.9 from 55.9 which indicates healthy growth in orders in November.
+
+The employment index declined to 48.9 from 51.4 and so was again in contraction territory. This suggests that businesses are happy to take on more work, but reluctant to create additional jobs. That is one reason for the lack of strong employment gains.
+
+The prices paid index dropped to 68.5 from 73.0, so cost increases became less widespread. Nevertheless, this was still a very high level, and the average over the past 12 months increased to 69.5. This means there are continued indications of rising costs, which may support gradual increase in interest rates.
+
+Inflation will be the key driver of interest rates over the course of 2027. Headline and core PCE inflation continue to run well above the 2% target rate. So weak employment gains have not shifted the discussion toward near-term rate cuts.
+
+Crude oil prices dropped significantly in November. BothWTIandBrentfell by around 20% during the month. If this continues, it should provide some relief to the cost of gasoline as well as many other costs of doing business. However, both benchmarks are still running well above their levels 12 months ago, so there has been only partial relief from the original oil price spike.
+
+Shipping through the Strait of Hormuz is still at risk while these attacks continue. And any major escalation in the Middle East would likely send oil prices back up and add to the cost of shipping goods. All of this would argue for higher rates for longer.
+
+The US dollar closed the week near 104.95 after the drop following the jobs data on Friday. But the US dollar gained around 1% over the week after the drop on Friday. The 2-year US Treasury yields and 10-year Treasury yields remain elevated which suggests the high cost of borrowing.
+
+I think that the expected increase in interest rates by 25 basis points in December may provide limited support to US dollar. The strong support in the US dollar may come from the guidance that points to more increases than the market expects in 2027. These expectations may lift US Treasury yields and attract demand for dollar assets. But the cautious message about hiring may lower the expected path of rates and weigh on the currency.
+
+From a technical perspective, the US dollar index has reached the resistance area on the monthly chart near the 105 level. This resistance is defined by the descending trend line that stretches from the highs of September 2022. A clear break above the 106-107 level would suggest strong rally towards the 109-110 level. But a rejection from here could trigger drop in the USD index towards the 100-101 level again.
+
+The 10-month moving average has moved above the 20-month moving average, which suggests positive trend in the short term. But the index must break the key resistance levels to suggest the upside move. A break below the 98 level will suggest strong drop in the USD index towards the 96 level.
+
+The weekly chart for the USD index also shows the importance of the current resistance. The key resistance remains near the 105 level and a break above this level will push the index towards the 106-107 level. This resistance is defined by the descending trend line that stretches from the highs of September 2022.
+
+However, the RSI indicator shows that the index has reached overbought levels. Therefore, the possibility of a correction remains high. A break below 104.75 will suggest further downside towards the 103 level.
+
+The inflation in the Euro area slowed to 3.7% in November, which is down from 4.0% the previous month. With the ECB deposit rate at 2.5%,EUR/USDwill be vulnerable to further falls if the market becomes convinced of several more sizeable increases in US rates.
+
+The strong rally in the US dollar index has pushed EUR/USD lower and the pair has continued to drop towards the key support level of 1.074 after breaking below the 1.11 level. The chart shows that the pair formed bearish price pattern from June 2025 to August 2026 as the US dollar index produced a bottoming pattern during the same period.
+
+A break below 1.074 will open the way for further downside in EUR/USD. If prices try to rebound from here, the next resistance in EUR/USD will likely be the 1.11 level. A break above 1.11 will suggest a move towards the key resistance area of 1.1330.
+
+The policy rate set by the SNB is still 0%. As inflation was 1.4% in November, there is little need for the SNB to tighten in line with the US. The wide interest rate differential would therefore favour continued USD strength against the CHF but safe-haven buying could offset this to some extent.
+
+From a technical perspective,USD/CHFhas formed a rounding bottom pattern from May 2025 to November 2026. The pair broke above the 0.84 level in November and is now pushing towards the first resistance at 0.8590. A break above 0.8590 will push the pair towards the 0.8825 level. A break above 0.8825 may push the pair towards the key resistance of 0.92.
+
+The emergence of a rounding bottom pattern suggests positive price action in the pair. This pair is supported by the strength in the US dollar index. If the US dollar index continues to accelerate above the 107 level, it may keep USD/CHF higher.
+
+However, the RSI indicator shows overbought levels, which suggests that a correction may follow in the pair. Immediate support in the pair remains between 0.84 and 0.8450.
+
+I expect the Fed to raise interest rates by 25 basis points in December. The soft level of hiring and modest wage increases suggest that they might remain cautious on faster tightening. But the robust underlying services activity means rate hikes cannot be ruled out as long as inflation remains sticky. The weak hiring coupled with falling inflation would tilt the balance towards no further tightening and lower oil prices would support this outlook.
+
+The next move in US dollar will depend on how the Fedâs 2027 rate projections compare with current market expectations. The indications of greater tightening would push yields higher and support the US dollar. But greater emphasis on the weak labour market would be negative. The US dollar index faces resistance at 105. A break above this level may push the index to 106 to 107. But a break below 104.75 could push the index to around 103.
+
+Read more:December Fed Hike Bets Support US Dollar
 
 --------------------------------------------------
 
