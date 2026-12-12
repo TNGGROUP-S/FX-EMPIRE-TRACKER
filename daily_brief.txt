@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 12, 2026 — 05:42
+Generated: December 12, 2026 — 23:55
 Articles from: 2026-10-13 to today
 ======================================================================
 
@@ -16411,7 +16411,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 111
+Articles in last 60 days: 112
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -21570,6 +21570,63 @@ The growth in the US remains strong which may support company earnings, but pers
 Funding conditions have generally eased since month-end so there is less urgency over any short-term liquidity squeeze. But renewed funding pressure may see equities come under some further selling pressure. Technology and chip stocks need to recover to support the broader market. If the technology and semiconductor stocks show further weakness, it could deepen the broader market decline.
 
 Overall, the outlook for S&P 500 in the long term depends on buyers defending support near 7,000. A break above 7,200 would suggest a move to 7,500, followed by 7,800. But a confirmed break below 7,000 would weaken the price structure and increase the risk of decline toward 6,300.
+
+--------------------------------------------------
+
+Title : Dow Jones Forecast: Pressure Builds Below 50,000 After Fed Hike
+Date  : 2026-12-12
+
+TheDow Jones Industrial Averagefinished the week below 50,000, pressured by fears of higher interest rates and questions over how businesses will finance their AI initiatives. Attention will be on the G20 meetings, which may provide some clarity on whether the tariff truce between the US and China will be extended. The earnings fromOracle Corp. (ORCL)andMicron Technology Inc. (MU)will also provide some clues about the AI spending. In my view, a daily close above 50,000 in Dow Jones will support a recovery, while a break below 48,000 will suggest deeper decline.
+
+President Trump stated that the current truce with China would be extended beyond its expiry date of 10 January 2027. The Chinese government had only confirmed that President Xi planned to travel to Miami for the G20 meeting. This truce limits the aggregate level of additional US tariffs to 20%, on top of existing rates of duty.
+
+An extension of the current arrangement would therefore remove some of the uncertainty over rising costs of goods from China for many Dow companies. Reductions in current rates of duty on selected products would be beneficial.
+
+Higher or lower US tariffs on Canadian aluminum would have a significant impact on many industrial companies. The Midwest aluminum premium had dropped about 18% over the previous 30 days to 90 cents per pound on expectations of reduced or no tariffs. In the first 10 months of 2026, Canada was the source of 57% of total US aluminum imports.
+
+However, PM Carney indicated there had been no meaningful breakthrough in discussions since November. Aluminum prices could therefore rise materially if expectations prove overly optimistic.
+
+The Fed increased interest rates by 25 basis points to 4%-4.25% on 9 December. The median projections imply two more quarter-point hikes in 2027.
+
+The headline CPI in November dropped by 0.08% month over month as seen in the chart below. Energy prices dropped by 4.56% in November and pulled the monthly change in headline CPI below zero. Headline inflation remained at 3.7% year over year. Core CPI rose 0.24% month over month and 2.9% year over year. But food prices climbed at an annualized rate above 5.5% over the last two months.
+
+The chart below shows that the sticky prices, excluding Shelter, also jumped to an annual rate of 3.1% from 2.9% in October. This suggests that the underlying pressures may persist.
+
+The two-year US Treasury yields closed Friday at 4.76% and the 10-year Treasury yields finished near 4.88%. The chart below shows that the two-year Treasury yield was about 51 basis points above the upper end of the Fedâs 4%-4.25% target range.
+
+The Chicago Fedâs financial conditions index has risen since early November. This uptrend indicates some tightening while conditions remain looser than their historical average.
+
+The US ran a deficit of $586.6 billion in October and November 2026 and paid $210 billion in net interest. Heavy federal borrowing could keep long-dated rates elevated, so corporate borrowing costs may remain high.
+
+Concerns about AI funding have weighed on the Dow. Nscale began winding down construction at the facility in West Virginia for Anthropic while it seeks financing. On Thursday,Caterpillar Inc. (CAT)dropped 7.8% andNvidia Corp. (NVDA)dropped 5.5%.Bloomberg reportedthat Blue Owl shelved the planned sale of Stack Infrastructureâs Asia-Pacific data centers after a valuation disagreement. The deal was expected to be worth $20 billion to $25 billion, including debt. The earnings from Oracle and Micron next week may also provide some indication of the level and funding of AI capex.
+
+The weekly chart for the Dow Jones shows that the index reached a record high of 54,778.45 in August 2026 and triggered a strong drop. Last week, the index closed below the 50,000 level, which suggests bearish pressure in the short term.
+
+This suggests the index may continue to decline towards the 45,000 level. The 45,000 level remains the key support for the Dow Jones. This support is defined by the lows formed in March 2026 and the highs of February 2025.
+
+The RSI also failed to break above the midline as the Dow Jones broke below the 50,000 level. This suggests that the direction for the index remains negative in the short term.
+
+The daily chart for the Dow Jones shows that the index has been trading within ascending broadening wedge pattern since August 2025. The recent drop in the index was triggered at the resistance of the 50-day SMA. The index failed to break above the 51,449 level on December 2, 2026. The index has shown negative price action by forming peaks in August and November 2026.
+
+A recovery above 51,449 will likely open the way for strong rally towards 53,700 and then 55,000. The immediate support for the index remains at 48,000. A break below 48,000 will increase the likelihood of sharp drop towards the 45,000 level.
+
+The 4-hour chart for Dow Jones shows that the index has hit the short-term support at 49,000 and is consolidating. A break below 49,000 will increase the risk of a drop to 48,000. However, a break below 48,000 will suggest a deeper decline to 45,000. The price action remains negative as the index is consolidating below the 51,449 level.
+
+Bank stocks continued to be a drag. The S&P 500 bank index fell another 0.8% on Friday, leaving it over 20% below the highs of August 2026. Banks have a significant weight in the Dow, with Goldman Sachs alone accounting for around 9.5%. The chart below shows that the bank index has hit the key support region at the ascending trend line that stretches from the highs of January 2018.
+
+A confirmed break below 785 on a monthly basis will likely initiate another drop in the bank index toward the 730 level. But a recovery above 855 will likely signal further gains. The continued bearish momentum suggests a negative trend in the index.
+
+Over the past week, the small-cap Russell 2000 index dropped 4.6%. Sustained strength in both banks and small caps would indicate broader based buying.
+
+Trading volume may be high on 18 December as stock options, index options and index futures expire. According toSaxo Bankâs estimateson Friday, S&P 500 options implied a move of about 3.1% in either direction by expiry. A Dow rebound would be more convincing if it continued beyond expiry.
+
+The Dow Jones currently trades below the key level of 50,000. The RSI below 50 on the weekly chart suggests that the index may continue to drop in the short term. A break below 49,000 will suggest further weakness to 48,000. A break below 48,000 will open the way for 45,000.
+
+An agreement to extend the current US-China truce would likely provide some support by easing concerns about the high cost of imports. A failure to reach the agreement would probably leave the market hesitant to commit to the upside, particularly given current US tariffs on some Canadian aluminum products. The high 10-year Treasury yields may also limit the rebound in Dow Jones. The drop in energy prices pulled the headline CPI lower in November. Core inflation also remains elevated which supports the case for continued high interest rates.
+
+The earnings from Oracle and Micron Technology may be important this week. The evidence of continued capital expenditure on AI systems might be positive for many semiconductor and capital goods stocks. Any suggestion of project delays could trigger more selling. A daily close above 50,000 may push the index towards 51,449. A break above that zone could take the Dow Jones to 53,700 and then 55,000.
+
+Read more:Fed Hike and Tech Selling Put 7,000 in Focus
 
 --------------------------------------------------
 
