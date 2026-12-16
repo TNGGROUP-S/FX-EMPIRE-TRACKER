@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 16, 2026 — 15:15
+Generated: December 16, 2026 — 22:59
 Articles from: 2026-10-17 to today
 ======================================================================
 
@@ -3044,7 +3044,7 @@ A bullish breakout above $3.95 can open $4.02, then $4.10, where the December 11
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: BRUCE POWERS
-Articles in last 60 days: 50
+Articles in last 60 days: 51
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver (XAG/USD) Price Forecast: $55.40 Support Puts Bearish Trend at a Crossroads
@@ -3886,6 +3886,25 @@ What makes that scenario more interesting is the recent attempt to reclaim the 2
 On the downside, a decisive decline below $3,641 would signal bearish continuation of the short-term decline and potentially trigger a weekly bearish reversal on a closing basis. That would break the developing pattern of higher weekly lows, adding to the bearish wedge implications. The first downside target is then the 61.8% Fibonacci retracement at $3,590.
 
 Lower down is a range of support beginning near the 78.6% retracement of the recent advance at $3,518 and extending to a weekly low of $3,503 from four weeks ago. For now, the ability to hold $3,641 and reclaim $3,748 will be important in determining whether gold can recovery or whether the bearish wedge breakdown leads to another test of the December low at $3,426.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold (XAU/USD) Price Forecast: Bearish Momentum Puts Key Support at Risk
+Date  : 2026-12-16
+
+Goldcontinued to edge lower on Wednesday, reaching a 10-day low of $3,613 and establishing a lower daily high at $3,706. This put gold below the 50% retracement of the prior advance at $3,640, which had provided support just three days earlier before two days of consolidation followed. Key dynamic support near the 20-day moving average had been tested the previous several days but Wednesdayâs decline puts it at risk of failing.
+
+A daily close below Fridayâs low of $3,641 would confirm a bearish continuation signal and increase the chance for lower levels to be tested. That would also indicate that support at the 20-day moving average has likely failed, potentially accelerating bearish momentum, since a failed breakout can lead to sharp moves in the other direction.
+
+The bearish trend reasserted itself last Thursday with a breakdown from a rising bearish wedge. That followed the establishment of a lower swing high at $3,854, as prior support near the previous trend low was tested as support and it held. Subsequently, sellers regained control triggering the wedge pattern and the test of support near the 20-day moving average.
+
+The lower swing high demonstrated an acceleration in bearish momentum, as the advance was unable to test resistance near the declining trendline. That line, along with the 50-day moving average, represents dynamic resistance for the decline that followed the swing high of $4,697 in August.
+
+A decline below Wednesdayâs low of $3,613 will signal a continuation of the decline toward lower potential targets, beginning with the 61.8% Fibonacci retracement at $3,590. Further down is the 78.6% Fibonacci retracement at $3,518, which marks the upper boundary of a support range that extends to the recent new low of $3,462 reached in November. Several indicators converge within this zone, reinforcing its potential significance as support. The initial response when this area was tested was a sharp bullish intraday reversal. That session ended with a bullish hammer candlestick pattern, reflecting strong buying interest and a potentially significant support response.
+
+Nonetheless, a rally above Wednesdayâs high of $3,706 could lead to an advance to test resistance levels before further downside. The lower boundary of the rising wedge is one area to watch, as well as $3,823 and last Thursdayâs high of $3,843. A recovery toward these levels would provide an opportunity to assess whether buyers can regain control, or whether the prevailing bearish trend remains intact.
 
 If youâd like to know more about how to trade gold and silver, please visit oureducational area.
 
@@ -21758,7 +21777,7 @@ Read more:Central Bank Buying Meets Fed Hike Pressure
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: VLADIMIR ZERNOV
-Articles in last 60 days: 166
+Articles in last 60 days: 170
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : NASDAQ Index, SP500, Dow Jones Forecasts â NASDAQ Rebounds As Sandisk Gains 6%
@@ -26812,6 +26831,120 @@ From the technical point of view, USD/CAD failed to settle above the resistance 
 USD/JPYcontinues to move higher as traders bet that Fed will be more hawkish than BoJ. The Bank of Japan is expected to raise the interest rate from 1.25% to 1.5% on Friday, but traders bet that BoJ Decision will not provide support to the Japanese currency.
 
 Currently, USD/JPY is trying to settle above the resistance level at 162.00 â 162.50. In case this attempt is successful, USD/JPY will move towards the next resistance, which is located in the 164.00 â 164.50. It remains to be seen whether BoJ is ready to intervene to provide support to the Japanese yen.
+
+If youâd like to know more about how to trade forex, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : NASDAQ Index, SP500, Dow Jones Forecasts â NASDAQ Rallies As CoreWeave Soars 11%
+Date  : 2026-12-16
+
+SP500rallied as traders reacted to economic reports and used the recent pullback as an opportunity to buy tech stocks.
+
+Retail Saleswere unchanged on a month-over-month basis in November, in line with analyst consensus. The previous report was revised from +0.2% to +0.3%.  Retail Sales Ex Autos were also unchanged, compared to analyst forecast of -0.1%.
+
+Today, traders also had a chance to take a look atPMI datafor December. Manufacturing PMI decreased from 53.8 in November to 52.2 in December, compared to analyst forecast of 54.0. Services PMI declined from 53.8 to 51.7, while analysts expected that it would increase to 54.5. Numbers above 50 show expansion. The reports missed analyst expectations but did not put pressure on stocks in todayâs trading session.
+
+NAHB Housing Market Indexdecreased from 25 in November to 24 in December, compared to analyst forecast of 26. High interest rates continue to put pressure on the housing market.
+
+Tech stocks were among the biggest gainers in the SP500 index today. Traders rushed to buy shares of tech companies after recent pullback. Energy stocks have also gained ground as traders reacted to the rally in the oil markets. Interestingly, basic materials stocks were mostly flat despite the sell-off in precious metals markets. Consumer stocks pulled back as demand for safe-haven assets declined.
+
+Currently, SP500 is trying to settle above the resistance at 6980 â 6990. In case this attempt is successful, SP500 will head towards the next resistance level, which is located in the 7100 â 7110 range. A move above the 7110 level will open the way to the test of the 50 MA at 7133. RSI is in the moderate territory, so there is plenty of room to gain additional upside momentum in case the right catalysts emerge.
+
+NASDAQgained strong upside momentum amid rising demand for tech stocks.CoreWeave, which was up by +11%, was the biggest gainer in the NASDAQ index today. Memory chip stocks have also gained strong momentum as traders used the major pullback as an opportunity to increase their long positions at attractive levels.
+
+NASDAQ settled above the previous resistance level at 25,950 â 26,000 and moved towards the 50 MA at 26,367. If NASDAQ manages to settle above the 50 MA, it will head towards the next resistance at 26,550 â 26,600. On the support side, a successful test of the support level at 25,950 â 26,000 will push NASDAQ towards the next support, which is located in the 25,400 â 25,450 range.
+
+Dow Joneshas also moved away from multi-month lows amid strong rally in the equity markets.Nvidia, which was up by +2.7%, was the best performer in the Dow Jones index today.
+
+Dow Jones attempts to settle above the resistance level at 48,000 â 48,100. If Dow Jones manages to settle above the 48,100 level, it will head towards the next resistance at 49,000 â 49,100. A move above 49,100 will push Dow Jones towards the 50 MA at 49,556.
+
+For a look at all of todayâs economic events, check out oureconomic calendar.
+
+--------------------------------------------------
+
+Title : Natural Gas, WTI Oil, Brent Oil Forecasts â Oil Rallies Amid Fresh Attacks In the Middle East
+Date  : 2026-12-16
+
+Natural gasgains ground as traders prepare for tomorrowâs EIA report. The report is expected to show that working gas in storage decreased by -43 Bcf from the previous week.
+
+From the technical point of view, natural gas climbed back above the support levle at $3.85 â $3.88. If natural gas manages to stay above the $3.88 level, it will move towards the nearest resistance, which is located in the $4.00 â $4.03 range. This resistance level has been tested many times and proved its strength. A move above the $4.03 level will provide natural gas with a chance to gain additional upside momentum.
+
+On the support side, natural gas needs to settle below the support at $3.85 â $3.88 to have a chance to gain downside momentum in the near term. In this case, natural gas will head towards the next support level at $3.65 â $3.68. A successful test of this level will push natural gas towards the 50 MA at $3.60.
+
+WTI oilrallied as traders focused on tanker attacks in the Middle East and reacted to theEIA Weekly Petroleum Status Report. The report showed that crude inventories decreased by -2.1 million barrels from the previous week, compared to analyst forecast of +0.9 million barrels. Gasoline inventories increased by +3.1 million barrels, compared to analyst consensus of +2.1 million barrels.
+
+Strategic Petroleum Reserve declined from 267.1 million barrels to 263.1 million barrels as U.S. continued to sell oil from strategic reserves. Domestic oil production decreased from 14.215 million bpd to 14.202 million bpd.
+
+Recent reports indicated that drones attacked vessels in Iraqi territorial waters. A tanker was attacked near Saudi Arabia. Traders have ignored attacks on tankers in recent weeks, but decided to pay attention to such attacks today. Liquidity is thin ahead of holidays, so oil markets are volatile.
+
+Currently, WTI oil is trying to settle above the resistance level at $78.50 â $79.00. If WTI oil manages to settle above the $79.00 level, it will head towards the next resistance, which is located in the $82.50 â $83.00 range. RSI is in the moderate territory, so there is plenty of room to gain momentum in case the right catalysts emerge.
+
+On the support side, a move below the $77.00 level will open the way to the test of the nearest support level at $74.50 â $75.00.
+
+Brent oilhas also rebounded from multi-month lows as traders focused on the situation in the Middle East. It remains to be seen whether oil markets will be able to gain sustainable upside momentum as global supply keeps rising.
+
+The nearest resistance level for Brent oil is located in the $86.50 â $87.00 range. If Brent oil manages to settle above the $87.00 level, it will head towards the next resistance level, which is located in the $91.00 â $91.50 range.
+
+If youâd like to know more about how commodity markets work, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold (XAUUSD), Silver, Platinum Forecasts â Gold Retreats As Dollar Tests New Highs
+Date  : 2026-12-16
+
+Goldis losing ground as U.S. dollar rallies afterRetail Salesreport. The report showed that Retail Sales were unchanged in November, in line with analyst estimates. Retail Sales Ex Autos were also unchanged, compared to analyst forecast of -0.1%.
+
+U.S. dollar tests yearly highs as forex traders believe that Fed will continue the rate hike cycle in the upcoming months. BoE and ECB will release their Interest Rate Decisions tomorrow. Both central banks are expected to raise rates. However, the market believes that Fed will be more hawkish than BoE and ECB, which is bullish for the American currency. Strong dollar is bearish for gold and other dollar-denominated commodities as it makes them more expensive for buyers who have other currencies.
+
+Treasury yields moved higher, putting additional pressure on gold markets. The yield of 2-year Treasuries climbed above the 4.70% level, while the yield of 10-year Treasuries settled near 4.90%. Rising yields are bearish for gold that pays no interest.
+
+Currently, gold is trying to settle below the support level at $3630 â $3650. In case gold manages to settle below the $3630 level, it will head towards the next support level at $3530 â $3550.
+
+On the upside, gold needs to settle back above the $3550 level to have a chance to gain upside momentum in the near term. In this case, gold will head towards the resistance at $3780 â $3800. A move above the $3800 level will push gold towards the 50 MA at $3887.
+
+Silvermoved lower as traders focused on strong dollar and reacted to the pullback in gold markets. Gold/silver ratio climbed towards the 87.00 level, which was bearish for silver.
+
+Silver continues its attempts to settle below the support level at $41.50 â $42.00. If silver manages to settle below the $41.50 level, it will head towards the next support level at $38.00 â $38.50. RSI is in the moderate territory, so there is plenty of room to gain additional downside momentum in the near term.
+
+On the upside, a move above the $43.00 level will open the way to the test of the nearest resistance, which is located in the $44.50 â $45.00 range.
+
+Platinumdeclined amid broad pullback in precious metals markets. Palladium markets were down by -3%, which was bearish for platinum. Oil prices gained +3.5%, putting additional pressure on platinum. Rising oil prices are bearish for platinum, which is dependent on industrial demand.
+
+The technical picture remains unchanged as platinum continues its attempts to settle below the support level at $1280 â $1300. This support level has been tested several times and proved its strength. In case platinum manages to settle below the $1300 level, it will gain additional downside momentum and move towards the next support at November lows at $1200 â $1220.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : U.S. Dollar Soars After Retail Sales Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY
+Date  : 2026-12-16
+
+U.S. Dollar Index rallied as traders reacted to theRetail Salesreport. The report indicated that Retail Sales were unchanged in November, in line with analyst estimates. The previous report was revised from +0.2% to +0.3%.
+
+Traders also had a chance to take a look atPMI reports. Manufacturing PMI decreased from 53.8 in November to 52.2 in December, compared to analyst forecast of 54.0. Services PMI declined from 53.8 to 51.7, compared to analyst consensus of 54.5. Numbers above 50 show expansion.
+
+Currently, U.S. Dollar Index is trying to settle above the resistance at 106.20 â 106.35. In case this attempt is successful, U.S. Dollar Index will head towards the next resistance level, which is located in the 107.50 â 108.00 range.
+
+EUR/USDis losing ground as traders focus on Euro Area PMI reports. Euro Area Composite PMI decreased from 51.9 in November to 51.3 in December, while analysts expected that it would grow to 52.
+
+Traders also prepare for the ECB Interest Rate Decision, which will be released tomorrow. Analysts expect that ECB will raise the interest rate from 2.65% to 2.90%.
+
+EUR/USD is trying to settle below the support level at 1.0675 â 1.0690. In case EUR/USD manages to settle below the 1.0675 level, it will head towards the next support, which is located in the 1.0585 â 1.0600 range.
+
+GBP/USDremains under strong pressure as traders react to the inflation report from the UK. Inflation Rate remained unchanged at 3.6% in November, while analysts expected that it would grow to 3.7%. Core Inflation Rate has also remained unchanged at 2.8%, compared to analyst forecast of 2.9%.
+
+The Bank of England is expected to raise the interest rate from 4% to 4.25% tomorrow. It remains to be seen whether inflation data will have an impact to BoEâs decision. From a big picture point of view, traders believe that Fed will be more hawkish than BoE, which is bearish for GBP/USD.
+
+From the technical point of view, GBP/USD attempts to settle below the support level at 1.2750 â 1.2765. If GBP/USD manages to settle below the 1.2750 level, it will head towards the next support at 1.2635 â 1.2650. Iâd note that RSI is in the oversold territory, so the risks of a rebound are increasing.
+
+USD/CADgains ground as traders react to the pullback in precious metals markets. Gold is down by -2.1%, while silver pulled back by -2.6%. Other commodity-related currencies have found themselves under strong pressure in todayâs trading session.
+
+If USD/CAD settles above the resistance level at 1.4435 â 1.4450, it will head towards the next resistance at 1.4525 â 1.4540. RSI has recently moved into overbought territory, but there is enough room to gain additional upside momentum in case the right catalysts emerge.
+
+USD/JPYis moving higher as traders focus on general strength of the American currency and prepare for BoJ decision, which will be released on Friday.
+
+USD/JPY continues its attempts to settle above the resistance level at 162.00 â 162.50. If USD/JPY manages to settle above the 162.50 level, it will head towards the next resistance, which is located in the 164.00 â 164.50 range.
 
 If youâd like to know more about how to trade forex, please visit oureducational area.
 
