@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 18, 2026 — 04:58
+Generated: December 18, 2026 — 14:51
 Articles from: 2026-10-19 to today
 ======================================================================
 
@@ -4043,7 +4043,7 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: CHRISTOPHER LEWIS
-Articles in last 60 days: 184
+Articles in last 60 days: 187
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Crude Oil Price Analysis â Oil Prices Eye Higher Levels as US Crude Inventories Fall and Refinery Runs Rise
@@ -9158,9 +9158,90 @@ I do think Iâll be trying to take a long towards the $1,400 level. Breaking
 
 --------------------------------------------------
 
+Title : Oil Prices Surge After Reports of Iranian Strikes on 8 Tankers
+Date  : 2026-12-18
+
+NYMEX JanuaryWTIsettled Thursday at $81.51, up $3.17, or just over 4%, while the most active February contract, currently carrying 238,470 open contracts versus the 35,499 expiring in January, settled at $80.91, up $2.97, or 3.81%. By 6:30 a.m. EST on Friday, profit-taking had trimmed both contracts considerably, with losses exceeding 1%.
+
+Domestic fundamentals offer modest support rather than a squeeze. In its latest report for the period ending December 11, the EIA reported that commercial crude inventories, excluding the Strategic Petroleum Reserve,fell 2.07 million barrelsto a total of 422.48 million barrels, snapping a five-week build streak. Stocks currently sit 5.2 million barrels below the 2021-2025 seasonal average of 427.7 million and 1.9 million below last year.
+
+At the delivery hub inCushing, Oklahoma, inventories slipped 257,000 barrels to 24.23 million barrels, a fifth consecutive weekly draw. Regardless, U.S. supply remains formidable, with U.S. field production edging down just 13,000 barrels per day to14.202 million barrels a day, holding near what would be record territory, while the EIAâs latest physical Cushing spot reference stood at$77.73on December 15.
+
+WTIâs forward curve steepened sharply alongside Thursdayâs rally. The February-to-December 2027 backwardation settled at $9.71 per barrel and stood at $9.18 per barrel Friday morning, reflecting tight prompt balances against comfortable deferred supply.
+
+Speculators were caught leaning the wrong way entering this weekâs recent surge. CFTC data through Monday, December 14, showed managed moneynet short 7,675 WTI contracts, or 0.42% of open interest, with 140,312 longs against 147,987 shorts. The upcoming catalysts today will be the Baker Hughes rig count at 1 p.m. EST and the CFTC update at 3:30 p.m. EST.
+
+Although later in the day we will get a much clearer picture of whatâs going on, a rally at this point in time is more likely than not capped near the $83.50 level.
+
+Brentsettled Thursday at $89.66, up $3.48, or 4.04%, putting the global benchmark on pace for a weekly gain exceeding 5% if things stay the same. Early during the Friday session, the market drifted a little bit lower, but has since turned around to show signs of life.
+
+Maritime risk returned with force on Thursday after sources told Reuters that Iran had struckat least eight oil tankerswithin 24 hours, six of them carrying crude oil, marking the heaviest single-day toll on shipping since the conflict began. Tehran reports thattwo of the tankers hit minesduring ship-to-ship transfers under what it called a new phase of management in the Strait of Hormuz, asserting that vessels require Iranian military permission to transit.
+
+Even so, Danske Bank analysts noted Friday morning that reports of rising Saudi crude exports and a firmer U.S. dollar are capping how much war premium traders will chase. Beneath the geopolitical concerns, mid-term balances remain loose. The IEAâs December outlook projects a 2.5-million-barrel-per-day global oil surplus next year, even after trimming supply forecasts for Russia and Saudi Arabia, while OPEC trimmed its 2026 demand growth projection to just over 0.1 million barrels per day.
+
+That tug-of-war between immediate transit risk and deferred surplus is etched across the curve. Brentâs February-to-December 2027 backwardation stretched to $13.26 per barrel on Thursdayâs close, with the prompt February-March spread at $1.95 per barrel. Meanwhile, the same-month Brent-WTI futures spread blew out to $8.75 a barrel at Thursdayâs settlement, widening dramatically from the$5.60 physical spot spreadthe EIA recorded on December 15.
+
+The immediate resistance for Brent sits right around the $90 level, with psychological round-number supply sitting there. If the market can climb above there, then the next target Iâll be watching is the 200-day EMA sitting just below $92. Short-term pullbacks at this point in time would be anticipated and could end up being buying opportunities with the renewed hostility in the Middle East.
+
+--------------------------------------------------
+
+Title : Silver Price Forecast: Rising Yields Keep $40 Support in Focus
+Date  : 2026-12-18
+
+Silverâs proclivity to whiplash was on full display over the last 24 hours. COMEX March silver settled Thursday at $43.277, up $1.954, or 4.68%, from the Wednesday close. Front-month December settled at $43.322, up $1.941, or 4.69%, its largest single-day dollar and percentage gain since November 27 and the highest close since December 10. However, by 6:30 a.m. EST on Friday, silver had slid 2.15% to $42.78, underperforming gold on the retreat and leaving the contract down 2.16% over the last five sessions.
+
+Using the active futures, thegold-silver ratiowidened to 85.74 on Friday morning, edging up from 85.42 at the Thursday settlement. This elevated ratio underscores silverâs sensitivity to global monetary policy being tightened by multiple central banks at the same time. When the Bank of Japan hiked to 1.50% overnight, the ECB lifted its deposit rate to 2.75% Thursday, and U.S. 10-year real yields jumped 5 basis points to 2.86% alongside a4.99% nominal U.S. 10-year Treasury yield, industrial precious hybrids took the brunt of the macro repricing and devastation.
+
+With the U.S. dollar firming back towards the 106.131 level early on Friday and U.S. housing and the Philadelphia Fed manufacturing survey surprising to the downside, large funds remain reluctant to chase silver rallies while real yields threaten 3%. Even after the surge on Thursday, front-month silver remains 32.93% lower than 52 weeks ago and 62.35% off its January 26 record settlement high of $115.08.
+
+Beneath the paper sell-off, physical inventories are tightening noticeably, though.Registered COMEX silver stocks, metal warranted and immediately available for futures delivery, stood at 73.2 million troy ounces on December 17, down 28.6 million ounces, or 28.1%, over the last 30 days. That sits below 63.9% of all daily readings since 2023, coinciding with heavy December delivery demand approaching 50 million ounces and steady physical pull from India.
+
+Structurally speaking, the Silver Institute projects 2026 will mark thesixth consecutive annual global silver deficit, anchored by resilient solar photovoltaic, grid electrification, and data center hardware demand that continues to absorb metal whenever futures prices dip into the $40 range.
+
+Unlike gold, where funds remain solidly net long, silver speculators are positioned pretty defensively. CFTC data through Monday, December 14, putmanaged money net short 4,428 COMEX silver contracts, or 3.88% of open interest, deepening from a 3,400-contract net short on December 8 as longs fell to 14,078 against 18,506 shorts. That bearish tilt explains why Thursdayâs dollar dip triggered such a violent 4.7% short-covering burst, and why the CFTC report due at 3:30 p.m. EST today is a key catalyst.
+
+Any sign that funds expanded shorts further into Wednesdayâs $41.77 trough would keep the squeeze risk elevated if yields do cool. This would be especially true as liquidity thins ahead of the Christmas holiday next week.
+
+Although one could make an argument that we have been consolidating through the month of December, the question now is whether or not things will change anytime soon, and quite frankly, I think they donât.
+
+At this point, Iâm willing to jump in and short the market if it gets a short-term rally that shows signs of exhaustion. I suspect the $40 level to be a hard floor; anything breaking below there could really send the market plunging. Rallies at this point in time would need some type of cooling of interest rates to be sustainable, in my opinion.
+
+--------------------------------------------------
+
+Title : Gold Faces $3,600 Risk as Rates Push Real Yields Higher
+Date  : 2026-12-18
+
+Februarygoldsettled Thursday at $3,734.60, surging $95.80, or 2.63%, from Wednesdayâs $3,638.80 close, as the midweek dollar retreat began bargain hunting in the metals. Expiring December gold settled up $96.50 at $3,714.30.
+
+By 6:30 EST on Friday, February gold had dropped $66.60, or 1.78%, giving back two-thirds of Thursdayâs advance pretty quickly.
+
+Bullion is colliding with a synchronized global rate squeeze that has little room for passive carry. Overnight in Tokyo, theBank of Japanraised its policy rate by 25 basis points to 1.50% on a 7-2 vote. It is the third hike of 2026 and the highest benchmark rate since 1995 for Tokyo, while keeping guidance open for further tightening after November core ex-fresh-food CPI climbed to 2.6% year-on-year from 2.2%.
+
+Although Governor Ueda declined to set a timeline for the next move and the U.S. dollar hovered near Â¥161, the policy signal reinforced higher global funding costs. Hours earlier on Thursday, the European Central Bank delivered a 25-basis-point hike, lifting its deposit rate to 2.75% and raising the 2027 headline inflation forecast by 0.6 percentage points to 3.1%, alongside a 2.8% core projection.
+
+Even the Bank of Englandâs hold at 4% carried a hawkish edge, passing by a razor-thin 4-5 vote, with four policymakers dissenting for an immediate hike. Domestic macro data amplified the higher-for-longer repricing. U.S. initial jobless claims unexpectedly fell to 181,000 in the week ending December 12, a 57-year low, overshadowing softer readings on November housing starts, building permits, pending home sales, and the December Philadelphia Fed survey.
+
+With crude oilâs 4% jump stoking headline inflation worries, markets priced in roughly an 85% chance of a January 2027 Federal Reserve rate hike. Bond markets reacted forcefully on Thursday. The10-year U.S. Treasury nominal yieldsurged 9 basis points to 4.99%, knocking on the door of 5.00% yet again, while the 2-year climbed 10 basis points to 4.81% and the 30-year reached 5.38%.
+
+Crucially for the gold market, the10-year TIPS real yieldjumped 5 basis points to 2.86%, just 9 basis points shy of its 2026 peak of 2.95%, with 5-year real yields at 2.71% and 30-year real yields at 3.24%, even as the 10-year breakeven inflation rate widened 4 basis points to 2.13%.
+
+The U.S. dollar index is stabilizing Friday morning after slipping 0.5% on Thursday. Speculative funds have been swimming upstream against rising real rates. CFTC disaggregated Commitment of Traders data through Monday, December 14, showedmanaged money expanding its net longby 8,778 contracts to 107,629, which is 29.5% of open interest, driven by 7,664 fresh longs and 1,114 covered shorts.
+
+That positioning leaves late longs vulnerable to liquidation whenever real yields push toward 2.90%, maybe 3.00%.
+
+Traders now await todayâs CFTC update at 3:30 p.m. Eastern Standard Time, covering positions through December 16, to gauge whether midweek volatility already flushed out leveraged buyers. Liquidity will thin into next weekâs Christmas holiday, when COMEX gold settles early at 12:30 p.m. Eastern Standard Time on December 24.
+
+COMEX gold maintains a steady carry contango, with April 27 trading at $3,701.30, $33.30 over February, and June 27 at $3,728.50 Friday morning.
+
+Technically, February gold failed right below the $3,735 level, confirming that the zone still has plenty of stiff overhead resistance. Immediate support sits at Fridayâs $3,661 intraday low, followed by Wednesdayâs $3,638.80 settlement. A decisive close below those levels risks accelerating long liquidation toward the $3,600 level. Bulls must reclaim the area near $3,735 to neutralize the rate-driven pullback and restore upward momentum.
+
+All things being equal, we are still very much in consolidation, but with a negative tilt.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 144
+Articles in last 60 days: 145
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Silver Breaks Midpoint as Yields Climb
@@ -16618,6 +16699,59 @@ The key area early in the session is likely to be the potential resistance clust
 On the downside, a sustained move under the long-term 61.8% level at 26911.00 later in the session could lead to a retracement of the rally from 25811.50. Taking out 25811.50 will signal a resumption of the downtrend.
 
 More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Gold News: Fed Rate Hike Outlook and Strong Dollar Pressure Gold Prices
+Date  : 2026-12-18
+
+Spot goldis trading lower Friday and is heading for a second straight weekly loss as traders weigh the prospect of higher U.S. interest rates against a stronger dollar. Prices have fallen nearly 2% this week, with Federal Reserve officials giving traders little reason to expect a quick end to rate hikes.
+
+The Fed raised rates last week and projected at least two more increases in 2027. Since then, comments from officials have reinforced concerns that inflation remains too high.
+
+Chicago Fed PresidentAustan Goolsbee said Thursday that aggressive investment in artificial intelligence is contributing to persistent price pressures.His comments added to the case for keeping interest rates moving higher.
+
+Traders are pricing in roughly an 85% chance of a quarter-point Fed rate hike in January, according toCME Groupâs FedWatch Tool. Higher rates can pressure gold because the metal does not pay interest, making interest-bearing assets more attractive by comparison.
+
+TheU.S. Dollar Indexwas flat at 106.11 after pulling back from its highest level since March 2025. It fell 0.5% Thursday, its largest one-day decline in more than five weeks, partly as traders took profits during a stock market rally.
+
+Even with that setback, the index was up 0.6% for the week and on track for its eighth straight weekly gain. That would be its longest winning streak since July 2023.
+
+A stronger dollar makes gold more expensive for holders of other currencies. If the dollar resumes its climb, it could make it harder for gold buyers to build a sustained rally.
+
+Ricardo Evangelista, director and CEO of ActivTrades, said Fed officialsâ comments have been the more significant driver for gold, reinforcing expectations for a January rate hike and possibly more tightening in 2027.
+
+The Fedâs outlook is also drawing attention after decisions from two other major central banks. TheBank of Englandunexpectedly held rates steady and lowered its inflation outlook, while theEuropean Central Bankraised rates Thursday.
+
+The ECB signaled it may hold rates after its latest increase. Evangelista said a difference between the Fedâs policy path and those of other central banks could continue to support the dollar, creating another headwind for gold.
+
+There was also evidence of physical demand. Swiss customs data showed gold exports rose 16% from October to 125.8 metric tons in November, as shipments to India reached their highest level in 13 months.
+
+For now, the Fed outlook and the dollar appear to be the larger concerns. Next weekâsU.S. Personal Consumption Expenditures datacould test rate expectations. A stronger inflation reading could support the case for further hikes, while a softer report may give gold buyers some relief.
+
+Spot goldis trading lower early Friday as prices continue to consolidate for a sixth straight session as traders await the next major catalyst.
+
+The main trend is up according to the daily swing chart, but momentum is trending lower. A trade through $3823.34 will signal a resumption of the uptrend. Taking out $3570.99 will change the main trend to down.
+
+The minor trend is down. A trade through $3613.64 will signal a resumption of the downtrend. Taking out $3719.30 will change the minor trend to up. This could shift momentum to the upside.
+
+The short-term range is $3426.80 to $3823.34. Its retracement zone at $3625.07 to $3578.28 is providing support at $3625.07 to $3578.28. This weekâs minor bottom at $3613.64 was formed inside this zone.
+
+The minor range is $3823.34 to $3613.64. Its 50% level at $3718.49 is providing resistance. It may have had an influence on Spot goldâs inability to overcome $3719.30 on Thursday.
+
+The intermediate range is $4148.71 to $3426.80. Its retracement zone at $3787.75 to $3872.94 is resistance. It stopped a rally to $3823.34 on December 9.
+
+Long-term support zone is $3526.83 to $3037.04. The 50-day moving average at $3868.93 forms a potential resistance cluster with the intermediate 61.8% level at $3872.94.
+
+With the main trend up on the daily swing chart, my bias is to the upside. However, itâs a weak outlook due to the influence on momentum from the downtrend on the minor swing chart.
+
+A trade through $3719.30 then $3747.66 will strengthen my outlook, but the market will still face headwinds at $3787.76 to $3872.94. This zone includes the main swing top at $3823.34 and the 50-day moving average at $3868.89.
+
+The chart pattern suggests a sustained move over the intermediate 61.8% level at $3872.94 will be necessary to eventually trigger a surge into the long-term retracement zone at $4061.96 to $4211.85. The chart pattern also indicates that passive bidding may be supporting the uptrend, but itâs going to take a willingness to take out offers to drive it higher.
+
+My upside bias fails if the main trend changes to down on a break under $3570.99. At that point weâll see if the month long consolidation continues or if the downtrend resumes.
+
+If youâd like to know more about how totrade gold, please visit our educational area.
 
 --------------------------------------------------
 
