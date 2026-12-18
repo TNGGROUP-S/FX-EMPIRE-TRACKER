@@ -1,12 +1,12 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 17, 2026 — 20:27
-Articles from: 2026-10-18 to today
+Generated: December 18, 2026 — 04:58
+Articles from: 2026-10-19 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: ARSLAN ALI
-Articles in last 60 days: 107
+Articles in last 60 days: 109
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : US Dollar Price Forecast: Fed Hike Bets Fade, DXY Tests 102.18 as EUR/USD, GBP/USD Slip
@@ -3094,9 +3094,71 @@ In my opinion, the channel break matters more than the RSI reading near 66, but 
 
 --------------------------------------------------
 
+Title : Gold (XAUUSD) & Silver Price Forecast: Heraeus Sees a Floor, Can Gold Hold $3,651.63?
+Date  : 2026-12-18
+
+Gold has a slight bearish lean while it stays below the $3,710.22 pivot point, and is trading near $3,678 on Friday after the falling trendline from the December 10 high capped another rebound. A break below $3,651.63 would strengthen that view, while a close above $3,710.22 would invalidate it. Silver has the same lean below $43.66, with first support at $42.28 and its rising trendline lower, near $41.65.
+
+Central banks bought an estimated 675 tonnes of gold in the first nine months of 2026, 6% more than a year earlier,Heraeus Precious Metalssaid in its 2027 forecast. It expects that demand and stable ETF holdings to act as a price floor, and puts goldâs 2027 range at $3,250 to $5,000 an ounce.
+
+âWe expect gold and silver to regain momentum if real interest rates fall and investors return,â said Henrik Marx, Head of Trading at Heraeus.
+
+Speculators have started to return anyway. COMEX managed-money net longs rose 29.3 tonnes to 317.2 tonnes in the week to December 8, theWorld Gold Councilsaid. In my view, those fresh longs make gold more sensitive to next weekâs US data than to the central-bank floor, with November PCE inflation and the third estimate of third-quarter GDP due from theBEAon Wednesday, December 23, at 13:30 GMT.
+
+Heraeus expects photovoltaic silver demand to fall again in 2027, as high prices push solar makers to use less silver and switch some to copper. Power infrastructure, vehicle electrification, electronics and AI data centres should only partly offset the drop in solar and silverware demand, it said, and it puts silverâs 2027 range at $35 to $75 an ounce.
+
+Heraeus also noted that silver, as a smaller and less liquid market, tends to amplify shifts in investor positioning. In my opinion, with industrial demand softening, silverâs next move depends more on whether investors follow gold back in.
+
+The falling trendline from the December 10 high capped anothergoldrebound near the $3,710.22 pivot point, with the 200 moving average also close by, and price has slipped back below the 50 moving average to near $3,678. RSI is near 49 and below its signal line. I expect a test of $3,651.63, and a break there can open $3,612.00, the level where Wednesdayâs drop found buyers, then $3,570.13.
+
+On the upside, a close above $3,710.22 and the trendline would cancel the slight bearish lean and open $3,747.93.
+
+Sellers turnedsilverback below the $43.66 pivot point, and it is now trading near $42.78, under the 50 moving average. The 200 moving average sits higher, just under $44.47 resistance, and RSI near 47 has dropped below its signal line.
+
+First support sits at $42.28, with the rising trendline from the November 25 low lower, near $41.65. A close below $42.28 can open the trendline, then $41.30 and $40.01. Thus silver keeps a slight bearish lean below $43.66, and a break back above that level would end it.
+
+--------------------------------------------------
+
+Title : US Dollar Price Forecast: BoJ Hikes to 1.5%, DXY Holds 105.72 as EUR/USD, GBP/USD Rise
+Date  : 2026-12-18
+
+The US Dollar Index keeps a slight bullish lean while it holds the 105.72 pivot point, and is trading near 105.97 on Friday at the lower edge of its rising channel. EUR/USD has a slight bullish lean above 1.0721 as it tests the 1.0735 pivot zone, and GBP/USD has the same lean above 1.2780 as it presses against its falling trendline. USD/JPY has a slight bearish lean below 161.54 after breaking its December 8 channel, on the day the Bank of Japan hiked to 1.5%.
+
+The dollar index fell to 106.04 on Thursday after hitting 106.65 on Wednesday, its highest since March 2025, Reuters reported. Fed funds futures still implied an 85% chance of a quarter-point Fed hike in January, according to theCME FedWatch Tool.
+
+The Fedâs target range of 4% to 4.25% after the December 9 hike, a12-0 vote, sits above US inflation of 3.7% in November, with core prices up 2.9%, theBLSsaid. November PCE inflation is due from theBEAon Wednesday, December 23, at 13:30 GMT.
+
+TheECBraised its three key rates by 25 basis points on Thursday, taking the deposit rate to 2.75% from December 23. Euro zone inflation fell to 3.7% in November from 4.0% in October, and staff now see it averaging 3.1% in both 2026 and 2027 before reaching 2.0% in 2029, with core inflation at 2.8% in 2027.
+
+Asked whether policy is restrictive, Lagarde said: âI think itâs more of a borderline issue than a categorically restrictive characterisation of todayâs decision.â The euro rose 0.55% to $1.072 after the decision, Reuters reported. In my view, a deposit rate close to a point below inflation gives the euro a lift on the day but little lasting rate support, while the Fedâs range still sits above US inflation.
+
+The Bank of Japan raised its policy rate by 25 basis points to 1.5% on Friday in a 7-2 vote, a 31-year high, Reuters reported, with board members Toichiro Asada and Ayano Sato calling instead to keep rates steady. It was the BoJâs third hike this year, after June and September, and the first time since 1989 that it has raised rates three times in a year,Jiji Pressreported.
+
+Even at 1.5%, the policy rate sits below core inflation in Tokyo, which rose 2.9% in November, its fastest pace in 16 months, Reuters reported. Governor Kazuo Ueda holds a news briefing at 06:30 GMT, where traders will look for a signal on the timing of the next hike.
+
+TheBank of Englandvoted 5-4 to keep Bank Rate at 4%, with Andrew Bailey, Sarah Breeden, Swati Dhingra, Dave Ramsden and Alan Taylor in the majority, and Megan Greene, Clare Lombardelli, Catherine Mann and Huw Pill voting for 4.25%. The MPC said âa further increase as soon as February is possible,â and cut its projected inflation peak to around 4% in mid-2027 from around 5%. Bailey said âthe evidence to date does not add up to a strong enough case for a back-to-back rate increase this month.â
+
+The surprise hold first sent the pound down 0.6% to a fresh 20-month low against the dollar, but it then turned higher and was last up 0.29% at $1.28, Reuters reported. In my view, with four votes for a hike and February left open, the hold did little lasting damage to sterling. Novemberretail salesfrom the ONS are due at 07:00 GMT today.
+
+On Wednesday theUS Dollar Indexreached 106.65, the top of its rising channel, and it has since pulled back to the lower edge near 105.97. The 105.72 pivot point and the 50 moving average sit just below, and RSI has dropped to about 49, well below its signal line. A bullish breakout above 106.11 can open 106.44, then a retest of 106.65. Support is 105.72, then 105.43, and a close below 105.72 and the channel would end the slight bullish lean.
+
+After a steady rebound from the 1.0663 low,EUR/USDis trading near 1.0731, right at the 1.0735 pivot zone and the 50 moving average. The 200 moving average is well above, near 1.0830.
+
+RSI is near 59 and above its signal line. A close above 1.0735 can open 1.0757, then 1.0779. Even so, the lean is thin, and a break below 1.0721 support would cancel it and expose 1.0707.
+
+In my opinion, the poundâs recovery after the BoE hold looks real on the 1-hour chart, but it has not cleared anything yet.GBP/USDis trading near 1.2796, above the 1.2780 pivot point and the 50 moving average, and it is testing the falling trendline from the December 15 high inside a resistance zone that runs up to 1.2812. The 200 moving average is higher, near 1.2875, and RSI near 59 is above its signal line.
+
+A close above 1.2812 and the trendline can open 1.2833, then 1.2864. A break below 1.2780 would invalidate the lean and point back to 1.2760.
+
+USD/JPYbroke below the rising channel that had guided it higher since December 8, and a retest of the broken channel line near 161.67 failed on December 17. The pair is now trading near 161.11, under the 50 moving average. The 200 moving average sits lower, near 160. RSI is near 38 and well below its signal line.
+
+Resistance is 161.54, then 161.90 and 162.26, where this weekâs high stalled. A break under 160.97 support can open 160.58, then 160.16. Given this, USD/JPY keeps a slight bearish lean below 161.54, and only a close back above that level would change it.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: BRUCE POWERS
-Articles in last 60 days: 51
+Articles in last 60 days: 52
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver (XAG/USD) Price Forecast: $55.40 Support Puts Bearish Trend at a Crossroads
@@ -3957,6 +4019,23 @@ The lower swing high demonstrated an acceleration in bearish momentum, as the ad
 A decline below Wednesdayâs low of $3,613 will signal a continuation of the decline toward lower potential targets, beginning with the 61.8% Fibonacci retracement at $3,590. Further down is the 78.6% Fibonacci retracement at $3,518, which marks the upper boundary of a support range that extends to the recent new low of $3,462 reached in November. Several indicators converge within this zone, reinforcing its potential significance as support. The initial response when this area was tested was a sharp bullish intraday reversal. That session ended with a bullish hammer candlestick pattern, reflecting strong buying interest and a potentially significant support response.
 
 Nonetheless, a rally above Wednesdayâs high of $3,706 could lead to an advance to test resistance levels before further downside. The lower boundary of the rising wedge is one area to watch, as well as $3,823 and last Thursdayâs high of $3,843. A recovery toward these levels would provide an opportunity to assess whether buyers can regain control, or whether the prevailing bearish trend remains intact.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold (XAU/USD) Price Forecast: Recovery Faces Resistance After Wedge Breakdown
+Date  : 2026-12-17
+
+Goldhas remained stalled near support around the 20-day moving average and 50% retracement level on Thursday, following last Thursdayâs breakdown from a rising bearish wedge. Following the breakdown, it has been consolidating with a high of $3,748 and a low of $3,613. The wedge signaled a continuation of the larger bearish trend, suggesting that support near the recent low of $3,426 could be further tested.
+
+That low is the lower boundary of a support zone that begins near the 78.6% Fibonacci retracement of the recent advance at $3,518 and extends to the recent low. The zone is reinforced by several indicators, while the sharp intraday bounce that followed the low added to its significance as support.
+
+Unless the recent lower swing high of $3,854 is surpassed, the bearish trend structure dominates. However, in the near term, an initial pullback to test resistance following the wedge breakdown has yet to occur, and it could do so before lower prices are reached. Although the 50-day moving average, a key dynamic resistance target, is currently above the swing high, it is heading lower and is on track to fall below that level.
+
+That would add to its potential as an upside target, since it would be encountered before the recent swing high and therefore leave the bearish trend structure intact. It would also provide an earlier pivot for an extension of the advance and potentially serve as a stepping stone toward a bullish reversal above the $3,854 high.
+
+A decline below Wednesdayâs low of $3,613 would extend the short-term decline toward the 61.8% Fibonacci retracement level at $3,590 and possibly lower toward the relatively large support zone. Nonetheless, the confluence of multiple indicators pointing to support suggests that a lower swing high could develop before new lows, potentially setting the stage for a reversal signal above $3,854. Until that level is reclaimed, however, the bearish wedge breakdown remains the dominant technical signal.
 
 If youâd like to know more about how to trade gold and silver, please visit oureducational area.
 
@@ -9081,7 +9160,7 @@ I do think Iâll be trying to take a long towards the $1,400 level. Breaking
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 147
+Articles in last 60 days: 144
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Silver Breaks Midpoint as Yields Climb
@@ -9143,53 +9222,6 @@ More Information in ourEconomic Calendar.
 
 --------------------------------------------------
 
-Title : Nasdaq Index: AI Selloff Deepens as Chips and CoreWeave Break
-Date  : 2026-10-18
-
-TheNasdaqcame into Friday with the chip trade already under pressure. It left the session with the selling spreading through AI infrastructure, rising volatility and another inflation problem from oil.
-
-China competition is hanging over memory stocks.CoreWeavemade the cost of financing AI capacity impossible to ignore. None of that gave Nasdaq buyers a reason to step in before the weekend.
-
-At the close, theNasdaq Compositesettled at 26,140.03, down 572.99 or -2.15%.
-
-The index lost more than 4% for the week, its worst weekly break since June. This was not one bad session in a handful of chip names. The group that carried the Nasdaq higher is now being sold on several different arguments.
-
-TheNasdaq Composite Indexplunged on Friday, reaffirming its downtrend on the daily swing chart. Traders are now eyeing the next main bottom at 25802.96. The trend will change to up on a trade through the record high at 27722.75.
-
-On the upside, resistance is the retracement zone at 26536.32 to 26762.86. Inside this area is the 50-day moving average at 26631.21. This trading tool is both resistance and a trend indicator.
-
-The intermediate range is 24425.34 to 27722.75. Its 50% to 61.8% retracement zone at 26074.05 to 25684.95 was tested successfully on Friday when the market reached 26023.10 and rebounded slightly.
-
-The main trend is down according to the daily swing chart. The market is trading on the weak side of a short-term retracement zone at 26536.32 to 26762.86 and on the bearish side of the 50-day moving average at 26631.21. All of these factors support my bearish bias.
-
-The semiconductor trade did not find a floor Friday. TheVanEck Semiconductor ETFlost 3% and finished the week down 10%, its biggest weekly decline since April 2025.
-
-Broadcomfell 3.6%. ThePHLX chip indexposted an eighth straight loss.Micron,AMDandSandiskremained under pressure as traders kept looking at the supply side of the memory trade.
-
-The group had a powerful run when AI demand was the only part of the story that mattered. That changed this week. China competition gave sellers something concrete to work with after a long run in the shares.
-
-The Nasdaq recorded 263 new lows Friday and only 49 new highs. The break had moved beyond one company or one corner of the chip group. Sellers were working through the stocks carrying the biggest AI premium.
-
-CoreWeavefell nearly 12% Friday and about 25% for the week. Its debt is above 51 billion dollars, while bond yields moved above 15% during the selloff.
-
-The stock had been trading on the demand for AI computing power. It is now trading on the cost of building it. The demand story is still there, but the market is no longer giving the financing side of the trade a pass.
-
-That is the part of the selloff that matters for the Nasdaq. Investors are not just cutting memory exposure. They are looking at which AI companies need capital and what that capital is going to cost.
-
-TheVIXmoved above 22 Friday for the first time in four months. It came after the Nasdaq had already broken below its 50-day moving average and chip stocks had been falling all week.
-
-Volatility did not lead this move. It confirmed it. Traders were no longer treating the selling as a routine pullback after a strong run in technology.
-
-TeslaandMeta Platformsreport next week. The AI megacaps have been carrying the earnings story as well as the Nasdaq. Their numbers arrive after the market spent a week questioning the cost of the build-out.
-
-The chip group needs to stop breaking before the Nasdaq can stabilize. CoreWeave put the financing problem in front of traders, while oil kept the inflation issue alive. Those are separate trades, but both are hitting the same part of the index.
-
-The bias remains bearish with the Nasdaq in a daily swing-chart downtrend and trading below its 50-day moving average. Friday found buyers at the lower retracement area, but the rebound was small and the index closed on the weak side of the nearby zone. Sellers still control the trade unless buyers can take back that area and hold it.
-
-More Information in ourEconomic Calendar.
-
---------------------------------------------------
-
 Title : Natural Gas News: Mild Forecast and TCO Repair Pressure November Futures
 Date  : 2026-10-19
 
@@ -9240,164 +9272,6 @@ The November trend turned down after the break under $3.092. The two main tops a
 December has the weaker chart after failing at its 50-day moving average. The current setup is bearish with December natural gas futures on the weak side of the 50-day moving average during a swing-chart downtrend. The $3.448 to $3.394 area is Mondayâs first line. A recovery through the zone would ease the pressure. A break under it leaves $3.234 as the next major downside target.
 
 More Information in ourEconomic Calendar.
-
---------------------------------------------------
-
-Title : The Week Ahead: Meta, Tesla and Chip Earnings Put AI Trade to the Test
-Date  : 2026-10-18
-
-U.S. stocks gave back ground last week as the AI trade came under pressure. TheDow Jones Industrial Averageclosed at 52,002.41, down 0.67%. TheNasdaq Compositesettled at 26,140.03, down 4.48%, and theS&P 500closed at 7,659.44, down 1.95%.
-
-The AI trade is the immediate problem. Semiconductor and tech hardware shares were hit, whileCoreWeaveâsroughly $50 billion debt put financing for the AI build-out back in front of traders.Higher Treasury yieldsand the prospect of another Federal Reserve rate increase remain part of the pressure on technology.
-
-Earnings are the major event this week. S&P 500 companies are expected to post third-quarter earnings growth of more than 30%, according to LSEG IBES.Meta Platforms,Lam Research,Texas Instruments,Tesla,Netflix,GE AerospaceandProcter & Gambleare all due to report.
-
-The earnings calls will decide whether buyers come back to the AI trade or keep pressing the recent break.Weekly jobless claimsarrive Thursday, followed Friday byFlash Manufacturing PMI,Flash Services PMIandrevised University of Michigan consumer sentiment. The Federal Reserve is in its blackout period.
-
-Monday, October 19
-
-Earnings Before the Open
-
-Cleveland-Cliffs (CLF), $0.22 per share.Fifth Third Bancorp (FITB), $0.83 per share.
-
-Economic Releases
-
-14:00 GMT, NAHB Housing Market Index, forecast 31 (prior 32).
-
-Earnings After the Close
-
-BOK Financial (BOKF), $2.52 per share.Steel Dynamics (STLD), $5.48 per share.W.R. Berkley (WRB), $1.15 per share.
-
-Tuesday, October 20
-
-Earnings Before the Open
-
-GE Aerospace (GE), $2.00 per share.General Motors (GM), $3.69 per share.Halliburton (HAL), $0.58 per share.Northrop Grumman (NOC), $7.18 per share.RTX (RTX), $1.78 per share.
-
-Economic Releases
-
-12:15 GMT, ADP Weekly Employment Change, prior 24.8K.12:30 GMT, Building Permits, forecast 1.39M (prior 1.40M).12:30 GMT, Housing Starts, forecast 1.30M (prior 1.28M).14:00 GMT, Pending Home Sales m/m, forecast -0.4% (prior 0.3%).20:30 GMT, API Weekly Statistical Bulletin.
-
-Earnings After the Close
-
-Netflix (NFLX), $0.82 per share.
-
-Netflix is expected to report year-over-year earnings growth of 39% on revenue growth of 11.9% to $12.9 billion. The companyâs content strategy is the issue after management replaced its chief content officer and announced layoffs affecting about 1,000 employees.
-
-Wednesday, October 21
-
-Earnings Before the Open
-
-Abbott Laboratories (ABT), $1.42 per share.AT&T (T), $0.60 per share.CME Group (CME), $2.98 per share.NextEra Energy (NEE), $1.18 per share.
-
-Economic Releases
-
-14:30 GMT, Crude Oil Inventories, prior -8.6M.
-
-Earnings After the Close
-
-Meta Platforms (META), $5.94 per share.Tesla (TSLA), $0.45 per share.IBM (IBM), $2.86 per share.Lam Research (LRCX), $2.18 per share.Texas Instruments (TXN), $2.42 per share.
-
-Metais expected to report year-over-year earnings-per-share growth of 465.7% on 23.6% revenue growth to $63.35 billion. Traders will be listening for capex plans and whether Muse AI is producing enough growth to support the spending.
-
-Teslareported 486,532 third-quarter vehicle deliveries, above estimates of 461,000 to 462,000. Analysts expect earnings per share to fall 10.0% from a year earlier on revenue of $28.11 billion.
-
-Thursday, October 22
-
-Earnings Before the Open
-
-Honeywell (HON), $2.17 per share.Procter & Gamble (PG), $1.88 per share.Union Pacific (UNP), $3.47 per share.Valero Energy (VLO), $20.90 per share.
-
-12:30 GMT, Unemployment Claims, forecast 200K (prior 199K).14:00 GMT, CB Leading Index m/m, forecast -0.2% (prior -0.1%).14:30 GMT, Natural Gas Storage, prior 67B.
-
-Earnings After the Close
-
-Western Digital (WDC), $4.08 per share.
-
-Friday, October 23
-
-Earnings Before the Open
-
-American Express (AXP), $4.58 per share.SLB (SLB), $0.62 per share.
-
-13:45 GMT, Flash Manufacturing PMI, forecast 55.5 (prior 55.9).13:45 GMT, Flash Services PMI, forecast 58.0 (prior 58.8).14:00 GMT, Revised UoM Consumer Sentiment, forecast 46.3 (prior 46.3).14:00 GMT, Revised UoM Inflation Expectations, prior 4.7%.
-
-Earnings After the Close
-
-No reports scheduled.
-
-Weekly Dow Jones Industrial Average Index
-
-Dow Jones: 52,002.41 (-0.67%), Support at 50,546.54, 49,900.81, the 52-week SMA at 49,885.33, 48,757.73 and 45,057.28, Resistance at 52,645.44 and 53,140.77.
-
-Weekly Nasdaq Composite Index
-
-Nasdaq: 26,140.03 (-4.48%), Support at 26,074.05, 25802.96, 25,684.95, the 52-week SMA at 24,562.96, 24,425.34, 24,206.50 and 23,376.67, Resistance at 26,726.86 and 27,722.75.
-
-Weekly S&P 500 Index
-
-S&P 500: 7,659.44 (-1.95%), Support at 7,579.22, 7,541.19, 7,507.77, 7,313.92, 7,237.85, the 52-week SMA at 7,176.83 and 7,080.72, Resistance at 7,676.15 and 7,844.52.
-
-All major indices remain above rising 52-week SMAs, confirming an intact long-term uptrend.
-
-The earnings calendar puts the AI trade under a microscope.Meta,Lam Research,Texas Instruments,TeslaandIBMwill give traders an update on spending, demand and the cost of building AI capacity.Netflix,GE Aerospace,Procter & Gamble,American ExpressandSLBadd consumer, industrial and energy reads to the week.
-
-The Nasdaq starts the week closest to support after last weekâs sharp break. Strong results and capex plans that show a return on AI spending could bring buyers back to technology. Weak guidance or more concern over debt financing would keep pressure on the Nasdaqâs 26,074.05 and 25,684.95 support levels, with the S&P 500 and Dow support areas also in play.
-
---------------------------------------------------
-
-Title : Gold News: Softer Dollar Fails as December Rate Risk Caps XAUUSD
-Date  : 2026-10-18
-
-Goldhad thedollarworking in its favor Friday, but it did not have enough rate relief to turn the move into a rally. The greenback slipped as traders backed away from an October hike afterFederal Reserve Chair Kevin Warshdeclined to signal his next move. Gold buyers showed up early, then stopped at the first real test.
-
-The problem has not changed. October may be coming out of the rate trade, but December is not.Hot CPI and PPI reportsare still sitting behind the market, and traders are still pricing a strong chance of another increase before year-end.
-
-That left gold caught between a softer dollar and a Federal Reserve that has not finished with inflation. The metal held its recent lows, but the Friday bounce did not take out the offers needed to change the chart.
-
-On Friday,Spot Gold (XAUUSD)settled at $4,165.42, down $5.275 or -0.13%.December Comex Gold futuresfinished at $4,181.10, up $11.00 or +0.26%.
-
-Spot Goldfell late in the session on Friday after the buying dried up at $4,199.08 earlier in the session. The main trend is down according to the daily swing chart. A trade through the swing top at $4,217.40 will change the main trend to up. A move through the secondary higher bottom at $4,073.55 will reaffirm the downtrend and likely lead to a test of the main bottom at $4,066.54. Taking out $4,066.54 will signal a resumption of the downtrend.
-
-A 50% support cluster at $4,145.48 to $4,141.97 appears to be the key factor controlling the near-term direction. If it fails, sellers are likely to press the market into the two main bottoms. If buyers can sustain the move over this area, then they could take a shot at $4,217.40 and possibly turn the main trend higher.
-
-I donât see a quick breakout developing after a change in trend to up because of a resistance cluster at $4,217.40 to $4,233.10. Overtaking this could create some upside volatility with potential targets at a 61.8% level at $4,272.41, an intermediate 50% level at $4,319.60 and the 50-day moving average at $4,331.35.
-
-Although the main trend is down and the market is below the 50-day moving average, the formation of the two bottoms at $4,073.55 and $4,066.54 suggests there may be some passive bidding defending against a washout to the downside. However, until buyers start aggressively taking out offers, the market could continue to build a support base.
-
-December Comex gold futuresfinished higher on Friday, but well below its intraday high at $4220.40. This level fell short of the two main tops at $4242.30 and $4259.00.
-
-The main trend is down according to the daily swing chart. A trade through $4242.30 will change the main trend to up. The move will be reaffirmed if buyers can take out the next swing top at $4259.00.
-
-A trade through $4095.00 will signal a resumption of the downtrend. Taking out the $4091.20 main bottom will reaffirm the downtrend.
-
-The recent price action has been centered on a pair of 50% levels at $4175.10 and $4166.80. Trader reaction to this area is likely to determine the near-term direction. A counter-trend bullish scenario could develop on a sustained move over $4175.10. The bearish trend will be reaffirmed on a sustained move under $4166.80.
-
-The main trend is down, but the formation of the secondary higher bottom at $4095.00 and the recapturing of the two pivots at $4175.10 and $4166.80 suggest a support base may be forming. The bearish pattern is likely to change when traders aggressively take out enough offers to fuel a rally through a swing top instead of selling rallies against them.
-
-Warsh did not give traders a reason to price another move at the October meeting. FedWatch now shows an 84.5% chance the Fed leaves rates unchanged this month.
-
-That bought gold some time. It did not give the market a clean rate win.
-
-September CPIrose 0.6% for the month and 3.7% from a year earlier.Producer pricesrose 6.3% annually, their largest increase since 2022. The market is still pricing a 90% chance of a December rate increase.
-
-That is why the dollar break did not turn into a larger gold rally. The market has less concern about the next Fed meeting, but it has not backed away from the idea that borrowing costs will be higher before year-end.
-
-TheDollar Indexfell 0.22% Friday to 101.779 and was headed for its first weekly decline in more than a month. The 10-year Treasury yield finished near 5.08%, while the two-year yield slipped to 4.715%.
-
-Those moves gave gold a better backdrop than it had after the inflation reports earlier in the week. Buyers pushed Spot Gold to $4,199.08 and December futures to $4,220.40. Neither contract could stay there.
-
-That was the Friday trade. The dollar gave up some ground. Yields stopped climbing. Gold bounced, but it did not attract enough new buying to get through the nearby tops.
-
-The split between the two contracts showed the same hesitation. December futures finished higher, while Spot Gold settled slightly lower after the late-session pullback.
-
-The December rate decision remains the problem for gold buyers.A pause in October took pressure out of the immediate trade, but the hot inflation reports and December hike odds are keeping the metal from turning a softer dollar into a sustained rally.
-
-Spot Gold has a support cluster at $4,145.48 to $4,141.97 and two main bottoms below it at $4,073.55 and $4,066.54. The main trend remains down, but Fridayâs action showed buyers are still defending the lower part of the range. They need to take out $4,217.40 to change the main trend.
-
-December Comex Gold futures held above their $4,175.10 and $4,166.80 pivots into the close. The $4,242.30 swing top is the next chart decision, with $4,095.00 marking the secondary higher bottom under the market.
-
-If youâd like to know more about how totrade gold, please visit our educational area.
 
 --------------------------------------------------
 
@@ -16749,7 +16623,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 115
+Articles in last 60 days: 116
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -22018,6 +21892,43 @@ The emergence of this bullish price action suggests that the next move in silver
 Silver remains open to further downward moves despite a weaker US dollar as rising Treasury yields may limit the rebound. The expectations for higher interest rates due to high inflation may keep silver prices under pressure. Falling factory output may also suggest soft demand from industry. The supply deficit may support prices, but silver needs a sustained drop in the US dollar and better demand conditions to build a lasting recovery. The long-term outlook for silver remains bullish despite the correction in 2026. The long-term support zone remains the $28-$35 zone if $38 is broken.
 
 Read more:Central Bank Buying Meets Fed Hike Pressure
+
+--------------------------------------------------
+
+Title : Gold and Silver Price Forecast: Rebound Fades as Fed Hike Bets Persist
+Date  : 2026-12-18
+
+Gold (XAU)dropped to about $3,680 per ounce in early Asian trading on Friday and gave up some ground from Thursday. The price gained over 1% on Thursday due to the correction in the US dollar. High interest rate expectations may keep the US dollar strong and limit rebounds in gold prices.
+
+Comments from members of the Fed will continue to be important. Cleveland Fed President Beth Hammack stated on 17 December that she anticipates several further rate hikes during 2027. As of Friday, the market was pricing in 85% probability of a rate rise in January.
+
+The US jobs report on Thursday also drew attention. Initial unemployment claims fell by 14,000 to 181,000 in the week ending 12 December. Given holiday effects and problems with benefit filing systems in some states, this is probably an overstatement of the underlying decrease. Therefore, the data should be treated with caution. In my opinion, the recovery in gold remains vulnerable while markets expect Fed to raise rates further.
+
+The daily chart for spot gold shows that the price has been consolidating in tight range during the past five days after being rejected at the key resistance level of $3,850. This consolidation highlights weakness and suggests another drop to lower levels.
+
+As long as the price remains below $3,750 in the short term, the possibility of another drop towards $3,600 and $3,500 is high. A break above $3,750 may push the price back towards $3,850. But a break above $3,850 may open the way for further upside towards the $3,900-$4,000 area.
+
+The RSI indicator remains below the midline, which suggests a negative trend in the short term. The overall price still remains within the descending channel pattern that stretches from the highs of January 2026. Expectations of further Fed hikes may also be pressuring gold.
+
+The weekly chart for spot gold also shows that the price has created strong rebound from the long-term support level of $3,450. This support was defined by the horizontal support line that also coincides with lower boundary of the descending channel pattern.
+
+A break above $3,900 may push the price towards resistance at the $4,000 level. But the rejection at $3,850 may suggest that another drop may follow within this channel pattern. The short-term price movement suggests that the price may consolidate further in the short term before any significant move.
+
+The daily chart for spotsilver (XAG)also shows strong bearish pressure in prices below the $46 area. The price produced a low at $38.19 on 25 November 2026 and rebounded back towards resistance at the $47 level. However, the failure at the $47 resistance has triggered another drop in silver prices.
+
+Now, the silver price remains under pressure and looks likely to drop further towards the support area of $39-$40. A break below this support zone may push the price further down towards the $35-$37 region. The RSI indicator remains below the midline, which suggests a negative trend in silver prices.
+
+The weekly chart for spot silver also shows that the price has been trading within the descending channel pattern from the highs of January 2026. The rebound from support at the lower boundary of the descending channel pattern at $38.19 has pushed prices towards resistance at the midline of this descending channel pattern.
+
+The weekly chart shows that the $36-$40 zone remains the key support zone in the spot silver market. The price needs to recover above the $50 area to suggest strong move higher. The resistance at the upper boundary of the descending channel pattern remains at the $55 level. A break above $55 may open the way for strong rally towards the $70 area.
+
+Thegold-to-silver ratiois a good tool to identify the turning points in gold and silver prices. The ratio produced a low in January 2026 at the 43.40 level, when gold and silver prices produced a high. However, the quick rebound in the ratio has coincided with a strong correction in gold and silver prices.
+
+The ratio is trading near 86, below resistance at the 89.70 level. This resistance is defined by the ascending trend line that stretches from the lows of April 2011. If the ratio turns lower from this resistance, it would indicate that silver is outperforming gold.
+
+With the possibility of further rate rises by the Fed, the US dollar is likely to remain strong, which keeps the pressure on both gold and silver prices. If gold fails to recover above $3,750, it could drop to as low as $3,600 or $3,500. Meanwhile, silver may continue to drop to $39-$40 if the price fails to recover above $47. A break below $39 may push silver prices further down.
+
+Read more:Silver Rebound Faces Fed Risks as Dollar Eases
 
 --------------------------------------------------
 
