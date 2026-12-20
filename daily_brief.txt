@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 20, 2026 — 04:40
+Generated: December 20, 2026 — 14:17
 Articles from: 2026-10-21 to today
 ======================================================================
 
@@ -8943,7 +8943,7 @@ Nonetheless, I like the idea of buying short-term dips here. Short-term trades o
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 140
+Articles in last 60 days: 141
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Silver Breaks Midpoint as Yields Climb
@@ -16182,9 +16182,100 @@ More Information in ourEconomic Calendar.
 
 --------------------------------------------------
 
+Title : The Week Ahead: PCE Inflation Test Follows Stock Market Rebound
+Date  : 2026-12-20
+
+U.S. stocks rebounded last week after sharp daily swings. TheDow Jones Industrial Averageclosed at 49,574.63, up 1.19%. TheNasdaq Compositefinished at 24,888.18, up 5.51%, while theS&P 500settled at 7,301.33, up 3.33%.
+
+Inflation and theFederal Reserveâs interest-rate outlookremain in focus. The Fed raised rates by a quarter of a percentage point this month, and WednesdayâsPersonal Consumption Expenditures reportcould affect expectations for further increases in 2027.
+
+Investors also continue to question whether the returns from artificial intelligence infrastructure will justify the spending.PaychexandKB Homeare the two noteworthy companies scheduled to report earnings during the holiday-shortened week.
+
+The calendar features consumer confidence, PCE inflation,third-quarter GDPanddurable goods orders. U.S. stocks close early Thursday for Christmas Eve and remain closed Friday for Christmas.
+
+Earnings Before the Open
+
+No reports scheduled
+
+Economic Releases
+
+No releases scheduled
+
+Earnings After the Close
+
+No reports scheduled
+
+Earnings Before the Open
+
+Paychex (PAYX), est. EPS $1.28
+
+Economic Releases
+
+13:15 GMT: ADP Weekly Employment Change (prior 1.3K)15:00 GMT: CB Consumer Confidence, forecast 101.6 (prior 103.3)15:00 GMT: Richmond Manufacturing Index, forecast 4 (prior 3)21:30 GMT: API Weekly Statistical Bulletin
+
+Earnings After the Close
+
+KB Home (KBH), est. EPS $1.22
+
+Earnings Before the Open
+
+No reports scheduled
+
+Economic Releases
+
+13:30 GMT: PCE Price Index, November13:30 GMT: Core PCE Price Index m/m, forecast 0.2% (prior 0.3%)13:30 GMT: Final GDP q/q, forecast 4.3% (prior 4.3%)13:30 GMT: Final GDP Price Index q/q, forecast 1.9% (prior 1.9%)13:30 GMT: Core Durable Goods Orders m/m, forecast 0.4% (prior 0.5%)13:30 GMT: Durable Goods Orders m/m, forecast -0.5% (prior 0.2%)13:30 GMT: Personal Income m/m, forecast 0.3% (prior 0.7%)13:30 GMT: Personal Spending m/m, forecast 0.3% (prior 0.3%)15:00 GMT: New Home Sales, forecast 655K (prior 701K)15:30 GMT: Crude Oil Inventories (prior -2.1M)17:00 GMT: Natural Gas Storage (prior -55B)
+
+Earnings After the Close
+
+No reports scheduled
+
+Earnings Before the Open
+
+No reports scheduled
+
+Economic Releases
+
+13:30 GMT: Unemployment Claims, forecast 190K (prior 181K)
+
+Earnings After the Close
+
+No reports scheduled
+
+The U.S. stock market closes early at 18:00 GMT for Christmas Eve.
+
+Earnings Before the Open
+
+No reports scheduled
+
+Economic Releases
+
+All Day, Bank Holiday
+
+Earnings After the Close
+
+No reports scheduled
+
+The U.S. stock market is closed for Christmas.
+
+Dow Jones: 49,574.63 (+1.19%). Support: 48,757.73, 47,513.97, 45,678.06, 45,057.28. Resistance: 49,900.81, 50,432.56 (52-week SMA), 51,129.15, 51,982.33, 53,710.61, 54,744.33.
+
+Nasdaq: 24,888.18 (+5.51%). Support: 24,793.03 (52-week SMA), 24,425.34, 24,206.50, 23,376.67, 22,513.01, 21,253.39, 20,690.25, 19,726.62. Resistance: 25,117.88, 25,732.63, 27,722.75.
+
+S&P 500: 7,301.33 (+3.33%). Support: 7,271.75 (52-week SMA), 7,080.72, 6,900.46, 6,882.66, 6,339.78, 6,316.91. Resistance: 7,363.59, 7,477.09, 7,844.52.
+
+The Nasdaq Composite and S&P 500 closed above their 52-week SMAs, while the Dow Jones Industrial Average closed below its 52-week simple moving average.
+
+Wednesdayâs PCE report is the main event in a holiday-shortened week that also includes consumer confidence, GDP and durable goods data. Economists polled by Reuters expect core PCE inflation of 3.3% for the 12 months through November. Paychex and KB Home report earnings Tuesday.
+
+The Nasdaq and S&P 500 enter the week above their 52-week SMAs after strong rebounds, while the Dow remains below its 52-week simple moving average. Traders will watch whether the Nasdaq and S&P 500 can hold those averages and whether the Dow can recover nearby resistance. A move back below the averages would put the rebounds under pressure.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 114
+Articles in last 60 days: 115
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -21374,6 +21465,59 @@ High Treasury yields may continue to weigh on many tech stocks. The PCE price in
 The key areas of resistance for the Nasdaq 100 are 28,000 and 28,370. A break above these levels may push the index to 30,000 and 31,750. In my view, the recovery in Nasdaq 100 has room to continue, but stronger trade agreements and easing bond yields would give the rally strong support.
 
 Read more:Dow Jones Needs a Move Above 51,100 as Wider Credit Spreads Threaten Recovery
+
+--------------------------------------------------
+
+Title : RBA Interest Rate Forecast: Inflation Could Delay Cuts as Growth Slows
+Date  : 2026-12-20
+
+The interest rate outlook for Australia is changing as the high cost of borrowing slows business activity, housing and hiring. TheReserve Bank of Australia (RBA)held its cash rate at 4.85% on 8 December after five increases this year. The recent data strengthen the case for keeping interest rates unchanged before considering cuts in 2027. But the inflation remains too high for the RBA to offer quick relief. In my view, the key question is how long the bank must keep rates at this level before weak demand brings prices under control.
+
+The chart below shows the scale of tightening by the RBA this year. It is found that the five increases have left the rate at 4.85% and the December decision by the RBA was unanimous. Governor Michele Bullock said that the higher interest rates were slowing demand but their full effects would take time to reach the economy. That supports a pause while the bank assesses the impact of earlier increases.
+
+NAB, in its publication of 18 December, has brought forward the date of the first expected rate cut to May 2027, 3 months earlier than previously forecast. It forecasts further cuts in June, August and November. This forecast suggests that the four cuts of 25 basis points may lower the cash rate to 3.85% by the end of 2027.
+
+My base case is an unchanged rate at the next decision on 9 February. But a move towards cuts later in 2027 looks more likely than another hike if hiring and spending continue to weaken. However, the RBA would want to see clear signs of lower core inflation before cutting rates, so a soft economy in itself may be insufficient.
+
+Recent inflation numbers from Australia help to explain the RBAâs reluctance to ease policy. The chart below shows that the annual headline CPI increased to 4.9% in October from 4.3% in September. The trimmed mean inflation also increased and reached 3.8% from 3.6% as seen in the chart below. Both measures remain above the target range of 2%-3% set by the RBA. This data suggests that Australia faces more than temporary rise in fuel prices.
+
+A key contributor to the upward pressure on prices was higher housing costs. Electricity prices increased 25.2% over the year as earlier rebates dropped out of the comparison. New dwelling prices increased 5.1%. Higher electricity and new dwelling costs kept housing related CPI inflation elevated even as established home prices drop.
+
+The RBA forecasts that inflation will be back at the top end of the target range by late 2027. To start cutting rates ahead of this, the RBA would want to be confident that inflation was tracking towards that outcome. A drop in the trimmed mean rate of inflation would help make that case. A further increase may push back timing of any rate cuts and raise the question of additional hikes.
+
+The S&P Global flash Composite PMI declined to 42.4 in December from 46.3 in November and is at its lowest level since May 2020. The PMI is well below the 50 mark, consistent with falling private sector output and so is a clear warning sign for activity in the December quarter. But it does not necessarily indicate a recession.
+
+The NAB survey for November also showed a significant drop in business conditions to -11 and a fall in business confidence to -19 from -15. With both current conditions and confidence weak, there is little incentive for businesses to grow and employ more staff, arguing against further rate rises.
+
+Growth in real GDP was 0.3% in the September quarter and 1.9% over the year, compared with growth in nominal GDP of 5.3% over the year. Much of the difference reflects price changes for domestically produced goods and services, including exports, and so is not a good guide to CPI inflation. Nevertheless, the real GDP figure indicates relatively slow growth in the volume of output produced at a time when CPI inflation remains elevated.
+
+The unemployment rate declined marginally to 4.8% in November from 4.9% in October. This would normally be viewed as a favourable outcome. However, the chart below shows that unemployment has trended higher since 2023 despite Novemberâs small decline.
+
+The labour force participation rate was unchanged at 66.5% in November which is down from 67.2% in January 2025. There was no fall in the participation rate over the month to account for the lower unemployment rate. Hence, there is a need for the RBA to examine other labor indicators.
+
+Total employment increased by 17,900 in November, which comprises a drop of 41,800 in full-time employment and a rise of 59,700 in part-time employment. The total employment increased, but the net gain came entirely from part-time jobs.
+
+Total hours worked decreased by 0.2% to around 1,997 million hours. They are currently around 1.4% lower than the April level of 2,025 million hours. As hours worked can be varied by employers as an alternative to changing employee numbers, this is a further indication of some softening in employment demand. If that weakness continues, it would support eventual rate cuts despite the lower unemployment rate in November.
+
+Consumer confidence increased but remains weak, with the Westpac-Melbourne Institute measure increasing to 83.5 in December from 78.2 in November. Cheaper petrol and reduced expectations of additional rate rises were positives. However, the index remains below the neutral mark of 100.
+
+Falling house prices provide a further headwind to activity as a result of higher interest rates. National dwelling values decreased by 1.7% in November, following a 1.4% drop in October, and are now 8.5% off their peak. Reduced housing wealth and lower sales volumes will tend to depress consumption and credit growth. There is no direct impact on the CPI, however, from changes in the level of established house prices.
+
+Westpac reported a 6bp increase in Australian mortgage arrears since September. It anticipates the unemployment rate drifting up to around 5.5% and higher credit impairment charges. On the other hand, mortgage balances in hardship remain well below 1% of the portfolio, and total stressed assets, as a proportion of total committed exposures, were little changed, reflecting improvements elsewhere. This indicates that there are signs of increased mortgage stress, but nothing to indicate major deterioration in asset quality more generally.
+
+Energy remains a major risk to interest rates.Brentcrudetradedaround $90 per barrel on 18 December nearly 49% higher than a year earlier. This suggests that the cost of energy remains a problem even after recent declines.
+
+The RBA has warned that supply disruptions in the Middle East could keep energy inflation high while weakening growth. The strong investment in data centres also supports parts of the economy. A renewed fuel shock or persistent domestic cost pressure could delay cuts. The bank must see weaker demand translate into slow growth in price.
+
+The extent of any disruption to businessesâ sales and earnings from recent cyber attacks is also unclear. Woolworths estimated lost sales for the group as a whole of around A$180 million over 8-13 December, that is, an average of around A$30 million per day. There is no indication that this is the current rate of loss. As at 20 December, there were still some areas of short supply. To the extent that sales were made elsewhere, this would not represent a one-for-one loss to GDP. The impact on aggregate spending, output and prices is therefore uncertain.
+
+TheAUD/USDrose to 0.6461 on 18 December, but it is down 3% over the previous month. As can be seen from the chart, this did little to reverse recent falls. With the RBA cash rate at 4.85%, there is currently a 60bp premium over the upper bound of the federal funds target range of 4.00-4.25% set at the 9 December meeting.
+
+The future expected moves in interest rates drive currencies. If the RBA started cutting rates while the Fed continued to raise rates, Australiaâs interest rate advantage would narrow. This could weigh on AUD/USD.
+
+In my view, the Australian dollar needs either a less dovish RBA outlook or less support for the US dollar to build a lasting recovery. The soft Australian inflation could bring welcome relief for borrowers and put pressure on the currency through lower rate expectations. The stronger inflation could support the AUD initially by delaying cuts, but weaker growth would remain a concern. A global equity selloff could also hurt demand for the risk sensitive currency. The rate gap matters but the reason behind any change matters too.
+
+I would prefer to wait until later in 2027 to begin cutting rates. A range of soft business surveys, declining hours worked and increased mortgage arrears all point to the impact of past rate rises continuing to be felt across the economy. The May forecast by the NAB offers a plausible starting point, but inflation will decide the timing. The December meeting minutes on 22 December, November CPI on 6 January and December CPI on 27 January will help shape expectations before the 9 February decision by the RBA. If underlying inflation eases while activity keeps weakening, the case for cuts will strengthen. But the persistent price pressure would keep the cost of borrowing high for longer.
 
 --------------------------------------------------
 
