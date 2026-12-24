@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 24, 2026 — 11:19
+Generated: December 24, 2026 — 18:36
 Articles from: 2026-10-25 to today
 ======================================================================
 
@@ -4009,7 +4009,7 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: CHRISTOPHER LEWIS
-Articles in last 60 days: 181
+Articles in last 60 days: 186
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : What I Am Watching Today: NASDAQ, EUR/USD, USD/JPY and Copper
@@ -9069,9 +9069,158 @@ Just as in the WTI market, we have seen Brent wipe out most of the gains from Tu
 
 --------------------------------------------------
 
+Title : What I Am Watching Today: EUR/USD, USD/CAD, NASDAQ 100, and Copper
+Date  : 2026-12-24
+
+Theeurohas risen a bit against the U.S. dollar as theEuropean Commissionâs December consumer confidence surveyshowed euro area consumer confidence improving by 0.8 points to negative 16.1. Despite that improvement, sentiment remains considerably below its historical average.
+
+The ECB recentlyincreased interest rates to 2.75%, but that is still far below the Federal Reserveâs target range of4% to 4.25%. Meanwhile, the November U.S. consumer spending report showedinflation-adjusted spendingincreasing by 0.3%. In other words, longer term, we still have the same trajectory: inflation in the United States is perhaps a little bit more of an issue, and a tighter Federal Reserve still has me looking to fade short-term rallies here.
+
+TheU.S. dollarhas fallen against the Canadian dollar as we continue to just grind back and forth around the 1.4350 level. The latest Statistics Canada GDP report, released yesterday, showed Canadaâs economy expanded by 0.2% in October. However, there is considerable divergence between goods-producing and service industries.
+
+For example, oil and gas extraction was up 4%, oil sands extraction was up 6.2%, wholesale trade was down 1.9%, and retail trade was down 1.3%. The preliminary GDP estimate indicates acontraction of 0.1%, suggesting that the rebound in October may have been temporary. We will just have to wait and see.
+
+The Bank of Canadaâs next interest rate decision is January 27, the same day as the Federal Reserveâs. Weaker domestic activity could complicate further monetary policy tightening, while the Federal Reserve is fully expected to raise rates in January. I look at this as a buy-the-dip opportunity.
+
+The NASDAQ 100 is hanging around the 200-day EMA asReuters reported on Wednesday, the day before that, that the United States and China have agreed to extend their trade truce through July 10, 2027. Although this will reduce the immediate risk of tariff escalation, it does not resolve disagreements surrounding advanced semiconductor export restrictions.
+
+This is still a thorn in the side of the market, but so far it does look as if it is treating everything with positivity. The NASDAQ closes at1 p.m. Eastern Standard Timetoday, so I will be buying short-term dips. I am not hanging on to anything here. I suspect a couple of points here and there is what the market will offer due to it being Christmas Eve.
+
+Anglo American announced today that operations at its Los Bronces copper mine in Chile will remain suspended for15 business dayswhile environmental remediation continues. The mine produced42,500 metric tonsof copper during the third quarter, down approximately 8% from the previous quarter. The company has not yet quantified production losses associated with this suspension.
+
+Meanwhile, the Shanghai Metals Market estimated thatmonitored Chinese copper inventoriesfell by 24,200 tons over the last week. Supply constraints offer fundamental support for copper, although declining inventories appear to reflect uneven deliveries rather than accelerating industrial demand.
+
+That being said, we are in the process of trying to sort things out for a bottom. I like buying copper on dips, with small positions. I am not expecting the world here. We would have to clear $5.75 in the futures contract to really accelerate to the upside.
+
+--------------------------------------------------
+
+Title : Natural Gas Below $3.50 as Storage Surplus Widens to 227 Bcf
+Date  : 2026-12-24
+
+The Energy Information Administrationâs early Christmas storage report confirms that U.S.natural gaswithdrawals have accelerated. The key issue is how the new stock level compares with the norm for the season rather than how it compares with last weekâs withdrawal.
+
+TheEIA report released December 23 at noon ESTestimates Lower 48 working gas inventories of 3,655 Bcf for the week ended December 18. The weekly withdrawal was 101 Bcf. Stocks were 218 Bcf above their year-earlier level and 227 Bcf above the five-year seasonal average of 3,428 Bcf.
+
+In the precedingDecember 17 storage release, the corresponding surplus over the five-year average was 219 Bcf. These two releases suggest that normal seasonal withdrawal for the latest week was 109 Bcf, which exceeds the measured withdrawal by 8 Bcf. The comparable year-earlier draw was 166 Bcf, derived from the two rounded year-ago inventory levels.
+
+This is a little more informative than the headline number by itself, as inventories fell, yet the market became slightly more comfortable relative to normal seasonal storage. The surplus of inventory is not being depleted at an unusually fast pace on this evidence.
+
+The Midwest accounted for 39 Bcf of the national draw, and the East withdrew 22 Bcf, according to the latest published regional storage table. Together, they account for roughly 60% of the national withdrawal. Both regions nonetheless remain above their seasonal averages.
+
+For Henry Hub, the importance of withdrawals in northern regions will depend on how they affect flows out of other parts of the gas network in America. Gas already held near a consuming region may meet immediate heating demand without producing a comparable increase in demand for Gulf Coast supply. A withdrawal cannot be attributed to weather alone because regional storage also responds to production, pipeline scheduling, exports, and industrial consumption.
+
+The national withdrawal is an estimate of the net stock change. It is not a measurement of gross daily consumption or an indication that storage capacity is uniformly available everywhere.
+
+The National Weather ServiceClimate Prediction Center outlook issued December 23favors warmer-than-normal conditions in much of the western and central United States and parts of the Northeast for December 29 through January 2. Some southeastern states have better chances of below-normal temperatures. This pattern does not eliminate winter heating requirements, but it does suggest that demand could remain softer than usual.
+
+This forecast applies to future days and cannot explain the already completed storage week, but it is relevant to the pace at which the current inventory buffer could shrink over the turn of the year. Forecasters may revise it, especially as confidence in individual weather systems improves, but as things stand right now, it is not overwhelmingly bullish.
+
+An independent structural factor is export demand at the moment. TheDecember EIA Short-Term Energy Outlook, published December 8, anticipates increased U.S. LNG exports and new Gulf Coast capacity in 2027. Those are forecasts, not evidence of todayâs terminal feed gas volumes. Export growth may eventually offset a portion of weaker domestic heating requirements, but the timing will matter.
+
+The next EIA storage release is scheduled for December 31. The comparison to watch will be whether the surplus against normal seasonal inventories finally begins to decline rather than whether the headline withdrawal increases again.
+
+Looking at the charts, the markets have broken down significantly below the $3.50 level. It looks as if it is trying to find support at the 50-day EMA. The 50-day EMA, of course, is a technical indicator that a lot of people will watch closely.
+
+I still believe this is a buy-the-dip market, but I need to see some type of weather cooperate before I put any serious money into the market at this point. I remain somewhat quietly bullish, but recognize that the fundamental situation for natural gas this year is not as good as it is most winters.
+
+Related guide:Why And How To Trade Commodities: A Complete Introduction
+
+This article is for information only and is not investment advice. Trading CFDs, forex, stocks and cryptocurrencies carries a high risk of losing money; past performance is no guide to future results.
+
+--------------------------------------------------
+
+Title : Silver Forecast: Fade Rallies Near $45 After Orders Fall 1.6%
+Date  : 2026-12-24
+
+Wednesdayâs report is the most recent information forSilverâs industrial outlook. TheU.S. Census Bureauâs November Advanced Durable Goods releaseestimated that new orders declined 1.6% to $340.6 billion, interrupting five consecutive months of gains. Transportation equipment was the principal contributor, with orders falling 4.3%.
+
+That headline does need some explanation before itâs applied to Silver, though. Excluding transportation, orders declined just 0.2%, and the decline excluding defense was 2.1%. These categories overlap, and their percentage changes cannot be added together. The figures are seasonally adjusted dollar values of orders rather than a measure of manufacturing tonnage.
+
+Regardless, the release offers an indication of the pipeline of future manufacturing activity. Buyers of industrial metals ordinarily monitor orders because a change in the production schedule may eventually change requirements for materials and components such as Silver. If manufacturers receive fewer orders, they may reduce the pace of replenishing input. Obviously, the opposite is true as well.
+
+Related guide:What Really Drives Gold, Silver, and Precious Metals Prices: A Comprehensive Guide
+
+The transportation category is unusually volatile, particularly when large orders for aircraft and related equipment are involved. Therefore, itâs a bit unwise to treat the entire report decline as the equivalent of weak spending on electrical components. Silver applications include electrical contacts, automotive components, brazing alloys, and solder.
+
+TheSilver Instituteâs November 12 industry forecastexpects demand outside the photovoltaic sector to grow by 4.5% by the end of the year to 492 million ounces. Solar cell manufacturers, on the other hand, are using less metal per unit and pursuing alternative materials to cut costs. As a result, the manufacturing report has to be interpreted through the types of goods being ordered. A change in demand for electrical or electronic equipment may have a more direct relationship to Silver requirements than an order for a product that uses much less metal. Even then, procurement schedules, inventories, and technical specifications affect when refiners and fabricators see the demand.
+
+TheBEAâs third quarter GDP estimatereleased yesterday provides a counterpoint. Real value added across private goods-producing industries increased at a 9.4% annual rate during the third quarter. This is backward-looking evidence for strong activity in the earlier part of the year.
+
+For Silver, a convincing sign of weakening industrial demand would involve several indicators moving together: declining orders in relevant product categories, softer physical production, and weaker buying by fabricators. Financial demand has its own test. TheBEAâs November inflation reportshows that core PCE inflation was still 3.4% year-over-year. That leaves open the possibility of restrictive monetary policy coming out of the Federal Reserve persisting as industrial order growth weakens. Thatâs an environment that could be difficult for Silver because investment and manufacturing demand may both face pressure.
+
+That being said, we did see a little bit of a gap on the charts during the early part of the trading session on Thursday, but I think this probably can be written down as potential short covering heading into a three-day weekend. Ultimately, though, I still like the idea of fading short-term Silver rallies, especially if we get near the $45 level. The $40 level underneath is significant support. As things stand right now, the fundamental situation is just too poor for the Silver market to suddenly become much more bullish.
+
+This article is for information only and is not investment advice. Trading CFDs, forex, stocks and cryptocurrencies carries a high risk of losing money; past performance is no guide to future results.
+
+--------------------------------------------------
+
+Title : Gold Forecast: Fade Rallies as Real Yields Remain Positive
+Date  : 2026-12-24
+
+Yesterdayâs U.S. inflation report was more nuanced than the headline suggests. The Bureau of Economic AnalysisâNovember personal income and outlays report, released yesterday, estimated headline PCE inflation at 0.1% for the month and core PCE inflation at 0.2%. Both monthly measures slowed from Octoberâs 0.3%. However, annual headline inflation remained at 3.8%, with core inflation at 3.4%.
+
+The biggest thing forgoldout of that report is that slower monthly inflation is not necessarily enough to bring an early end to monetary policy tightening by the Federal Reserve. Investors considering a position in the gold market have to determine whether the latest data changes the prospective return available from interest-bearing assets, rather than merely whether inflation is moving in a favorable direction over the course of a single month.
+
+The Federal Reserve increased its policy rate by a quarter percentage point to a range of 4.00% to 4.25% on December 9. Annual inflation is still considerably above the central bankâs objective, according to itsofficial policy statement. The latest report offers some evidence of slower price increases in November, but it does not establish any type of trend change.
+
+At the same time, November real consumer spending increased 0.3%, reversing Octoberâs 0.1% decline, according to the BEA. Thethird estimate of third-quarter GDPalso left annualized real output growth at 4.3%. The GDP number is a revision to an earlier quarter, not a new reading of December activity.
+
+These two measurements make the monetary policy question harder to resolve at the moment. A meaningful decline in both consumption and underlying inflation could justify expectations of the Federal Reserve easing its monetary policy, but stronger spending paired with persistent inflation does not provide the same argument at the moment, which is essentially where we are.
+
+Reuters reported on Wednesdaythat financial markets continue to anticipate possible additional tightening after the release. That is a description of market expectations based on the FedWatch tool.
+
+The latest availableFederal Reserve H.15 real-yield observationsdistributed by FRED put the inflation-adjusted 10-year Treasury yield at 2.86% on December 22. It stood at 2.81% on December 16. This series was updated yesterday, but it was before the inflation release, so it is not evidence that the bond marketâs reaction to the new data is reliable.
+
+A holder of bullion receives no interest payments, and a positive real return available from government debt provides an alternative for investors who do not require holding physical metal. This is an opportunity-cost argument, and one that is well known. There are other things that can move it, such as currency changes, liquidity issues, market stress, etc.
+
+The most useful comparison after the holiday will be the direction of actual real yields as newer observations become available. If investors conclude that the November slowdown is the beginning of sustained disinflation, real yields may retreat and improve the relative appeal of owning gold.
+
+The next official inflation report is scheduled for January 28, according to the BEA. For now, the latest figures provide some relief on the monthly inflation front without establishing a lower real-rate environment down the road.
+
+Gold did jump a little bit at the beginning of the trading session on Thursday, but it is also possible that this is a little bit of short covering as we head into the holiday with thinner volumes. Many traders will not want to have a position on heading into what will end up being a three-day weekend, especially with geopolitical concerns out there being what they are.
+
+Related guide:Seasonality and Event-Driven Trades in ETFs: How to Spot Recurring Trading Opportunities
+
+This does not change my outlook on gold. I still think of it as a fade-the-rally type of situation.
+
+This article is for information only and is not investment advice. Trading CFDs, forex, stocks and cryptocurrencies carries a high risk of losing money; past performance is no guide to future results.
+
+--------------------------------------------------
+
+Title : WTI Crude Stocks Rise 800,000 Barrels as Imports Jump
+Date  : 2026-12-24
+
+Wednesdayâs inventory report has answered the question facingWTItraders before the holiday. American crude stocks increased even as refiners processed more oil. TheEIA petroleum reportfor the week ending December 18 stated commercial crude inventories at 423.3 million barrels, an increase of roughly 800,000 barrels. Stocks now match the 5-year seasonal average.
+
+This follows the previous weekly decline rather than establishing the potential accumulation trend that last week had suggested. The underlying flows of crude oil in the United States are fairly revealing. TheEIAâs report summarystates that imports increased by 953,000 barrels per day to approximately 6.5 million barrels per day, with refinery inputs rising by 313,000 barrels per day to 17.5 million barrels per day. Refiners are operating at 98.2% capacity.
+
+The increase in incoming crude exceeded the increase in refinery intake, although the inventory number also depends on production, exports, and adjustments.Reutersâ market report yesterdayalso reported a reduction in exports.
+
+Gasoline stocks increased by 900,000 barrels, and distillate inventories rose 1.7 million barrels, according to the EIA. Distillates remained 3% below their 5-year seasonal average, while gasoline was 1% above. At the same time, propane and propylene stocks dropped 6.2 million barrels. Total commercial petroleum stocks actually fell 4.4 million barrels overall.
+
+The question going forward for the West Texas Intermediate crude oil market is going to be how long refiners can remain at unusually high operating rates if inventories of their products continue recovering. The latest 4-week estimates of gasoline and distillate product supplied were respectively 0.8% and 2.9% lower than a year earlier. Product supplied is an indicator of apparent demand, but not a direct measure of retail consumption.
+
+Looking at the charts, the WTI crude oil market is hovering around the $80 level as we slip into holiday trading. At this point, it looks very much like a market that is trying to establish some type of range for short-term trading.
+
+International oil traders face a different problem, as usual. The cargo situation is a major problem for Brent markets.Reutersâ December 22 examination of tanker freightreported that the Worldscale measure for large tankers carrying Gulf crude to China stood at 700 on December 21, versus a 2025 average of 73, citing shipbroker SSY. These are freight market assessments, not crude prices, nor are they a tally of official shipping statistics.
+
+Related guide:What Drives Oil Prices (And Why It Matters to You as a Trader)
+
+Higher freight costs can change the relative attractiveness of different crude sources when benchmark prices fall at the same time. Transport workarounds can restore some export volumes while absorbing vessel capacity and making replacement cargoes more expensive.
+
+TheIEAâs December 11 Oil Market Reportestimated November oil on water fell by 95 million barrels, while land-based inventory increased by 57 million barrels, leaving total stocks down 38 million barrels. TheEIA December forecast, completed December 3, anticipates continued inventory accumulation as alternative export infrastructure permits production to recover. Its forecast is conditional on those routes functioning and cannot be thought of as up to date.
+
+Looking at the chart, the Brent market is very much like the WTI market in the sense that we drifted a little bit lower, but nothing that would warrant any type of concern. At this point, it looks like it is trying to find its range as well, and with holiday volumes being so thin, it makes a certain amount of sense that it is somewhat lackluster.
+
+This article is for information only and is not investment advice. Trading CFDs, forex, stocks and cryptocurrencies carries a high risk of losing money; past performance is no guide to future results.
+
+If youâd like to know more about how to trade crude oil, please visit oureducational area.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 150
+Articles in last 60 days: 151
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Silver Breaks Midpoint as Yields Climb
@@ -16931,6 +17080,57 @@ My bearish outlook will strengthen on a sustained move under the short-term 50% 
 Overcoming the short-term 61.8% level at $91.22 will weaken my bearish outlook. This could trigger a surge into the 50-day moving average at $94.17. Iâll likely shift my view to bullish on a sustained move over the 50-day moving average.
 
 If youâd like to know more about how totrade crude oil, please visit our educational area.
+
+--------------------------------------------------
+
+Title : Gold News: Spot Gold Buyers Return, but Firm Yields Test the Rally
+Date  : 2026-12-24
+
+Spot goldis higher Thursday as the U.S. Dollar Index pulls back from Wednesdayâs gains. The move has given gold buyers some room, although Treasury yields remain elevated and traders are still pricing in anotherFederal Reserve rate hikein January.
+
+At 11:53 GMT, spot gold was trading at $3643.30, up $17.66 or 0.49%. The market has moved above the short-term 50% level at $3625.07 after holding Tuesdayâs low at $3567.93.
+
+The dollarâs retreat may be helping the recovery, but the bigger test is whether gold can hold its gains while rate expectations remain firm. The dollar hasnât broken down, and yields have not given gold buyers much relief.
+
+TheU.S. Dollar Indexwas at 106.226 at 12:02 GMT, down 0.12% for the session. It remains below the recent high at 106.650, but the pullback is modest compared with its advance into year-end.
+
+TheCME FedWatch Toolshowed an 85% chance of a quarter-point rate hike at the Fedâs January meeting. That was unchanged from the previous day, indicating traders had not taken the hike out of their expectations after Wednesdayâs inflation report.
+
+Novemberâs Personal Consumption Expenditures (PCE) price indexrose 3.8% from a year ago, above the 3.7% forecast from economists polled by Dow Jones. Core inflation reached 3.4%, a three-year high, although its monthly increase slowed to 0.2%.
+
+The data didnât force traders to raise their January hike expectations in the FedWatch snapshot. It also didnât give them much reason to price in a pause.
+
+The10-year Treasury yieldwas at 5.032% at 12:11 GMT, while the two-year yield was at 4.868% at 12:10 GMT. Both were slightly higher on the session.
+
+That matters for gold because Thursdayâs bounce is occurring without a meaningful retreat in yields. If the dollar steadies and Treasury yields remain firm, buyers may have trouble extending the recovery. If the dollar continues to ease, gold could attract more buying even with the broader rate outlook still working against it.
+
+For now, gold has moved above a level sellers had been defending. The next test is whether buyers can hold those gains in a holiday-shortened session.
+
+Spot goldis higher early Thursday after crossing to the strong side of the short-term retracement zone.
+
+The main trend is down according to the daily swing chart. It turned down earlier in the week when sellers took out the swing bottom at $3570.99. However, itâs still holding the closing price reversal bottom at $3426.80. A trade through $3823.34 will change the main trend to up.
+
+The minor trend is also down. A new minor bottom has formed at $3567.93. A trade through the minor top at $3719.30 will change the minor trend to up and could shift momentum to the upside.
+
+From the bottom up, the $3426.80 closing price reversal bottom is still holding. That was formed inside a long-term retracement zone.
+
+The short-term range is $3426.80 to $3823.34. After two days of consolidation, spot gold has crossed to the strong side of its retracement zone at $3625.07 to $3578.28, making it support.
+
+The new minor range is $3823.34 to $3567.93. Its retracement zone at $3695.64 to $3725.77 is the next upside target area.
+
+The intermediate retracement zone is $3787.76 to $3872.94. It stopped the recent rally at $3823.34. Inside this zone is the 50-day moving average at $3826.51.
+
+Despite the downtrend on both the main and minor swing charts and the trade under the 50-day moving average at $3826.51, the sustained move over the short-term 50% level at $3625.07 has shifted my near-term bias to the upside. Crossing to the weak side of $3625.07 will weaken my outlook. A break below the minor bottom at $3567.93 will shift my bias back to the downside.
+
+Holding the short-term 50% level at $3625.07 will strengthen my potentially bullish outlook. If this creates enough upside momentum then look for a surge into the minor retracement zone at $3695.64 to $3725.77.
+
+A move through the 61.8% level at $3725.77 will mean my bias is strengthening, especially since the minor trend will have changed to up. Taking out the minor top at $3747.66 could then trigger a rally into the intermediate retracement zone at $3787.76 to $3872.94 and the 50-day moving average at $3826.51.
+
+Essentially, a sustained move over $3625.07 will support my bullish outlook, while a breakdown under $3578.28 will weaken it. Taking out $3567.93 will shift my bias back to bearish.
+
+For longer-term traders, weâre looking for the secondary higher bottom at $3567.93 to create enough upside momentum to break out over the 50-day moving average, the main swing top at $3823.34 and the intermediate 61.8% level at $3872.94.
+
+If youâd like to know more about how totrade gold, please visit our educational area.
 
 --------------------------------------------------
 
