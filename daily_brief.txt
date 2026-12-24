@@ -1,12 +1,12 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 24, 2026 — 00:08
+Generated: December 24, 2026 — 11:19
 Articles from: 2026-10-25 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: ARSLAN ALI
-Articles in last 60 days: 107
+Articles in last 60 days: 109
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : US Dollar Price Forecast: Five Central Banks Loom, DXY Holds 101.60 as EUR/USD, GBP/USD Coil
@@ -3063,6 +3063,60 @@ Support is $3,568.22, and a break below it can open $3,534.30, then $3,503.77. T
 I would treat todayâs test of $40.71 as the deciding moment forsilver(XAG/USD), which trades near $40.95 after another rejection at the $41.66 pivot point. RSI is near 34 and below its signal line, close to oversold but not there yet. Above price, the falling trendline from the December 10 high and the 50 moving average cap rebounds near $42.77.
 
 A close below $40.71 can open $39.73, then $38.62. Silver stays bearish below $41.66, and only a close above it would change that, with $42.77 next.
+
+--------------------------------------------------
+
+Title : US Dollar Price Forecast: DXY Holds Under 106.66, EUR/USD Guards 1.0656, GBP/USD Stalls
+Date  : 2026-12-24
+
+The US Dollar Index keeps a slight bullish lean while it holds above 105.80, and is trading near 106.24 on Thursday after a week of sideways trade below the December 16 high at 106.65. EUR/USD has a slight bearish lean below 1.0793 and is holding just above 1.0656 support, while GBP/USD has a slight bearish lean below 1.2795 as it tests the falling trendline from the December 11 high.
+
+The dollar index rose 0.3% to 106.42 on Wednesday, Reuters reported, after PCE inflation came in at 3.8% in the 12 months through November, from 3.9% in October, and third-quarter growth stood at an unrevised 4.3% annualized rate, the fastest in three years. Fed funds futures now price 85% odds of a January hike, up from about 83% before the data, and traders expect two quarter-point hikes next year with a chance of a third.
+
+The rally came a day after the Conference Boardâsexpectations indexfell 9.2 points to 73.8, so weaker household sentiment has not cost the dollar anything yet. The index is on track for an 8.3% gain this year. In my view, two more priced hikes keep DXY supported above 105.80 at least until the December jobs report.
+
+The euro fell 0.28% to $1.0668 on Wednesday and is heading for a 9.2% yearly loss, its worst since 2015, Reuters reported. That came on the day theECBâs 2.75% deposit rate took effect, still well below the Fedâs4.00% to 4.25%target range.
+
+Markets saw a 60% chance of another ECB move by March and a further hike fully priced by June, Reuters reported on December 18. Even so, that has not stopped the euroâs slide while futures still price two more Fed hikes next year.
+
+The pound weakened 0.41% to $1.2736 on Wednesday, Reuters reported. MUFGâsfair-value modelhas GBP/USD about 4.3% undervalued and EUR/USD about 4.5%, with interest-rate differentials the largest drag on both. âA narrowing of the rate differentials could provide an important catalyst for a recovery in EUR/USD and GBP/USD,â analysts Derek Halpenny and Abdul-Ahad Lockhart wrote on December 22, adding that âvaluation alone offers limited guidance on timing.â
+
+The next tests come in January. The USjobs reportfor December is due on January 8 at 13:30 GMT, and theBank of Englandannounces its next decision on February 4.
+
+Since the December 16 high at 106.65, theUS Dollar Indexhas moved sideways below that level and now trades near 106.24. On the daily chart, it still holds inside the rising channel from late October and well above the 50 and 200 moving averages, while RSI near 65 has slipped slightly below its signal line.
+
+I expect this pause to hold above 105.80. A daily close above 106.66 would strengthen the slight bullish lean and can open 107.23, while a close below 105.80 and the channel would invalidate it.
+
+EUR/USDhas spent a week moving sideways just above 1.0656 support and trades near 1.0686. The daily chart keeps it inside the falling channel from September, well below the 1.0793 pivot point and both moving averages. RSI near 35 is slightly above its signal line and close to oversold, so selling has slowed. A daily close below 1.0656 can open 1.0540, then 1.0426. On the other hand, only a close above 1.0793 would end the slight bearish lean.
+
+After a bounce from 1.2742 support,GBP/USDtrades near 1.2769 and is testing the falling trendline from the December 11 high, just below the 1.2795 pivot point. The 50 moving average sits higher, near 1.2810, and RSI near 47 is slightly above its signal line, a neutral reading.
+
+The slight bearish lean holds below 1.2795. A break under 1.2742 can open 1.2713, and a close above 1.2795 and the trendline would invalidate it.
+
+--------------------------------------------------
+
+Title : Gold (XAUUSD) & Silver Price Forecast: Gold Breaks Trendline, Is $3,688.49 Next?
+Date  : 2026-12-24
+
+Gold has a slight bullish lean while it holds the $3,626.12 pivot point, and is trading near $3,654 on Thursday after breaking above the falling trendline from the December 10 high. Silver has the same slight bullish lean above $41.86 and is trading near $42.62, with the falling trendline from the November 10 high still overhead near $44.47.
+
+Spot gold rose 0.4% to $3,638.03 an ounce by 0443 GMT on Thursday, and US February futures gained 1% to $3,653.60, Reuters reported. Bullion is still down 0.5% for the week so far.
+
+The gain came a day after theBEAsaid core PCE prices rose 3.4% in the year to November, the largest increase since November 2023, while headline PCE inflation was 3.8%, above the 3.7% economists polled by Reuters had expected. Traders now see an 85% chance of a January hike, up from 83%, according to theCME FedWatch Tool. In my view, gold rising the day after hike odds went up suggests much of the January risk is already in the price.
+
+Money managers also remain heavily long gold, holding 129,294 contracts against 23,643 shorts on COMEX as of December 21,CFTC datashow.
+
+Silver rose 0.5% to $42.22 early on Thursday, Reuters reported. In futures, money managers held 14,805 long COMEX silver contracts and 17,902 shorts as of December 21, trimming both sides slightly from December 16.
+
+On the fund side, Metals Focus forecasts net outflows of 45mn ounces from silver ETPs for 2026, but holdings have recovered by 24mn ounces since the end of June, theSilver Institutesaid. TheiShares Silver Trustheld 504.4mn ounces as of December 23.
+
+Gold(XAU/USD) has broken above the falling trendline from the December 10 high and trades near $3,654, back above the $3,626.12 pivot point. On the daily chart, buyers defended the rising trendline from the November 25 low, while RSI on the 4-hour chart has climbed to about 56, well above its signal line.
+
+A close above $3,688.49 can open the way for $3,736.84. Thus, the slight bullish lean holds above $3,626.12, and a break back below it would invalidate the setup and expose $3,568.22.
+
+I would treat a test of the falling trendline from the November 10 high, now near $44.47, as the deciding moment for thissilverrebound. XAG/USD trades near $42.62 after holding the rising trendline from the November 25 low on the daily chart, and it is back above the $41.86 pivot point. The 50 and 200 moving averages remain well above price, and RSI near 43 is just above its signal line.
+
+A close above $44.11 and then the trendline would strengthen the slight bullish lean and open $45.94, then $47.76. A break below $41.86 and the rising trendline would cancel it, with $38.22 the next support.
 
 --------------------------------------------------
 
@@ -9017,7 +9071,7 @@ Just as in the WTI market, we have seen Brent wipe out most of the gains from Tu
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 149
+Articles in last 60 days: 150
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Silver Breaks Midpoint as Yields Climb
@@ -16823,9 +16877,66 @@ More Information in ourEconomic Calendar
 
 --------------------------------------------------
 
+Title : Oil News: WTI and Brent Slip as War Premium Eases Despite Fresh Tanker Attack
+Date  : 2026-12-24
+
+February WTIandBrent crude oil futuresare lower early Thursday as the buying that followed this weekâs tanker attacks loses momentum. Some of Tuesdayâs rally may have been short-covering. With the immediate threat of new U.S. action against Iran easing, those buyers have less reason to chase the market.
+
+At 09:00 GMT,February WTIwas trading at $81.03, down $0.26 or 0.32%. At 09:18 GMT,February Brentwas at $90.13, down $0.52 or 0.57%.
+
+The renewed war premium came out quickly on Wednesday after President Donald Trump said the U.S. had no immediate plan for new military action against Iran. That gave sellers an opening, although the price action alone doesnât show whether they were establishing new shorts or buyers were taking profits.
+
+The market hasnât stopped paying attention to the Gulf. A tanker was struck by an unidentified projectile near Shinas, Oman, on Thursday, according to United Kingdom Maritime Trade Operations.
+
+The question is whether attacks disrupt enough production or exports to force sellers back out. Gulf exports have nearly recovered to pre-war levels, giving traders a reason to question how long rallies can last without a measurable loss of supply.
+
+WednesdayâsU.S. inventory reportalso gave sellers something to work with. Crude stocks rose by 828,000 barrels, against expectations for a 764,000-barrel draw.
+
+February WTI crude oil futuresare inching lower early Thursday. Today is a holiday-shortened session, which could mean below-average volume and limited price action.
+
+The main trend is down according to the daily swing chart. The new main top is $85.08. A trade through this level will change the main trend to up. Taking out the swing bottom at $75.15 will signal a resumption of the downtrend.
+
+The minor trend is up. While it doesnât seem to be generating enough upside momentum to sustain the recent rally, itâs not really driving momentum to the downside today either. That may be a function of the light volume.
+
+The short-term range is $86.89 to $75.15. The market is currently trading inside its retracement zone at $81.02 to $82.41. Two days ago, an attempted breakout over this zone got as high as $85.08, but failed to sustain the move.
+
+The long-term retracement zone support is $78.31 to $73.02. It provided the support to form the main bottom at $75.15 on December 11.
+
+If the main trend changes to up on a move through $85.08 and is reaffirmed on a breakout through $86.89, it could face headwinds at the intermediate retracement zone at $87.94 to $90.95.
+
+February Brent crude oil futuresare trading lower early Thursday as traders navigate the short-term retracement zone for direction.
+
+The main trend is down according to the daily swing chart. A trade through $96.55 will change the main trend to up. Taking out the swing bottom at $82.61 will reaffirm the downtrend.
+
+The minor trend is up. It changed to up earlier in the week when traders took out the swing top at $91.43. This initially shifted momentum to the upside, but the market has since given back those gains.
+
+The short-term range is $96.55 to $82.61. Its retracement zone at $89.58 to $91.22 may be controlling the near-term direction.
+
+The long-term retracement zone support is $84.90 to $78.86. It helped stop the selling at $82.61 on December 15, leading to the formation of the main bottom.
+
+The intermediate retracement zone is $96.52 to $99.80. If the main trend turns up then traders are likely to face headwinds in this zone. This will make the upper or 61.8% level at $99.80 the potential trigger point for a breakout to the upside.
+
+My early bias is to the downside on Thursday. It is being driven by the downtrend on the main trend indicator and the trade near the lower end of the short-term retracement zone at $81.02 to $82.41.
+
+The nearest downside targets are the 200-day moving average at $79.26 and the long-term 50% level at $78.31. A trade through these levels will strengthen my downside bias.
+
+My outlook will weaken if traders can overcome the short-term 61.8% level at $82.41. Traders that entered the market on weakness could face heat all the way up to the main top at $85.08 and the 50-day moving average at $86.02.
+
+My long-term outlook could turn bullish if the main trend changes to up on the swing chart and there is a sustained move over the 50-day moving average at $86.02.
+
+With the main trend down and February Brent crude oil futures trading on the weak side of the 50-day moving average at $94.17, my bias is to the downside.
+
+My bearish outlook will strengthen on a sustained move under the short-term 50% level at $89.58. If this move generates enough downside momentum, we could see a sell-off into the 200-day moving average at $86.08.
+
+Overcoming the short-term 61.8% level at $91.22 will weaken my bearish outlook. This could trigger a surge into the 50-day moving average at $94.17. Iâll likely shift my view to bullish on a sustained move over the 50-day moving average.
+
+If youâd like to know more about how totrade crude oil, please visit our educational area.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 116
+Articles in last 60 days: 118
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -22045,6 +22156,70 @@ Gold and silver remain under pressure as high US bond yields and strong US dolla
 Gold price needs to stay above the support zone of $3,400-$3,500, while silver needs to defend the support zone of $39-$40. A break below these areas could send gold towards $3,250 and silver towards $35-$37. But a break above $3,850 for gold and $47.80 for silver may improve the chances of a stronger recovery.
 
 Read more:Failed Rebound Puts $3,500 Gold Back in Focus
+
+--------------------------------------------------
+
+Title : Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown
+Date  : 2026-12-24
+
+Copper (XCU)trades near $5.50 per pound on 24 December as the Los Bronces mine shutdown and falling stocks in China raise concerns about supply. However, weak US housing data, high interest rates and a strong dollar may limit further gains. The price has rebounded from the key support area and looks for $5.70 in the short term.
+
+Copper prices currently trade around $5.50/lb on 24 December, following further news of potential disruptions to supply from Chile.Anglo American saidoperations at Los Bronces would remain suspended for 15 working days from 24 December to allow repairs to its water management system. This period could be reduced or increased at the discretion of the authorities.
+
+Stocks of physical copper in China continued to drop in the week to 24 December. Total stocks in areas surveyed by SMM were down 24,200 tonnes on the week to under 50,000 tonnes. Warrant premiums at Yangshan increased by $20 to $500/t. Available copper for immediate delivery remains in short supply.
+
+There was little encouragement from US housing data, with new home sales down 11.1% in November to an annual rate of 562,000.
+
+Permits were also lower, at an annual rate of 1.214 million, 6.4% below Octoberâs level. However, this was an upward revision to the initial estimate. The weakness in housing activity may limit demand for copper used in construction.
+
+Real personal spending increased 0.3% in November, following a 0.1% decrease in October. This suggests that housing is a particular area of weakness.
+
+PCE inflation was 3.8% y/y in November, down from 3.9% in October, but core PCE inflation rose to 3.4% from 3.3%.
+
+Bond yields remain elevated, so borrowing rates remain relatively high. The US dollar index was around 106.30, which is up around 2.6% on the month. The strong US dollar can make copper more expensive for non-US consumers. I would therefore expect continued support for copper from the supply side, but doubt there would be a substantial rally without more positive demand news or a drop in interest rates.
+
+The daily chart for copper shows that the price has produced a rebound from the key support at $5.30, but it remains below the 50-day and 200-day SMAs. The price consolidation over the past five days suggests a positive movement and indicates another move towards the $5.70 area.
+
+A break above $5.70 will likely push prices towards the 50-day SMA near the $6 region. The support at $5.30 is important. This level was important resistance in October and November 2025 and strong support in March 2026. A break below this level will likely open the way for further downside towards the $4.95 region.
+
+The weekly chart for copper also highlights the importance of $5.30 as this level marks the midline of the ascending channel that stretches from the lows of July 2022. As long as this support level holds, the possibility of strong rally back towards the $6 level is high.
+
+TheSprott Copper Miners ETFis also consolidating above the key support level of $27.50. As long as this support level holds, the ETF price may rally towards the 50-day SMA near $33.70. However, a break above $33.70 may push prices towards the 200-day SMA near $38.50.
+
+Copper has support from the shutdown at Los Bronces and falling stocks in China. However, weak US housing data, high interest rates and a strong dollar may limit further gains. The $5.30 support remains key to the rebound. A break above $5.70 could open the way towards $6 while a break below $5.30 could suggest a drop to $4.95. In my view, copper can recover further but stronger demand or lower cost of borrowing would give buyers more confidence.
+
+--------------------------------------------------
+
+Title : Gold vs Bitcoin: Ratio Breakout Favours Gold Over Bitcoin
+Date  : 2026-12-24
+
+Gold (XAU)is gaining ground againstBitcoin (BTC)as 2026 comes to an end. Bitcoin trades around $47,000 on 24 December while gold trades near $3,650 an ounce. Both assets face pressure from high US yields. But the sharp decline in Bitcoin in 2026 has lifted the value of gold in Bitcoin terms. The key question is whether Bitcoin can build a base near $40,000-$45,000 or trigger a deeper correction.
+
+US inflation data released on 23 December will keep alive prospects of further rate rises. Headline PCE inflation was 3.8% y/y in November, with core inflation at 3.4%. Headline inflation on a month-on-month basis was up 0.1% while core inflation was up 0.2%.The Fedfunds target range is now 4.00-4.25% following the increase on 9 December. The latest inflation data suggest that there seems to be little prospect of significantly lower rates any time soon.
+
+Bond yields continue to be relatively attractive. The 2-year yield was 4.86% and the 10-year yield was 5.02%, while the 10-year real yield was 2.86%. These yields remain attractive at elevated levels. The US dollar index currently trades around 106.2 which is 2.5% higher over the last month. This suggests that there are a number of factors working against higher Bitcoin and gold prices.
+
+There would also need to be greater appetite to buy and hold Bitcoin. A net $902.4 million was withdrawn from US Bitcoin spot ETFs in the week to 18 December. Although there was a net inflow of $19.8 million on 23 December, this came after net outflows of $216.6 million and $77.3 million in the previous 2 days. So there was only a modest amount of net buying.
+
+Strategy bought 1,500 Bitcoin for $68.3 million over 14-20 December. Various stories about AI and security appear to have been positive for the Bitcoin price, which rose over 6% on 22 December. It then failed to hold above $49,000. About $12 billion of options on Bitcoin, measured by notional value, expire on 25 December. This indicates that there could be sizeable moves up or down with light trading over the holiday period.
+
+The monthly chart for Bitcoin shows that the price has hit the support of the ascending channel pattern that stretches from December 2018. The price has lost over 20% so far in December after losing about 23% in November and remains under extreme pressure.
+
+The current support region is important and the price may rebound from this region. The price must recover above the $60,000 level to suggest a meaningful recovery towards the $85,000 resistance area. But a confirmed break below $40,000 will likely indicate another strong drop towards the $35,000 region.
+
+The importance of the current support zone between $40,000 and $45,000 is also seen on the weekly chart. The chart shows that the price has been consolidating near $47,000, just above this support zone, for the past three weeks. A break above the $60,000 level in Bitcoin will likely open the way for further upside towards the resistance of $85,000.
+
+But a confirmed break below $40,000 will likely suggest further downside. The RSI indicator has reached the oversold level on the weekly chart. This suggests that the price may rebound. But the bearish price action since the 2025 peak of Bitcoin suggests that the pressure persists until the price recovers above the $85,000 level.
+
+The gold to Bitcoin ratio is up around 26.9% for December to date, so gold is currently outperforming. It has broken out of a long-term descending channel pattern from 2013. There is resistance at about 0.08 BTC per ounce of gold. A monthly close above this area would be quite bullish for gold relative to Bitcoin. But a failure here may allow Bitcoin some recovery against gold.
+
+The Bitcoin to gold ratio is currently about 13 ounces to 1 Bitcoin, having failed at about 21 and dropped out of an ascending channel. There is support at about 13, but the ratio has moved down to about 11 during December before a recovery. A monthly close below 13 would make it likely that 11 would be tested again. A break below 11 may push the ratio to 8-10. Bitcoin would need to get back above 21 to look more bullish versus gold, with major resistance at about 36-40.
+
+It is useful to look at other markets to see the context for this underperformance by Bitcoin. TheNasdaq 100has rallied back above 25,000. The Chicago Fed National Financial Conditions Index was â0.438 for the week to 18 December. This suggests that the financial conditions were easier than average.
+
+I would expect gold to continue to appreciate versus Bitcoin if the Bitcoin to gold ratio remains below 21.
+
+Gold looks stronger than Bitcoin for now, but high US yields and a strong US dollar put pressure on both assets. Bitcoin could rebound from the support area of $40,000-$45,000, but it needs to recover above $60,000 to improve the outlook in the short term. A break below $40,000 would increase the risk of drop towards $35,000. In my view, gold may continue to outperform as the Bitcoin-to-gold ratio stays below 21. Stronger buying could support a recovery in Bitcoin, but thin holiday trading may bring sharp moves in either direction.
 
 --------------------------------------------------
 
