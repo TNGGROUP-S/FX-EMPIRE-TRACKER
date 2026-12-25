@@ -1,12 +1,12 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 25, 2026 — 11:26
+Generated: December 25, 2026 — 18:37
 Articles from: 2026-10-26 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: ARSLAN ALI
-Articles in last 60 days: 109
+Articles in last 60 days: 110
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : US Dollar Price Forecast: Five Central Banks Loom, DXY Holds 101.60 as EUR/USD, GBP/USD Coil
@@ -3120,6 +3120,67 @@ A close above $44.11 and then the trendline would strengthen the slight bullish 
 
 --------------------------------------------------
 
+Title : Precious Metals Forecast 2027: Platinum, Palladium and Copper Outlook
+Date  : 2026-12-25
+
+Platinum, palladium and copper all go into 2027 on long-term support. For platinum it is the $1,220 to $1,330 zone, for palladium $862.65 and for copper $5.29 a pound. I have a slight bullish lean on platinum and palladium while those levels hold on monthly closes, and I am neutral on copper with a bullish tilt. The Federal Reserve is still raising rates, so the first half of the year could be slow. The first test comes with the December close on Thursday.
+
+Spot platinum peaked at a record $2,918.80 an ounce on January 26, according to Reuters data. The mood changed within days. Gold and silver sold off after Kevin Warsh was nominated as Fed chair and CME raised margin requirements, and by December the Fed had lifted rates to 4.00% to 4.25%. Platinum investors also left. In March, the World Platinum Investment Council (WPIC) expected a 240,000-ounce deficit for 2026. Itnow expects a 468,000-ounce surplus, with 398,000 ounces of net investment outflows.
+
+Copper peaked later. Traders shipped metal to the US ahead of possible tariffs, and COMEX futures reached a record $6.83 a pound on September 22, Reuters reported. A stronger dollar, weaker Chinese demand and doubts about AI spendingthen pulled prices down. LME copper touched a 12-month low of $11,479.50 a tonne on December 15.
+
+The Fedâsmedian projectionputs rates at 4.6% at the end of 2027, which points to two more hikes. Traders see an 85% chance of the first one at the January 27 meeting, according toCMEâs FedWatch tool. INGâs US economist expects only one hike in the first quarter, followed by a first cut in the fourth.
+
+None of these metals pays interest, so high rates make them more expensive to hold. In my view, that keeps rallies short until the hikes stop. If inflation forces the Fed to go beyond two hikes, the second-half recovery that JPMorgan and ING expect could be pushed back.
+
+Car demand is moving in two directions. In China, sales of combustion-engine vehicles fell 51.7% from a year earlier in November to 570,000, according to the China Association of Automobile Manufacturers. In Europe, Parliament voted on December 15 tolower the 2035 CO2 reduction target for new carsfrom 100% to 95%, although member states still have to agree. That would keep some demand for catalytic converters alive for longer, but it does little for 2027.
+
+WPIC expects a 279,000-ounce deficit in 2027, with demand up 12% and supply up only 1%. Heraeussees a marginal surplus. The two are closer than they look, because Heraeus leaves out investment demand and WPIC counts on 513,000 ounces of it. Take that away and WPICâs own numbers show a surplus of about 235,000 ounces.
+
+Carmakers will not close that gap, since WPIC sees automotive demand falling 5%. Industrial demand is the better story, at a record 2.66mn ounces. JPMorgan said platinum could reach $1,800 in the second half if investors push the market into deficit, Reuters reported, while Heraeus has a wide range of $1,150 to $1,900.
+
+So I would follow ETF holdings and bar and coin sales more closely than mine output next year. Another year of outflows would leave the bullish case without its main support.
+
+Platinumis trading near $1,383 on the monthly chart, after the correction from Januaryâs record brought it back to the $1,220 to $1,330 zone. The area held as support in December 2013, turned into resistance in December 2014 and stopped buyers again near $1,300 in 2021. Platinum only broke above it in 2025, which started the rally into 2026. The upper edge also lines up with the $1,330.37 pivot point, the 78.6% retracement of that rally and the 50-month moving average.
+
+Novemberâs candle left a long lower wick, so buyers stepped in at the lows. December is back above the pivot point so far. Still, RSI is near 47 and below its signal line, which is why I want to see the month close before treating the retest as confirmed.
+
+A December close above $1,330.37 can open the way for $1,499.42 in the first half of 2027, then the $1,668 area, where R2 meets the 61.8% retracement. After that comes $1,909.46, just above the top of Heraeusâ range. If a month closes below $1,220, the retest has failed and $1,096.32, close to the 200-month moving average, becomes the next major support. Until then the lean is slightly bullish, and a monthly close above $1,499.42 would strengthen it.
+
+Goldman Sachs forecasts $15,400 a tonne for 2027, though it sees downside risks, Reuters reported. ING expects an average of$13,100, and JPMorgan sees prices falling towards $11,000. They cannot agree on supply either. The International Copper Study Group forecasts a 368,000-tonne surplus, and ING a small 12,000-tonne deficit.
+
+Much of the disagreement is about metal already sitting in the US. COMEX stocks are above 800,000 tonnes, about 65% of the combined COMEX, LME and Shanghai total, according to ING. The Commerce Department has recommended a15% tariff on refined copper from January 1, rising to 30% in 2028, but President Donald Trump has not announced a decision. If refined copper stays exempt, or the decision is delayed, ING warns that some of this stock could return abroad and weigh on LME prices.
+
+Supply still gives buyers an argument. Ivanhoe Mines cut its 2027 guidance for the Kamoa-Kakula mine to between 300,000 and 350,000 tonnes. ING also estimates that data centres will use only about 1.3% of the worldâs copper in 2027, yet account for roughly half of the growth in demand. In my view, the tariff decision matters more than AI in the first quarter, and a clear no from Washington would be the bigger risk for prices.
+
+November closed as a large bearish candle on the monthly chart, and COMEXcopper(March contract) is now trading near $5.51 a pound. December is shaping up as a doji, so the selling has slowed but not reversed. Price is sitting on the 50-month moving average. Just below, the $5.29 pivot point meets a rising trendline that began at the 2020 low, held at the 2025 low and was tested again this month.
+
+While $5.29 holds, I expect a rebound towards $5.82, followed by $6.40 and $7.06. Goldmanâs forecast converts to about $6.99 a pound, close to that last target. JPMorganâs $11,000 is about $4.99, not far from $4.89, the first support if a month closes below the trendline. LME and COMEX prices differ, so those conversions are only a rough guide. The stronger floor is $4.49, the base that held through 2023 and 2024, and the 200-month moving average runs between the two.
+
+Long-term investors could split their entries, with a partial position near current support and the rest kept for $4.49 in case the market dips further. RSI is near 46 and well below its signal line, so momentum is still weak. I stay neutral with a bullish tilt above $5.29. A monthly close below the trendline would remove that tilt, and one below $4.49 would invalidate the long-term view.
+
+Nornickel, the worldâs largest palladium producer, expects a 200,000-ounce deficit in 2027, Reuters reported on December 14. In June it was forecasting a surplus of the same size. Heraeus expects a small surplus instead, with mine supply up about 4% to 6.1mn ounces as Russian output recovers.
+
+They cannot both be right on supply. Nornickel also sells the metal, so its production reports will say more than its forecast. One supply risk has gone since May, when the US International Trade Commissionruled against duties on Russian palladium.
+
+JPMorgan sees palladium between $1,000 and $1,200 through 2027, and Heraeus gives $750 to $1,400. With China buying fewer combustion-engine cars, a lasting rally probably needs a real drop in supply. Weak Russian output in the first quarter would support that case.
+
+Palladiumhas returned to the zone around the $862.65 pivot point for the third time since 2024, after two lows there that year, and is trading near $932 on the monthly chart. The 2025 low held just above it. The same zone was resistance in 2014, before the 2017 to 2018 rally broke through it. Novemberâs candle dipped into it and closed back above, which keeps the triple bottom intact. RSI is near 40 and below its signal line, so momentum has yet to turn, and that is the part I am waiting on.
+
+If the zone holds, the first quarter could offer a long-term opportunity. Resistance is $1,135.09, just below the 200-month moving average and inside JPMorganâs range. A pullback to retest the zone after that would be normal, and a break above $1,135.09 opens $1,463.26, which is higher than either forecast.
+
+A monthly close below $862.65 would break the triple bottom and end the slight bullish lean. The first level underneath is $614.98, but the stronger floor is $454.66, which held as major support in 2016.
+
+Gold has lost more than 15% in 2026 and is on track for its biggest annual decline since 2013, Reuters reported. The banks still expect a recovery. JPMorgan sees $4,500 an ounce by the fourth quarter of 2027, and ING has the same fourth-quarter figure witha $4,200 average for the year. Central banks kept buying during the fall. Heraeus estimates they bought 675 tonnes in the first nine months of 2026, 6% more than a year earlier.
+
+Thesilver outlookis weaker on demand, because Heraeus expects solar panel makers to use less of the metal again. The refinerâs 2027 range is $35 to $75, and ING expects an average of $49. If gold turns higher once the hikes stop, I expect silver and platinum to follow. Without gold, both would struggle to rally.
+
+January 1 is the proposed start date for the refined copper tariff, and theFed meets on January 26 to 27. WPICupdates its platinum forecast on March 3, two weeks before the Fed publishes new projections on March 17. London Platinum Week follows on May 18 to 19.
+
+The monthly closes come before all of that. Platinum above $1,330.37 and palladium above $862.65 would keep the recovery case open while the Fed finishes its hikes, and copper needs $5.29. For daily levels, see FXEmpireâscopper forecastsandplatinum analysis.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: BRUCE POWERS
 Articles in last 60 days: 53
@@ -4026,7 +4087,7 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: CHRISTOPHER LEWIS
-Articles in last 60 days: 186
+Articles in last 60 days: 188
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : What I Am Watching Today: NASDAQ, EUR/USD, USD/JPY and Copper
@@ -9232,6 +9293,124 @@ Looking at the chart, the Brent market is very much like the WTI market in the s
 This article is for information only and is not investment advice. Trading CFDs, forex, stocks and cryptocurrencies carries a high risk of losing money; past performance is no guide to future results.
 
 If youâd like to know more about how to trade crude oil, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold vs. Silver: Which Precious Metal Will Outperform in 2027?
+Date  : 2026-12-25
+
+Both of these metals have been volatile during 2026, which will have a lot of investors and traders looking for some kind of clarity heading into the next year.
+
+Even as these markets typically move in the same direction, there are differing underlying demand characteristics in these markets.Goldis heavily influenced by investment demand, central bank buying, interest rates in major economies, and geopolitics.Silverwill share some of these inputs, but the reality is that it is different, as there is a major industrial component to it as well.
+
+This balance of inputs, as far as traders and their demands for the metals go, could be a big factor in 2027, as there are a lot of moving pieces as we close 2026, and there will be changes in financial inputs, as well as industrial demand in the coming year.
+
+While silver could deliver a larger percentage gain under the correction economic conditions, the gold market appears to be better positioned to outperform in 2027, particularly if rates remain elevated and growth disappoints.
+
+One of the biggest advantages I see working in goldâs favor this coming year is the demand that we see from central banks around the world. The need to diversify reserves is a major input when it comes to the upcoming year, as purchases continue to be a bit of a cushion for gold.
+
+According to theWorld Gold Councilâs third-quarter 2026 report, central banks bought a net 321 tons of gold during the quarter, which means that for the first nine months of 2026, they bought 675 tons. This was a 6% increase year-over-year compared to 2025.
+
+This is an important input, because central banks generally will operate with longer-term moves and investment in mind than private investors, or even most funds. Diversifying reserves, geopolitical uncertainty, and concerns about financial stability can influence the decisions of central banks, bringing a big player into the markets.
+
+Gold also has the benefit of being an established monetary reserve asset, something silver doesnât have. Because of this, the gold market could attract demand even if higher interest rates discourage smaller investors from buying it.
+
+All of this being said, the fact that central banks are buying doesnât necessarily guarantee higher prices, but it does bring in a big buyer. Substantial investment outflows, higher real yields, or sustained dollar strength could still outweigh official-sector buying.
+
+Heading into 2027, silver has a strange combination of constrained physical supply and weakening demand in some important industries, which will cause a certain amount of volatility in and of itself. According to theSilver Instituteâs November 2026 market assessment, the global silver market will see its sixth consecutive annual supply shortfall in 2026, with estimates suggesting demand will exceed supply by 35 million ounces.
+
+While this report suggests that the market will be tight, the deficit is smaller than in some of the previous years, suggesting that the supply is âcatching upâ, although it has quite some distance to make up.
+
+Part of what is helping is that silver demand is expected to decline by 5% in 2026 to roughly 1.08 billion ounces, while the industrial segment is expected to fall 3% to 640 ounces. Recycling is also expected to increase by 6%, helping offset some of the supply constraints, complicating the idea that persistent silver shortages will automatically mean high prices.
+
+Silver is a unique market in that it is able to see a deficit while experiencing falling prices, especially when investment demand weakens, or existing inventories become available. It is worth noting that silver supply can remain relatively inflexible, as much of it is produced as a byproduct of other metals such as copper, lead, zinc, and even gold. This is part of why the industry can struggle at times to react to changing silver prices, as was seen roughly a year ago.
+
+One of the biggest developments that will influence silverâs longer-term outlook is the solar industry. This is something I am watching quite a bit this year, as it can move things at times.
+
+For some time now, the photovoltaic manufacturing sector has been a massive driver of silver consumption, as the world tries to âelectrify.â However, higher prices over the last 18 months have encouraged manufacturers to reduce the amount of silver in their solar cells. The Silver Institute reports that manufacturers are employing techniques like thrifting and substitution to bring down input costs.
+
+Thrifting means using smaller amounts of silver, while substitution involves replacing silver with alternative materials for conductivity wherever possible. This will more likely than not continue to be a place where these manufacturers look to explore.
+
+Even if global photovoltaic capacity were to expand, the industry could consume less silver if improvements in efficiency continue to expand, which one would assume eventually becomes a reality.
+
+Even with that, other industrial applications remain encouraging for silver. The Silver Institute expects industrial demand outside photovoltaics to increase roughly 4.5% in 2026, supported by applications including automotive electronics, electrification, and other advanced technologies.
+
+Looking to 2027, the question will be whether these expanding industries can compensate for the losses in consumption with solar manufacturing. If they cannot, silver could struggle to generate sustained physical demand needed for significant outperformance.
+
+Monetary policy will more likely than not be a major input to pricing precious metals in 2027. Gold and silver do not generate interest income, meaning higher real interest rates can increase the opportunity cost of holding metals. This has certainly been the case in 2026 and has been a major driver of the downtrend we have seen.
+
+However, silver will also face exposure to industrial activity, making its performance particularly sensitive to economic conditions on both the financial and manufacturing sides.
+
+The Federal Reserveâs December 2026 economic projections indicate that policymakers expect the median rate in the United States to reach 4.6% by the end of 2027, compared to a median of 4.1% for 2026. At the same time, US economic growth is expected to slow from 2.9% in 2026 to 2.5% in 2027. This suggests that monetary conditions could remain restrictive even as growth moderates.
+
+If this environment comes to fruition, this could be challenging for both metals, although silver could face a âone-two punchâ because of the possibility of manufacturing weakening on top of the higher rates. Gold could benefit from increased defensive investment demand in this scenario, but this would be dependent on many moving pieces.
+
+If inflation drops quicker than anticipated, this could change the situation for both of these metals, especially if it drops enough to allow the Federal Reserve to cut rates without triggering a recession. What is needed is a combination of falling real yields, a weaker dollar, and resilient industrial production to give silver a chance to be the outperformer.
+
+There have been a few institutional forecasts that have caught my eye recently, and both stress the idea of maintaining realistic expectations over the next 12 months.
+
+TheWorld Bankâs October 2026 Commodity Markets Outlookprojects that its precious metals price index will decline by roughly 8% in 2027, after a 40% increase in 2026. It also expects gold to retain support from central bank buying and safe-haven demand, while silver could continue to face pressures from slower demand growth and improving supply for the market to absorb.
+
+At the same time,TD Economicsâ December commodity forecastanticipates average gold prices of $4,065 an ounce in 2027, compared to $4,380 in 2026. Silver is expected to average $66.25 an ounce in 2027, compared to 2026âs $71.40 an ounce. These forecasts imply declines of roughly 7.2% in annual average prices.
+
+That being said, this doesnât mean that the annual averages should be thought of as calendar-year returns; both metals can experience recoveries later in the year, while still putting up lower averages than last year. In fact, a later recovery is where I am leaning when it comes to the metals markets, as monetary policy in the US should become more supportive later in the year for the metals complex.
+
+The gold-to-silver ratio could provide a measure of which metal could outperform as well. This measures how many ounces of silver it takes to buy an ounce of gold. A rising ratio indicates that gold is faring better than silver, and vice versa.
+
+According to the Silver Institute, the ratio declined to near 43 in January during the massive bullish silver run, before recovering to the upper 70s in early November. That massive reversal reflects silverâs volatility relative to gold.
+
+A renewed decline in the ratio would suggest improving demand for silver, while a fall could suggest gold is seeing increasing demand. That being said, itâs not an automatic valuation signal.
+
+The most plausible outcome will depend on the economic environment we find ourselves in during 2027. The first thing I will be watching is interest rates, and whether they stay elevated. If this is the case, gold should outperform, although it will more likely than not be a loser as well as silver. Think of it as âless bad.â However, if there is an economic slowdown, this could further bolster the gold case, if for no other reason than to protect portfolios.
+
+If the Federal Reserve begins easing monetary policy while manufacturing activity remains resilient, then you could have silver doing better than gold. If this were also accompanied by a weaker dollar and falling rates, then silver is the winner, relatively speaking.
+
+The World Gold Councilâs 2027 outlook indicates that gold could gain between 10% and 20% in a scenario that includes economic deterioration and declining yields. More severe economic stress could increase the gains even further.
+
+That being said, I suspect that precious metals will continue to struggle in 2027 on the whole. Later in the year, I believe we will see a bit of a rebound, and in the current environment, I believe that gold will outperform, although the key here is to keep expectations realistic. I am not looking for a repeat of late 2025. A drop, then a recovery, is how I see this playing out, with gold outperforming silver in general.
+
+--------------------------------------------------
+
+Title : Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand
+Date  : 2026-12-25
+
+Looking forward, as we head towards the beginning of 2027, one market that a lot of traders will be paying close attention will becrude oil, and with good reason. 2026 ended up having quite a few fireworks along the way, as a new hot war between the United States and Iran, as well as other Persian Gulf interests, really rattled the markets for the first half of the year. We have since then entered a bizarre form of a stalemate, and the question inevitably will be what happens next year.
+
+The U.S. Energy Information Administration expects Brent crude to average$85 a barrel next yearand West Texas Intermediate to average $78.85, down from previous estimates of $96.44 and $87. Oil prices could fall even as consumption rebounds. The International Energy Agency expects global supply to recover faster than demand, leaving roughly 2.5 million barrels a day available to replenish inventories. Whether those barrels end up reaching refineries, and how quickly depleted stocks absorb them, will determine how much of the projected decline will end up materializing and at what pace.
+
+These are the EIAâs average spot price forecasts in dollars per barrel. The quarterly figures give the report a more informative starting point than the annual average alone. Clearly, the price will not go screaming towards the estimate, and this will give us a read as to what the industry expects as far as the slope of descent.
+
+The EIAâs forecast, as one would anticipate, puts the greatest downward pressure on prices after inventories have had time to recover. It projectsglobal stock building of 3.4 million barrels a day in the first halfof the year, enough to take Brent below $90 on average in the second quarter. By the fourth quarter, its Brent forecast is about $15 below its first-quarter average.
+
+The World Bankâs October outlook was more bearish on the full year at $79 Brent, while its adverse scenario called for $105. The $105 estimate is a conditional annual average under a combination of shocks that could, letâs be honest here, end up hitting the market.
+
+How much oil the Gulf can actually export will end up being probably the most important variable in the forecast. The IEA putNovember Gulf exports at 17.8 million barrels a day, which is a healthy clip, but it is still 28% below pre-war levels. About 11.8 million moved through the Strait of Hormuz and 6 million through bypass routes.
+
+The EIA assumes overland routes, ship-to-ship transfers, and new UAE pipeline capacity will give exports the ability to leave and production to recover next year. The number to follow next year will be the aggregate number of Gulf exports across each route combined. Stable traffic through Hormuz can still coincide with falling deliveries if bypass shipments decline, as happened in November through increased attacks by the Houthis.
+
+We will have to watch how extra supply is dealt with. The IEA has forecast there will be106.9 million barrels per day of supply, exceeding demand of 104.4 million barrels â in 2027. End-November land-based oil stockpiles were 419 million barrels down on pre-war. Both refiners (restocking) and governments refilling strategic stocks can take on some of this excess supply.
+
+This explains how oil can remain expensive early in the year even as global stocks begin rising. Sustained increases in commercial stocks near refining centers would give the bearish case more weight than a temporary increase in oil aboard tankers. Simply put, the closer crude is to where it can be refined, the more bearish the case will be.
+
+Monitoring OPEC+ and US actions will be very important. The IEA stated in a report on December 11th that due to lack of a new OPEC+ production directive for 2027 and increasing security concerns, it hasreduced its world supply projection by 1.3 million barrels per day. Any curbs on production (as export capacity comes back online) will further lower expectations for a supply glut.
+
+Separately, the EIA forecasts that US oil production will rise to 14.3 million barrels/day in 2027, up from 13.9 million in 2026. And importantly â these projections are very close to current US production levels. More likely than not, they will be overtaken. Again, this provides another supply option for international customers. And it is especially relevant for WTI, which the EIA predicts will trade on average some $6 less than Brent.
+
+We will also have to look at what is purchased by China and others. The IEA predicts that there will be arecovery led by petrochemicals of 2.2 million barrels per day. Even so, overall demand remains lower than that seen in 2025. As noted above, a focused recovery in petrochemical feedstocks provides a different indication of real product demand from refineries compared to a more generalized recovery (for example in diesel, petrol and jet fuel). Close attention should be given to both Chinese refinery throughput and import levels, as increasing imports combined with growing stocks can give a distorted view of actual product recovery.
+
+Russian oil and diesel are also key areas. Output fromRussia dropped by 760,000 barrels per dayduring November, and refinery closures led to the lowest levels of refinery processing seen since the days of the Soviet Union, reports the IEA. Both issues then influence fuel prices in different ways. Restrictions on Russian oil for export further squeeze the global oil supply. Refinery shutdowns meanwhile reduce consumption of oil (for local use) and cut supplies of diesel for export.
+
+Looking at Russian oil exports, refinery processing levels and diesel price differentials will help determine when, despite a falling Brent price, diesel prices start to climb again, says the IEA.
+
+The first test of the year should come fairly early in 2027. Watch whether Gulf exports and on-land commercial inventories rise together. If both can climb for several months, the projected slide towards the upper $70s for Brent late in the year becomes much more credible. If exports recover but commercial stocks stay depleted, buyers are absorbing the additional supply faster than the headline surplus suggests.
+
+The EIAâs next scheduled forecast at the time of writing would beJanuary 12, 2027, and it will provide the first official update to its quarterly price analysis.
+
+At the end of the day, the crude oil market is likely to be very sensitive to everything that we saw in 2026. A resumption of a full-blown war between the United States and Iran, or Israel and Iran, could cause chaos in the oil markets. That being said, it seems like none of the participants in the war have an increased appetite for conflict, but it does bear some part of any analysis that there is always the possibility that things flare up again.
+
+There have been some strikes on tankers in the Strait of Hormuz. There have also been some strikes against on-land routes in the area, particularly the East-West Pipeline in Saudi Arabia, by the Houthis, and therefore this will remain a headline-driven market.
+
+But at this point, traders are willing to bet that the big move towards normalization is a sign that we will eventually get back to a more balanced market. At this point, this looks like a somewhat bearish year coming up for crude oil, not necessarily because demand will fall, but maybe because supply will return.
 
 --------------------------------------------------
 
@@ -16951,7 +17130,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 117
+Articles in last 60 days: 118
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -22172,6 +22351,101 @@ It is useful to look at other markets to see the context for this underperforman
 I would expect gold to continue to appreciate versus Bitcoin if the Bitcoin to gold ratio remains below 21.
 
 Gold looks stronger than Bitcoin for now, but high US yields and a strong US dollar put pressure on both assets. Bitcoin could rebound from the support area of $40,000-$45,000, but it needs to recover above $60,000 to improve the outlook in the short term. A break below $40,000 would increase the risk of drop towards $35,000. In my view, gold may continue to outperform as the Bitcoin-to-gold ratio stays below 21. Stronger buying could support a recovery in Bitcoin, but thin holiday trading may bring sharp moves in either direction.
+
+--------------------------------------------------
+
+Title : Gold Price Forecast 2027: More Downside Risk Before the Next Rally
+Date  : 2026-12-25
+
+Gold (XAU)heads into 2027 with a long-term bullish outlook, but the risk of further losses remains. Gold prices have dropped over 35% from the peak of January 2026 near $5,600 as higher US yields and the strong US dollar weigh on demand. The purchases by the central banks and physical buying in Asia could support gold prices in 2027. Lower real yields and a softer US dollar would give a strong recovery in gold more support. However, persistent inflation and further rate increases could extend the correction in gold prices in 2027.
+
+Gold heads into 2027 after the sharp reversal in 2026. The price is currently 35% below the record high of $5,600 reached in January 2026. A drop of this magnitude signals serious technical damage and suggests that the market has yet to establish a lasting bottom.
+
+The chart below shows that the 10-year yield increased from 4.18% at the end of 2025 to 5.02% on 22 December 2026. The 2-year Treasury yield increased from 3.47% to 4.85%. These higher yields offer an increased return to bondholders and keep gold prices under pressure. In addition, the greater increase in the 2-year rate suggests higher expected rates in the short term.
+
+The US dollar has also strengthened in 2026 which keeps the gold price under pressure. The monthly chart for the US dollar index shows that the index produced a low at 95.55 in 2026, which is close to the key support level of 96. The strong surge in the US dollar pushed the index toward the resistance of the 106-107 zone in 2026. This strength poses further headwinds for gold if the strength in US dollar persists in 2027.
+
+On the other hand, US equities have risen over the period, with theS&P 500up over 8% from nearly 6,845 to 7,390 between the end of 2025 and 23 December 2026. The weakness in gold is therefore developing with the gains in US equities. The strength in US stock market can reduce the immediate need for safety. In 2027, lower real yields, a softer dollar or stronger demand for safety could help turn a rebound into a sustained recovery.
+
+Fed policy could remain a significant headwind for gold prices in 2027. On 9 December 2026, it increased the target range for the Fed funds rate to 4.00-4.25% as seen in the chart below.
+
+Projections released at the December meeting showed a median funds rate of 4.6% at the end of 2027, compared with the 4.1% projected for the end of 2027 in September. These projections point to further rate increases during 2027, but policy will depend on incoming data.
+
+Headline and core PCE inflation remain at 3.8% and 3.4% year on year, respectively, in November. Monthly increases in inflation slowed to 0.1% and 0.2%, respectively. These smaller gains on a monthly basis offer some relief. But annual inflation remains well above the Fedâs 2% target. Gold may get strong support if US economic data shows that price pressures are easing.
+
+Real rates of interest also deserve close attention. The chart below shows that the yield on 10-year TIPS increased from 1.93% at the end of 2025 to 2.86% on 22 December 2026. This increase was more than the increase in 10-year nominal yields. The inflation-adjusted return available from holding US government securities was higher, making them more of an alternative to holding gold. A fall in real rates over the course of 2027 would support the argument for higher gold prices.
+
+The labor market data was mixed. The unemployment rate dropped from 4.2% in September to 4.0% in November as seen in the chart below. However, there was a loss of 6,000 payroll jobs in November, following a gain of 144,000 in October. On balance, the drop in unemployment would seem to allow greater emphasis to be placed on bringing down inflation, but continued weak employment growth may alter this. The level of payroll gains and the unemployment rate will be important to monitor over 2027.
+
+Ideally, the market would like to see evidence of lower inflation and weaker economic activity, combined with falling real rates. This mix may argue for an early cessation of rate increases and hence probably a weaker US dollar. The drop in inflation expectations on its own may not be sufficient, as it could be accompanied by unchanged or even higher nominal rates, resulting in higher real rates. The outlook for gold in 2027 will depend on how these forces move together.
+
+Central banks should continue to be significant buyers. TheWorld Gold Councilestimates net buying of 675 tonnes in the first nine months of 2026, which is up 6% from the same period of 2025. The Q3 estimate was 321 tonnes, which is up 42% from a year earlier. These totals include estimates of unreported buying. The continued buying by the central banks in 2027 may absorb some selling pressure on gold prices.
+
+The drop in gold prices has increased the physical activity in the gold market.Withdrawalsfrom the Shanghai Gold Exchange were 144 tonnes in November, which is 53% more than in October. Imports into India are estimated by the World Gold Council to have been between 118 tonnes and 125 tonnes in November, compared with 67 tonnes in October. However, estimated import volumes over January to November were broadly unchanged from the same period of 2025, at around 590 tonnes. This indicates some pick-up in the level of buying recently.
+
+Energy may prove a wild card with respect to future inflation rates. Crude oil prices remain volatile in 2026. Any continued disruption to supplies from the Middle East may well lead to safe-haven buying of gold. But the continued increases in energy prices could sustain inflationary pressure and lead to further monetary tightening, which could be negative for gold.
+
+The outlook for oil prices may improve if the production recovers. TheDecember outlook by EIAforecasts average Brent prices of $85 a barrel in 2027, which is down from an estimated $96 in 2026. It assumes the recovery in output for the Middle East and rising inventories. The forecast was completed on 3 December and released on 8 December, so it excludes subsequent market events. If the recovery in supply develops, lower energy costs could ease inflation pressure.
+
+The latest GDP and credit spread data show resilience, but payroll growth has weakened. The chart below shows that the real US GDP increased at an annualized rate of 4.3% in Q3.
+
+The spread on US high-yield debt has declined from 3.71% on 17 December to 3.55% on 23 December. Investors recently demanded a smaller premium to own riskier corporate debt. If growth slowed appreciably during 2027 and spreads widened, this could provide support to gold prices, subject to any initial selling to raise funds.
+
+US government interest payments reached a seasonally adjusted annual rate of about $1.33 trillion in Q3 2026, which is up 7.3% from Q3 2025. This may well lead to increased concern over the level of US Government debt and deficits, and hence increased holdings of gold as a diversifier. Any further increase in the yields available on US Treasuries could weigh on gold. Therefore, it is difficult to draw any strong conclusion as to the effect on the gold price.
+
+Reserves held at the Fed increased in December, from an average of $2,905 bn in the week ended 2 December to $2,996 bn in the week ended 16 December. The level of cash held by the US Treasury declined from $962.7 billion to $849.7 billion.
+
+The chart below shows that only $850 million was placed overnight in the Fedâs reverse repo facility on 24 December, which is up from $262 million two days ago. This indicates that there is little cash sitting in this facility that might be redeployed.
+
+A combination of reduced funding availability and lower reserves, together with forced selling, could have a material adverse impact on the gold price. Subsequent lower real rates of interest would be positive for the gold price.
+
+Gold prices gained 64.72% in 2025 and surged higher to mark a record high at $5,602 in January 2026 before initiating a strong drop. The yearly chart for gold shows that the price broke out of the rising wedge pattern in 2024 and continued to rally higher. This breakout of the rising wedge suggests a long-term bullish outlook.
+
+It is observed that gold prices have remained in a strong bullish trend. The price has been rising through three phases during the past five decades.
+
+A 700% gain from the late-2015 cycle low near $1,046 would imply a price above $8,000. This is near the long-term target of gold at the $9,000â$10,000 area.
+
+However, the developing negative yearly candle for 2026 suggests a pause. It suggests that gold prices may correct further if the low of 2026 at $3,426 is broken, and the drop may continue towards the support seen at the pattern near the $3,000 region. If a lasting bottom forms and gold breaks above its previous record, the $9,000-$10,000 area could become a longer-term bullish scenario.
+
+To further understand the long-term bullish outlook in the gold market, the quarterly chart below shows the formation of constructive price action. The first positive action is observed from the lows of 1970 towards the highs of 1980. This was followed by consolidation from the 1980s towards the lows of 2001. This consolidation formed a bull flag pattern in the gold market, which was broken in 2002. This breakout triggered a strong surge in the gold market.
+
+After the breakout from the bull flag-type pattern in 2002, the price has been trading within an ascending channel pattern. The resistance of this ascending channel lies near $5,600, where the gold price peaked in 2026. After hitting this resistance, gold prices continued to drop in 2026 towards the key support at $3,400. The price broke above this level in 2025 at the midline of this ascending channel pattern.
+
+Therefore, a break below $3,400 may open the way for a further drop towards the $2,500-$3,000 region. This region is defined as the long-term support area of this ascending channel pattern. Once this correction is over, gold prices will likely rally higher again to mark a new record high.
+
+The emergence of a cup and handle formation from the highs of 2011 towards the breakout in 2023 suggests constructive price action within this ascending channel. Therefore, the correction in the gold market will likely offer another opportunity for long-term investors to accumulate gold at lower levels.
+
+To further understand the long-term targets in the gold market, an ascending channel pattern can be seen stretching from the lows of 1970 towards the record highs. The cup and handle formation from the highs of the 1980s towards the breakout in 2024 suggests constructive price action within this ascending channel pattern. Now the gold price is correcting lower, and the $2,500 to $3,000 area remains the neckline of this cup and handle formation within the ascending channel pattern.
+
+As long as the $2,500 level holds in the spot gold market, the possibility of another surge towards the record level remains high. A rebound from this support towards the $5,600 level may trigger another correction, followed by a rally towards the long-term targets of $9,000-$10,000 and then the $20,000 area.
+
+The constructive price action in the gold market is also observed on the monthly chart below. The price has been trading within an ascending channel pattern over the past decade. After the breakout from this ascending channel in March 2025, the price continued to surge towards the extension of this channel at the $5,600 level. After hitting this resistance, the price dropped back towards the $3,400 area. This is seen as support within this ascending channel pattern.
+
+If the $3,400 level holds, the gold price may rally back towards the $4,000 level in early 2027. But a confirmed break above $4,000 is required to continue the positive move in the gold market. A failure to break above the $4,000 level will likely increase the chances of a breakdown below $3,400 and increase the pressure towards the long-term target of $2,500 to $3,000 in 2027.
+
+However, a recovery above $4,000 may open the way for further upside towards the $5,000 level and then the $5,600 level. The emergence of constructive price action within the ascending channel suggests positive move in the gold market in the long term.
+
+To further understand the importance of $3,400, the monthly chart below shows the formation of a cup and handle pattern from 2011 to 2024. The $2,075 level remains the pivotal level in the spot gold market. However, the chart shows that the breakout from this pivotal level triggered strong moves in 2024 and 2025.
+
+But the drop in 2026 has so far failed to break below the $3,400 level. If prices fail to break above the $4,000 area in 2027, the possibility of another drop in gold towards levels seen in 2025, between $3,000 and $3,500, remains high.
+
+Thegold-to-silver ratiohas been an important tool to identify major bottoms and peaks in gold andsilver (XAG)prices. The chart below shows that major peaks in the gold-to-silver ratio have coincided with major bottoms in gold prices.
+
+The peak in 2003 at 80.66 coincided with a major bottom in gold prices, which then rose to mark a record high in 2008. Similarly, the peak in the gold-to-silver ratio in 2008 at 79.64 coincided with a major bottom in gold prices during the financial crisis, followed by a strong rally to mark another record high near $2,000 in 2011.
+
+Then the major peak in the gold-to-silver ratio in 2016 at 83.18 coincided with a major bottom in gold prices, followed by a strong rally. The sharp rise in the gold-to-silver ratio in 2020 coincided with the pandemic-driven sell-off in precious metals.
+
+The gold-to-silver ratio is now rebounding higher again after marking a low at 56.26, when gold prices reached a record high near $5,600. The surge in the gold-to-silver ratio has coincided with the drop in gold prices. A sustained decline in the gold-to-silver ratio would show silver outperforming gold. Goldâs own price action would still need to confirm a bottom.
+
+Another indicator to understand bottoms in gold prices is the S&P 500-to-gold ratio, which has produced highs during major bottoms in gold prices. For example, the major high in the S&P 500-to-gold ratio at 5.47 in 2000-2001 coincided with a major bottom in gold prices, followed by a strong rally.
+
+The ratio has produced a rounding top pattern from 2016 to 2026, and the major peaks in the ratio within this rounding top pattern have coincided with major breakouts in gold prices. Now the ratio is again approaching the resistance area marked by the rounding top pattern at its current level of 2.04.
+
+A decline in the S&P 500-to-gold ratio would show gold outperforming US equities. It would not necessarily mean that gold was rising in dollar terms.
+
+Gold could recover in 2027, but high US interest rates and strong US dollar may continue to limit gains in gold prices. Purchases by the central banks and physical buying in Asia may support gold prices during further declines. A lasting recovery would have stronger backing if real yields fell and investment demand improved. The continued disruptions of supply in the Middle East may keep inflation high and delay the end of Fed rate hikes.
+
+The key technical level in spot gold remains $3,400. A break below this level could open the way towards $2,500-$3,000. If the support at $3,400 holds, the gold price could attempt another recovery towards $4,000. A confirmed break above that level would improve the chances of a move towards $5,000 and $5,600. The outlook for gold remains bullish in the long term, but the price may need more time to complete the correction before another major rally begins.
 
 --------------------------------------------------
 
