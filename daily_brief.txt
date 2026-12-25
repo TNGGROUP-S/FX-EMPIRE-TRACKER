@@ -1,7 +1,7 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 24, 2026 — 18:36
-Articles from: 2026-10-25 to today
+Generated: December 25, 2026 — 00:01
+Articles from: 2026-10-26 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -3122,7 +3122,7 @@ A close above $44.11 and then the trendline would strengthen the slight bullish 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: BRUCE POWERS
-Articles in last 60 days: 52
+Articles in last 60 days: 53
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver (XAG/USD) Price Forecast: Bearish Signals Put $48.29 Support in Focus
@@ -4002,6 +4002,23 @@ Since there has not been a close below the 61.8% Fibonacci level, a breakdown ha
 Reinforcing support near the 61.8% retracement is the lower boundary of a small falling channel. This creates the potential for a bounce toward the channelâs upper boundary, which may also test resistance near the 20-day moving average, now near $3,681. The 20-day moving average is a key dynamic resistance indicator, and a sustained reclaim above it would be needed before gold could demonstrate renewed strength and open the way for a recovery. Last Thursdayâs high of $3,719 is key structural resistance, and a rally above that level would be a sign of strength and further confirm a reclaim of the 20-day moving average.
 
 The ability to hold the 61.8% Fibonacci retracement remains critical to the near-term outlook, with a break below Wednesdayâs low threatening further downside, while a recovery above the 20-day moving average would begin to shift momentum back in favor of buyers.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold (XAU/USD) Price Forecast: Bearish Trend Faces Key Resistance Test
+Date  : 2026-12-24
+
+Goldadvanced to a three-day high of $3,662 during Thursdayâs shortened holiday session, moving toward resistance near the 20-day moving average. That average is now near $3,685 and aligned with the upper boundary of a small falling channel, adding to its significance. This follows a decline on Monday that confirmed a break below the 20-day moving average. A rebound to test the indicator as resistance is consistent with bearish behavior unless gold decisively reclaims it.
+
+This weekâs low of $3,568 is now a higher swing low, but it remains within a larger bearish trend structure. A reversal in the short-term bearish structure would not be signaled until gold advances above last Thursdayâs high of $3,719, followed by a rally above the upper boundary of the small channel at $3,748. Although higher prices could then be tested at additional resistance levels, the bearish structure suggests that upside would be limited.
+
+The first key resistance level above $3,748 is the falling 50-day moving average near $3,825. It is now below the recent lower swing high of $3,854, adding to its significance as key trend resistance. The 50-day moving average has been roughly aligned with a falling trendline since October, further strengthening the resistance zone.
+
+Two weeks ago, gold broke down from a rising wedge and has yet to make its first advance to test prior support as resistance. Given the potential for such an advance, a rise toward the resistance levels noted above remains a possibility. However, that would be a bounce within a downtrend, and unless there is a sustained reclaim of the 50-day moving average, sellers would be expected to regain control, resulting in further downside pressure.
+
+Even so, this weekâs new higher swing low could mark the beginning of a recovery that could eventually reclaim the 50-day moving average and trigger a bullish reversal signal above the lower swing high of $3,854. Such a development would begin to challenge the dominant bearish structure. Until then, the downtrend remains intact, leaving the current advance vulnerable to renewed selling as gold approaches resistance.
 
 If youâd like to know more about how to trade gold and silver, please visit oureducational area.
 
@@ -9220,7 +9237,7 @@ If youâd like to know more about how to trade crude oil, please visit oured
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 151
+Articles in last 60 days: 149
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Silver Breaks Midpoint as Yields Climb
@@ -9416,257 +9433,6 @@ The primary driver of my downside bias on the weekly chart is the marketâs 
 Spot silver is lower on Friday, but recovering from early session selling. The main trend is down according to the daily swing chart. A trade through $53.03 signal a resumption of the downtrend. The main trend will turn up on a move through the last main top at $61.46. This will put it on the strong side of the long-term 50% level at $60.835 and on the weak side of the 50-day moving average at $63.11.
 
 My bias is to the downside. It is supported by the downtrend on the swing chart and the persistent trade on the bearish side of the 50-day moving average. XAGUSD is currently trading inside a major value area defined by $60.835 to $46.48. Despite the downtrend, value buyers can step in at any time to produce counter-trend short-covering rallies. However, they are not likely to be a concern for short-sellers until they overcome the long-term 50% level at $60.835 and the 50-day moving average at $63.11.
-
-More Information in ourEconomic Calendar.
-
---------------------------------------------------
-
-Title : S&P500: AI Spending, Big Tech Earnings and Fed Risk Test US Stock Market
-Date  : 2026-10-25
-
-Thebenchmark S&P 500 Indexfinished lower for a second straight week last week as nervous investors booked profits on concerns over corporate spending and rising global inflation.
-
-Weakness in the technology sector was the primary driver of the marketâs decline. Investors were especially rattled by the massive amounts of money major hyperscalers are pouring into artificial intelligence (AI) infrastructure.
-
-The biggest reaction in the market came afterMeta Platformsreported that its free cash flow turned negative for the first time in years as its AI spending surged by nearly 80%.
-
-Hyperscalers werenât the only weak sub-sector. Semiconductor and hardware equipment makers likeLam Researchdropped sharply due to supply chain challenges that hurt their future guidance.
-
-Teslawas also under pressure after reporting quarterly revenue that fell slightly short of Wall Street forecasts.
-
-While the sell-off in the tech sector received the most headlines, risingoil pricesalso weighed on the S&P 500 Index. Energy prices jumped due to growing political tensions in the Middle East. This reignited fears about inflation and potential Fed rate hikes.
-
-Essentially, we saw a week where money rotated away from growth stocks and into safer assets likeTreasury bonds.
-
-Heading into this week, risk is on the table due to the Fedâs interest rate decision. The FedWatch Tool shows that investors arenât expecting an October rate hike, but a December rate hike is still on the table. ThePCE inflation report, the one favored by the Fed, is also going to be released. Investors have been pricing in a hotter inflation reading due to the jump in oil prices.
-
-On the earnings front, weâre expecting to see reactions in the index fromAmazon,Alphabet,MicrosoftandCaterpillar.
-
-The main trend is up according to the weekly swing chart. A trade through 7507.77 will change the main trend to down. Taking out 7844.52 will signal a resumption of the uptrend.
-
-The minor trend is down. This shifted momentum to the downside.
-
-The minor range is 7507.77 to 7844.52. The index finished the week on the weak side of its 50% level at 7676.15. Trader reaction to this level is likely to set the tone for the week.
-
-A pair of short-term 50% levels at 7579.22 and 7541.19 are the next potential downside targets.
-
-The intermediate range is 6316.91 to 7844.52. Its retracement zone at 7080.72 to 6900.46 is another key target zone.
-
-The longer-term range is 4835.04 to 7844.52. Its retracement zone at 6399.78 to 5984.66 is the major downside target area.
-
-The main trend is up according to the weekly swing chart and the 52-week moving average. A trade through $265.34 will signal a resumption of the uptrend. The main trend will change to down on a break under $244.30.
-
-The minor trend is down. This is controlling the momentum.
-
-The 52-week moving average is providing support at $241.10. A sustained move under this indicator will strengthen the downtrend on the swing chart.
-
-Amazonis currently straddling a 61.8% level at $249.10. Trader reaction to this level is likely to set the tone this week.
-
-A sustained move over $249.10 will signal the return of buyers. Overcoming the 50% level at $256.38 will indicate the buying is getting stronger with $265.75 to $270.81 the next likely target zone.
-
-A sustained move under $249.10 will indicate the presence of sellers. This could trigger a break into a support cluster formed by the 50% level at $241.60 and the 52-week moving average at $241.10.  If this fails, prices could plunge into $230.84 and $224.29 to $209.44.
-
-Caterpillarsettled at $687.00, down 5.99% last week. For the second week in a row, the stock closed under the 52-week moving average at $761.50, putting it in a weak position. The company reports earnings on Thursday.
-
-The main trend is down according to the weekly swing chart. A trade through the swing bottom at $662.85 will reaffirm the downtrend. The main trend will change to up when buyers take out the swing top at $876.95.
-
-The long-term range is $267.30 to $1073.46. A test of its retracement zone at $670.38 to $575.25 could attract counter-trend buyers.
-
-S&P 500 Index
-
-The trend may be up according to the weekly swing chart and the 52-week moving average at 7192.83, but my bias has shifted to the downside because of the change in trend on the minor swing chart and the close below the pivot at 7676.15.
-
-A failure at 7507.77 will strengthen my bias while putting the 52-week moving average on the radar. A sustained move over the pivot at 7676.15 will weaken my growing bearish outlook.
-
-Amazon
-
-Despite the uptrend on the main swing chart and the support from the 52-week moving average, my bias is to the downside because of the shift to the downside by the minor swing indicator and the close under the 61.8% level at $249.10. Overtaking $265.34 will shift my bias back to the upside.
-
-Caterpillar
-
-My bias is to the downside with the stock on the weak side of the 52-week moving average and the main trend down on the weekly chart. Iâll gain more confidence in my outlook if the swing bottom at $662.85 is taken out. However, I recognize the possibility of a technical bounce, following a test of the retracement zone at $670.38. Recapturing the 52-week moving average at $761.50 will also weaken my outlook.
-
-More Information in ourEconomic Calendar.
-
---------------------------------------------------
-
-Title : Nasdaq Index: AI Spending Fears Put Alphabet, Microsoft and Amazon in Focus
-Date  : 2026-10-25
-
-TheNasdaq Composite Indexcould be the market to watch next week after a volatile week. Although the index posted a small loss on Friday, it was Thursdayâs steep sell-off that rattled investors. Disappointing quarterly reports from Meta and Lam Research led to widespread selling. The major concern that could spread into this week is the state of the AI trade. In general, it is massive hyperscaler spending to build out data centers that has put investors on edge.
-
-This week, the focus will be on three major hyperscalers,Alphabet,MicrosoftandAmazon. In addition to that, close to one-third of S&P 500 companies are scheduled to release quarterly reports. The Fedâs interest rate decision on Wednesday could also shake up the trade if the FOMC decides against FedWatch Tool expectations calling for no rate hike in October.
-
-Last week, theNasdaq Composite Indexclosed at 25955.34, down 184.69 or -0.71%.
-
-The main trend is up according to the main swing chart. A trade through 25802.96 will change theNasdaq Composite Indexmain trend to down. A move through 27722.75 will signal a resumption of the uptrend.
-
-The minor range is 25802.96 to 27722.75. Its 50% level at 26762.86 is the nearest pivot price resistance.
-
-The short-term range is 24425.34 to 27722.75. Its retracement zone at 26074.05 to 25684.95 is the first support zone. It was tested briefly last week.
-
-The intermediate range is 20690.25 to 27722.75. Its retracement zone target is 24206.50 to 23376.67.
-
-The long-term range is 14784.03 to 27722.75. Its retracement zone target area is 21253.39 to 19726.62.
-
-The 52-week moving average at 24615.85 is important potential support as well as a solid trend indicator. It has been guiding the market higher since the week-ending April 10.
-
-Alphabetsettled sharply lower last week. The main trend is down according to the weekly swing chart. A trade through $364.17 will change the main trend to up. A trade through $314.90 will reaffirm the downtrend.
-
-The short-term range is $272.11 to $408.61. Alphabet closed on the weak side of its retracement zone at $324.25 to $340.36, making it new resistance.
-
-The intermediate range is $140.53 to $408.61. Its 50% to 61.8% zone is $274.57 to $242.94.
-
-Alphabet also finished on the bearish side of the 52-week moving average at $332.99. This is the first time itâs been under this indicator since June 16 when it was trading at $166.64.
-
-Microsoftis in an uptrend according to the weekly swing chart. However, the weekly closing price reversal top at $551.15 the week-ending October 16 could weigh on the stock for at least another one-to-two-weeks. Itâs not a change in trend, but a chart pattern that often forms to alleviate excessive upside pressure.
-
-A trade through $551.15 will negate the closing price reversal top, while a move through $553.72 will change the main trend to up. Taking out $555.45 will reaffirm the uptrend. The nearest swing bottom is $349.20. A trade through this level will change the main trend to down.
-
-The main range is $344.79 to $555.45. Its 50% to 61.8% retracement zone at $450.12 to $425.26 is the next major downside target. Inside this zone is the 52-week moving average at $447.30.
-
-Nasdaq Composite Index
-
-My bias is to the upside for the Nasdaq Composite Index because of the swing chart trend, but my outlook has been weakening since the index crossed the weak side of the 50% level at 26762.86. This led to increased downside pressure that brought the index to within striking distance of the swing bottom at 25802.96 and a change in trend to the downside.
-
-The index straddled the next 50% level at 26074.05 before finishing below. This suggests that trader reaction to this level will set the tone next week.
-
-A sustained move over 26074.05 could lead to a retest of 26762.86. Overcome this and the record high at 27722.75 will be back in play.
-
-A sustained move under 26074.05 will signal the presence of sellers. This condition could lead to a test of the main bottom at 25802.96, followed by the 61.8% level at 25684.95. This is a potential trigger point for an acceleration to the downside with the 52-week moving average at 24615.85 the next major target.
-
-The index will begin to open up to the downside on a sustained move under the 52-week moving average with potential targets at 24206.50 to 23376.67 and 21253.39 to 19726.62.
-
-Keep your eyes on 26074.05. If the index can recapture this level then we could see a near-term rally. If it fails and sellers come in with conviction, we could be looking at a change in trend to down and further downside pressure. The 52-week moving average will determine the magnitude of the sell-off.
-
-Alphabet
-
-My bias for Alphabet going into this weekâs earnings report is to the downside because of the downtrend on the swing chart, the close on the weak side of the short-term retracement zone and the breakdown under the 52-week moving average.
-
-Taking out the swing bottom at $314.90 will strengthen my outlook with the intermediate retracement zone at $274.57 to $242.94 the next major target area.
-
-A trade through the swing bottom at $272.11 will also indicate the stock is in the strong hands of short-sellers.
-
-My outlook will weaken if buyers can overcome the 52-week moving average at $332.99 and the short-term 50% level at $340.36.
-
-Microsoft
-
-With the main trend up on the weekly swing chart and Microsoft above the 52-week moving average, my bias is to the upside. Nonetheless, the confirmation of the closing price reversal top and the distance from the current price to the support zone and the 52-week moving average have softened my outlook. The stock is in an uptrend, but vulnerable to a steep near-term correction.
-
-More Information in ourEconomic Calendar.
-
---------------------------------------------------
-
-Title : The Week Ahead: Fed, AI Earnings and PCE Data Test Stock Market Strength
-Date  : 2026-10-25
-
-TheDow Jones Industrial Averageclosed at 52,215.16, up 0.41% for the week. TheNasdaq Compositeclosed at 25,955.34, down 0.71%. TheS&P 500 Indexfinished at 7,623.68, down 0.47%.
-
-Federal Reserve policy remains a major issue. The Fed raised rates in September for the first time since 2023 to address above-target inflation. FedWatch showed an 88% probability of unchanged rates at Wednesdayâs meeting, while futures pointed to roughly an 80% probability of a December hike.
-
-Technology shares came under pressure after reports fromMetaandLam Researchdisappointed investors. Third-quarter S&P 500 earnings are on pace to rise more than 32% from a year ago, while hyperscaler capital spending is expected to total around $800 billion this year.
-
-TheFed decision,Core PCE,GDP,employment dataand earnings fromAlphabet,Microsoft,Amazon,Intel,Sandisk,Caterpillar,Eli Lilly,ExxonandChevronare the weekâs main catalysts.
-
-Monday, October 26
-
-Earnings Before the Open
-
-AstraZeneca (AZN), est. EPS $2.59 per shareVerizon (VZ), est. EPS 1.27
-
-Economic Releases
-
-No releases scheduled
-
-Earnings After the Close
-
-Cadence Design (CDNS), est. EPS 2.05Nucor (NUE), est. EPS 5.84Welltower (WELL), est. EPS 1.64
-
-Tuesday, October 27
-
-Earnings Before the Open
-
-Boeing (BA), est. EPS -0.25Coca-Cola (KO), est. EPS 0.88PayPal (PYPL), est. EPS 1.31UPS (UPS), est. EPS 1.62
-
-Economic Releases
-
-12:15 GMT, ADP Weekly Employment Change, prior 18.5K12:30 GMT, Core Durable Goods Orders m/m, forecast 0.6% (prior 0.2%)12:30 GMT, Durable Goods Orders m/m, forecast 1.8% (prior -0.1%)13:00 GMT, HPI m/m, forecast 0.1% (prior 0.3%)13:00 GMT, S&P/CS Composite-20 HPI y/y, forecast 2.7% (prior 2.5%)14:00 GMT, CB Consumer Confidence, forecast 80.5 (prior 81.9)14:00 GMT, New Home Sales, forecast 649K (prior 684K)14:00 GMT, Richmond Manufacturing Index, forecast 1 (prior -2)20:30 GMT, API Weekly Statistical Bulletin
-
-Earnings After the Close
-
-Visa (V), est. EPS 3.44NXP Semi (NXPI), est. EPS 4.12Robinhood Markets (HOOD), est. EPS 0.56
-
-Wednesday, October 28
-
-Earnings Before the Open
-
-GE Vernova (GEV), est. EPS 3.99Automatic Data (ADP), est. EPS 2.77Vertiv (VRT), est. EPS 1.82
-
-Economic Releases
-
-12:30 GMT, Goods Trade Balance, forecast -130.8B (prior -132.1B)12:30 GMT, Prelim Wholesale Inventories m/m, forecast 0.4% (prior 0.5%)14:30 GMT, Crude Oil Inventories, forecast -0.3M (prior -3.1M)
-
-Earnings After the Close
-
-Alphabet (GOOGL), est. EPS $3.00 per shareAnalysts expect revenue of $127.9 billion, up 24.9% from a year earlier. Search, YouTube and Cloud growth will be in focus.
-
-Microsoft (MSFT), est. EPS 4.71ServiceNow (NOW), est. EPS 1.02
-
-Thursday, October 29
-
-Earnings Before the Open
-
-Caterpillar (CAT), est. EPS $7.03 per shareAnalysts expect revenue of $20.7 billion, up 17.6% from a year earlier. Bernstein expects a beat on a healthy backlog but sees a downshift in bookings momentum.
-
-Eli Lilly (LLY), est. EPS 5.70Mastercard (MA), est. EPS 5.17
-
-Economic Releases
-
-12:30 GMT, Advance GDP q/q, forecast 3.2% (prior 2.2%)12:30 GMT, Core PCE Price Index m/m, forecast 0.3% (prior 0.2%)12:30 GMT, Advance GDP Price Index q/q, forecast 3.5% (prior 6.1%)12:30 GMT, Unemployment Claims, forecast 198K (prior 194K)12:30 GMT, Personal Income m/m, forecast 0.3% (prior 0.2%)12:30 GMT, Personal Spending m/m, forecast 0.6% (prior 0.9%)14:30 GMT, Natural Gas Storage, forecast 77B
-
-Earnings After the Close
-
-Amazon (AMZN), est. EPS $1.96 per shareWall Street expects revenue of $202.2 billion, up 12.2% from a year earlier. Investors are focused on profitability, capital expenditure and returns from AI investment.
-
-Intel (INTC), est. EPS 0.40Sandisk (SNDK), est. EPS 46.20
-
-Friday, October 30
-
-Earnings Before the Open
-
-Chevron (CVX), est. EPS 4.86Exxon Mobil (XOM), est. EPS 4.10
-
-Economic Releases
-
-12:30 GMT, Employment Cost Index q/q, forecast 0.8% (prior 0.9%)13:45 GMT, Chicago PMI, forecast 54.8 (prior 58.8)
-
-Earnings After the Close
-
-No reports scheduled
-
-Wednesday, October 28
-
-Federal Funds Rate, 18:00 GMTFOMC Statement, 18:00 GMTFOMC Press Conference, 18:30 GMT
-
-Friday, October 30
-
-FOMC Member Daly Speaks, 16:00 GMTFOMC Member Musalem Speaks, 16:30 GMT
-
-Traders will monitor the Fed decision and Chair Kevin Warshâs press conference for clues about the expected December rate path.
-
-Weekly Dow Jones Industrial Average Index
-
-Dow Jones: 52,215.16 (+0.41%), Support at 50,546.54, 52-week SMA 49,981.64, 49,900.81, 48,757.73, 45,057.28 and 36,611.78; Resistance at 52,645.44, 53,140.77 and 54,744.33.
-
-Nasdaq: 25,955.34 (-0.71%), Support at 25,894.95, 25,802.96, 52-week SMA 24,615.85, 24,425.34, 24,206.50, 23,376.67, 20,690.25 and 14,784.03; Resistance at 26,074.05, 26,762.86 and 27,722.75.
-
-S&P 500: 7,623.68 (-0.47%), Support at 7,592.22, 7,541.19, 7,507.77, 7,313.92, 7,237.85, 52-week SMA 7,192.83, 7,080.72, 6,316.91 and 4,835.04; Resistance at 7,844.52.
-
-All major indices remain above rising 52-week SMAs, confirming an intact long-term uptrend.
-
-The Fed decision, Core PCE, GDP, employment data and earnings from Alphabet, Microsoft, Amazon, Intel, Sandisk, Caterpillar, Eli Lilly, Exxon and Chevron are the main catalysts.
-
-Traders will monitor whether earnings and company guidance support confidence in AI spending. Holding above the listed support areas would support the long-term uptrend, while weak earnings, higher inflation readings or Fed comments on December could place those levels under pressure.
 
 More Information in ourEconomic Calendar.
 
@@ -17134,9 +16900,58 @@ If youâd like to know more about how totrade gold, please visit our educati
 
 --------------------------------------------------
 
+Title : Silver (XAG) Forecast: Silver Rises for Second Day Despite Fed Hike Outlook
+Date  : 2026-12-24
+
+Spot silvermoved higher Thursday, following through on Wednesdayâs minor reversal. The move gave buyers some room after the market tested the $40.71 area, but it has not changed the downtrend on the daily swing chart.
+
+At 19:05 GMT,spot silverwas trading at $42.62, up $0.52, or 1.23%. The session high was $42.88 and the low was $41.67.
+
+TheU.S. Dollar Indexwas lower, which may have helped silver attract buyers. Holiday trading could also be a factor. With markets closing for Christmas, it is difficult to say how much of the move came from fresh buying or short-covering.
+
+What matters on the chart is that silver followed Wednesdayâs reversal with another higher session. Buyers now have to show they can hold the gains and push through resistance.
+
+TheU.S. Dollar Indexwas at 106.077 on the chart captured at 19:10 GMT, down 0.26% for the session. It remained below the recent high at 106.650, but still well above its 50-day moving average.
+
+A weaker dollar can make silver less expensive for buyers using other currencies. Thursdayâs pullback may have helped, although the dollar chart does not yet show the kind of sustained decline that would remove a headwind for silver.
+
+Treasury yields were mixed. Thetwo-year yieldwas at 4.855% at 19:11 GMT, slightly lower on the session. The10-year yieldwas at 5.030% at 19:10 GMT, slightly higher. Silver managed to advance with the 10-year yield still above 5%.
+
+That is a useful observation for the day, but it does not tell us whether silver can continue higher if yields remain elevated.
+
+Traders still see an85% chance of a quarter-point Federal Reserve rate hike in January, according to the CME FedWatch Tool. The probability was unchanged from the previous day and a week earlier.
+
+The latest U.S. inflation data gave traders little reason to remove that hike from their expectations. Headlinepersonal consumption expenditures inflationrose 3.8% from a year earlier in November, while the core measure increased 3.4%.
+
+Higher rates remain a concern for silver because the metal does not pay interest. For now, though, the prospect of another hike has not prevented a two-day bounce from the lows.
+
+Thursdayâs move has improved the near-term picture, but silver is still working against the main trend. The market has tested the upper end of its short-term retracement zone and has not yet held above it.
+
+The next step is up to the buyers. Holding higher prices would give the rally a chance to continue. A failure to hold the recent bounce would put the focus back on the downside.
+
+Spot Silver (XAGUSD)is trading higher late in the session on Thursday as traders test the short-term retracement zone that could determine the marketâs near-term direction.
+
+The main trend is down according to the daily swing chart. A trade through $47.29 will change the main trend to up. Taking out $38.20 will signal a resumption of the downtrend.
+
+The minor trend is also down. Taking out $43.62 will change the minor trend to up. A trade through $43.83 will reaffirm the minor trend. Taking out the new minor bottom at $40.71 will signal a resumption of the downtrend on the minor swing chart.
+
+The short-term range is $38.20 to $47.29. Spot silver is currently testing its retracement zone at $42.75 to $41.67.
+
+The intermediate range is $53.73 to $38.20. Its retracement zone at $45.97 to $47.80 is the next upside target. It stopped the recent rally at $47.29, forming a main top in the process. Also inside this area is the 61.8% retracement of the all-time high at $46.48 and the 50-day moving average at $47.55.
+
+The combination of Wednesdayâs minor reversal and todayâs follow-through rally has shifted my near-term bias to the upside. However, keep in mind itâs a counter-trend move with both the minor and main trend indicators down.
+
+My bias will strengthen on a sustained move over the short-term 50% level at $42.75. If this move creates enough upside momentum, then the rally could take out the pair of minor tops at $43.62 and $43.83. This move will mean the minor trend has turned up. This could trigger an acceleration into the intermediate retracement zone at $45.97 to $47.80, including the 50-day moving average at $47.55. This is where traders could face headwinds initially. However, a breakout over the 50-day moving average and the upper end of the zone at $47.80 could launch an acceleration into $52.88.
+
+If the short-term 61.8% level at $41.67 fails as support, then my bias will weaken. If the minor bottom at $40.71 is taken out, then my outlook will turn bearish in the direction of the main trend.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 118
+Articles in last 60 days: 117
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -17294,69 +17109,6 @@ The next move in copper will depend on whether strong factory activity can offse
 A break above $6.70 would bring $6.95 back into focus. A clear move above $7 would strengthen the bullish outlook and open the way towards $7.10. But a drop below $6.60 could expose support near $6.20. The ratio of copper to silver needs to stay above 0.107 and clear 0.12 to signal further relative strength. In my view, the broader structure of copper remains constructive, but the next rally needs stronger demand and a clear price breakout.
 
 Read more:Chile Supply Risks Put Record High in Focus
-
---------------------------------------------------
-
-Title : Dow Jones Forecast: Oil and Earnings Risks Test the Path to 55,000
-Date  : 2026-10-25
-
-TheDow Jones Industrial Averagefaces pressure from the surge in oil prices, elevated US Treasury yields and uncertainty over US tariffs. The exemptions for selected Canadian imports by President Trump offer limited relief and the high cost elsewhere limits those benefits. The market now turns attention to the major earnings releases next week to understand if the companies can justify AI spending. Despite these risks, the technical picture suggests some more room for recovery. In my view, the support level at 50,000 in Dow is crucial and the market must hold this support to remain bullish.
-
-President Donald Trumpsigned an orderto remove tariffs of 50% from selected Canadian imports. These exemptions cover plywood sheets, some paper products, machinery and refrigeration equipment and packing materials. This will take effect on 30 October. This relief may reduce cost of purchasing and protect margins for affected businesses.
-
-But the same order adds other Canadian products to 50% tariff list. These include carpets, paints, shampoos, air conditioning machines and chest freezers.
-
-The changes offer selective relief and raise costs elsewhere. I think this may limit the benefit for the broader stock market. Businesses still face uncertainty over the costs of imports which could make them more cautious about pricing, hiring and investment.
-
-Despite this relief, President Trump declared import of wind turbines and their components a threat to national security. The proclamation does not impose new tariffs but it increases the uncertainty about measures in the future. This means that there might be no fresh increase in cost for now but the possible restrictions may complicate planning for energy projects in the future.
-
-The oil market remains a major threat to the US stock market in the short term. The chart below shows thatBrent oilhas broken the key level of $113 after forming the rounding bottom pattern.
-
-This breakout suggests that the market may remain strong next week and consolidate at higher levels near $120. This surge in oil prices is due to increased market uncertainty in the Middle East due to the recent escalation of the US-Iran war.
-
-The 10-year US Treasury yields also rebound from the support and remain elevated. The chart below shows that Treasury yields attempt to rebound from the 50-day SMA after the recent correction. This rebound from the support creates positive outlook for Treasury yields.
-
-The high cost of fuel may increase costs for transport and production and may squeeze business margins. This leaves households with less money to spend on other purchases. I think that if oil prices continue to move above $120, it may create challenges for US stock market in the short term.
-
-The chart below shows that US businesses face a difficult balance between growth and inflation. It is found that the flash composite PMI dropped in October to 57.6 from the high of 58.4 in September. Despite the drop in October, the PMI still remains above the 50 level which suggests expansion.
-
-The strong demand supports healthy revenue for companies. However, the increase in oil prices and surge in expectations of higher inflation may keep monetary policy tight. The market expects the Fed to leave interest rates unchanged in October, but the expectation of rate hike in December is still high.
-
-The latest earnings results suggest that investors remain selective.Procter & Gamble Company (PG)reported 4% growth in sales and core earnings per share increased just 1%. The high cost of operating limited the benefits of strong sales.
-
-American Express Company (AXP)also raised the profit forecast but its shares dropped by 3.7% on Friday. This drop further extended a correction in the Dow Jones on Friday. American Express also announced plans to cut 5% of its workforce. This suggests that the cost pressure is affecting businesses and solid demand alone may not satisfy investors.
-
-The AI spending concerns create substantial risk to outlook for US stocks. The chart below shows that S&P 500 Information Technology index has dropped below the 7,100.
-
-This suggests negative price action and further downside in the technology stocks next week. This confirms that the earlier bullish signal that was triggered in September was the fake breakout.
-
-The technology selloff last week exposed doubts about the cost of financing and returns from large AI projects in the future.Microsoft Corp. (MSFT)andAmazon Inc. (AMZN)will release earnings next week. These earnings will further provide clues about the spending plans and the outlook for growth that are important for Dow Jones.
-
-If the growth in revenue is strong, it may restore the confidence. The high cost of investment without clear profit margins may trigger further selling in stocks. In my view, the outlook for Dow Jones remains uncertain in the near term due to the major earnings release and surge in oil prices.
-
-From a technical perspective, the Dow Jones index has produced a rebound from the low of 50,507 and rallied to reach a high in October at 52,974. The index has produced sharp shadows on the weekly candles over the past two weeks. But the support at 50,000 is considered strong support.
-
-If the index continues to rally above the 53,000 level, it will likely indicate a move towards the 55,000 area. On the other hand, a break below the 51,000 level will push the index towards 50,000.
-
-However, the RSI is rebounding from the mid-level, which suggests constructive price action and positive rally during the next few weeks.
-
-Overall, the index has formed bullish constructive price action as seen by the inverted head and shoulders pattern from September 2021 to November 2023. Then, the formation of the ascending broadening wedge pattern stretching from January 2024 further supports this outlook. Therefore, if the index continues to hold the 50,000 area, it will likely continue to rally towards 55,000 and then the 60,000 region.
-
-The bullish price action is also observed on the daily chart which shows the formation of inverted head and shoulders pattern from December 2024 to August 2025. The index also formed V-shaped recovery in April and May 2026. The price hit the 200-day SMA on 1 October 2026 after a correction from record highs.
-
-The index has rebounded from the 200-day SMA and closed above the 50-day SMA, which suggests a positive rally. The reversal on Friday also managed to close right near the 50-day SMA.
-
-The 4-hour chart shows that the index has broken the descending trend line that stretches from the August 2026 highs. Now, the index has retested this red dotted trend line and produced a rebound.
-
-If the index recovers next week above 53,000, it will likely continue to move towards the 53,700 level in the short term. However, if the index continues to drop below the 51,000 level, it will suggest further downside towards the 50,000 area.
-
-The surge in oil prices last week due to the escalation of the Middle East crisis and the elevated Treasury yields create risk for business margins. This situation creates mixed outlook for the Dow Jones. The tariff exemptions remain selective and reduce the cost for only some firms but the broader relief still remains limited.
-
-The earnings for major AI firms next week may help investors to judge if the growth can support profits and justify the major spending for AI. The strong sales can not lift stocks and the high costs continue to squeeze margins.
-
-In my view, the outlook for Dow Jones remains constructive as long as the index remains above 50,000. A clear break above 53,000 will open the way for a rally to 55,000 and 60,000 levels. But the breakdown below 51,000 may push the index to 50,000. The market needs strong earnings and lower oil prices to gain confidence and provide a rally to 55,000.
-
-Read more:Oil and AI Spending Risks Test the Path to 8,000
 
 --------------------------------------------------
 
