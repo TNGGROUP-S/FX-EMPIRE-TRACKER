@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 26, 2026 — 05:33
+Generated: December 26, 2026 — 14:49
 Articles from: 2026-10-27 to today
 ======================================================================
 
@@ -16749,7 +16749,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 113
+Articles in last 60 days: 114
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -21814,6 +21814,73 @@ A decline in the S&P 500-to-gold ratio would show gold outperforming US equities
 Gold could recover in 2027, but high US interest rates and strong US dollar may continue to limit gains in gold prices. Purchases by the central banks and physical buying in Asia may support gold prices during further declines. A lasting recovery would have stronger backing if real yields fell and investment demand improved. The continued disruptions of supply in the Middle East may keep inflation high and delay the end of Fed rate hikes.
 
 The key technical level in spot gold remains $3,400. A break below this level could open the way towards $2,500-$3,000. If the support at $3,400 holds, the gold price could attempt another recovery towards $4,000. A confirmed break above that level would improve the chances of a move towards $5,000 and $5,600. The outlook for gold remains bullish in the long term, but the price may need more time to complete the correction before another major rally begins.
+
+--------------------------------------------------
+
+Title : Nasdaq 100 Forecast: AI Rally Faces US-China Trade Risks in 2027
+Date  : 2026-12-26
+
+Nasdaq 100heads into 2027 with strong AI demand, but US-China trade tensions could limit its gains. The index created a rebound in December and closed near 27,987 on December 24. However, semiconductor stocks weakened again before Christmas. The US and China have agreed to extend their trade truce until July. But Washington is also pursuing tighter chip export controls. The central question is whether the growth in AI revenue can cover the costs and lost opportunities of a broader trade dispute.
+
+With each index set at 100 at the end of 2025, the Nasdaq 100 stood at 110.9 on December 24 and the PHLX Semiconductor Index at 137.6 as seen in the chart below. This indicates that semiconductors continued to lead for the year to date. However, the Nasdaq 100 increased 0.64% over the week to December 24, and the Semiconductor Index dropped 4.43%. This means that the significant area of the âAIâ market did not participate in the recent bounce in the index.
+
+The chart below shows that the ratio of the PHLX Semiconductor Index to the Nasdaq 100 declined from 0.3664 on December 18 to 0.3479 on December 24. This is a drop of nearly 5%. A rising ratio indicates outperformance by semiconductors. A recovery in this ratio would strengthen the case for broader rally in technology stocks. The continued weakness in the ratio would make a breakout in Nasdaq index less convincing.
+
+China confirmed on 24 December that the two countries had agreed to prolong the deal to 10 July 2027. This reduces the risk of wider tariff increases and allows further time for businesses to set order patterns and arrange supply chains.
+
+But the dispute over access to certain semiconductors and related technology poses a separate threat. Legislation imposing further restrictions on the sale of leading-edge chips and associated manufacturing equipment has been passed by Congress. President Trump said on December 24 that he intended to sign the legislation. But his signature had not been verified. China warned of countermeasures but had not announced a specific response.
+
+Tariffs and restrictions on exports may impact businesses in different ways. Tariffs can increase the cost of covered imports into the US, while export controls can restrict US companiesâ sales of advanced chips and chipmaking equipment to China. Both could affect the profits of individual companies.
+
+The key timelines below deserve attention in 2027.
+
+The tariff increase in June is scheduled just 17 days before the truce expires. The rate remains unknown. It would add to existing duties.
+
+The chart below shows one measure of uncertainty surrounding US trade policy. The index declined from 1,394.79 in September to 1,273.75 in October, which is a decline of nearly 8.7%. This shows that the measured uncertainty was already abating ahead of the most recent developments over chips.
+
+The risk for 2027 extends beyond the tariff rate itself. Companies may be reluctant to proceed with plant construction, the appointment of suppliers or the purchase of plant and machinery, if they are unsure of the final cost. This would impact the revenue of several companies within the same supply chains.
+
+The long-term agreements may therefore dispel at least part of this uncertainty and lead to higher levels of expenditure.
+
+As Nvidiaâs various regulatory filings make clear, there are many ways in which trade restrictions may add to costs for companies. Licensed H200 chips bound for China first had to be imported into the US, incurring a 25% tariff, whichNvidia Corp. (NVDA)stated it was unable to pass on to customers. In November, the company said it would no longer ship H200 to China.
+
+However, Nvidiaâs revenue guidance for the fourth quarter of fiscal 2027 assumes no revenue from sales of data center compute products to China.
+
+Many equipment companies continue to do significant amounts of business in China.Applied Materials Inc. (AMAT)had revenue of $2.64 billion from China in the most recent quarter, representing 25% of total revenue. It is unclear what proportion of these revenues might be precluded by recent and proposed rules.
+
+This distinction matters for the Nasdaq. Investors need to examine revenues for individual companies, licenses and guidance. A broad drop in chip stocks can hide large differences in earnings risk.
+
+The chart below shows the real investment in information processing equipment and software in the US. It grew at an annualized rate of 31.6% in Q3, as compared with 10.7% in Q2. The Q3 figure equates to around 7.1% QoQ.
+
+A number of companies have reported very significant growth in sales related to AI. Nvidiaâs data center revenues were $107.6 billion in the most recent quarter, 110% higher than a year ago.BroadcomâsAI semiconductor revenues were $22.3 billion, 245% higher than a year ago, and are expected to be around $26 billion in the current quarter.
+
+This indicates good demand, which may go some way to compensating for the loss of business in China.
+
+US output of semiconductors and other electronic components (indexed to 100 in 2022) increased to 137.20 in November from 136.06 in October, which is a gain of 0.8%. Moreover, the output in the broader computer and electronic products industry decreased to 120.1 from 121.38, which is a decline of 1.1%.
+
+Semiconductors and other electronic components form a subgroup of the broader computer and electronic products industry. So stronger component output coincided with a decline in output across the broader industry in November.
+
+Theheadline PCE inflationrate dropped to 3.8% in November from 3.9% in October. However, core inflation increased to 3.4% from 3.3%. These figures are well abovethe Fedâs target rate of 2%. To the extent that tariffs increase the cost of inputs and final goods, some or all of this cost increase may be passed on to the consumer or result in decreased order volumes.
+
+High inflation poses two risks to the Nasdaq. High inflation may keep interest rates high and reduce real disposable income to spend elsewhere. This may have an impact on expected revenues. The elevated bond yields and a stronger US dollar also keep the rallies limited for the Nasdaq index.
+
+The chart below shows that the Chicago Fedâs NFCI edged down to -0.438 from -0.433 over the week to 18 December. The latest figure indicates slightly easier financial conditions. A sustained rise in the NFCI would signal tightening.
+
+The measure of expected volatility for the Nasdaq 100 declined to 21.07 on 23 December from 27.11 on 17 December. Moreover, the VIX declined to 15.68 from 20.38.
+
+The chart below shows that the implied volatility for the Nasdaq 100 remained higher than that for theS&P 500. The sharp moves could still follow earnings releases and trade decisions. The low implied volatility cannot rule out a sharp move after the unexpected policy announcement. The increase in volatility and tighter financial conditions would weaken the case for a steady rally.
+
+From a technical perspective, the Nasdaq 100 enters 2027 with constructive price action. The chart below shows that the Nasdaq 100 dropped towards the key support region near the 25,000 level and rebounded in December 2026. The price remains above the 20-month SMA. A break above 30,600 will likely open the way for a strong rally in 2027.
+
+The overall trend for the Nasdaq 100 remains strongly bullish as seen in the chart below. The most important support for the Nasdaq 100 remains at the 23,500 level. A break below 23,500 may push the index back towards the 50-month SMA near the 20,600 level. As long as the Nasdaq 100 remains above the 20,000 level, the outlook remains bullish in the long term. A rally towards 40,000 would require a sustained breakout above 30,600.
+
+The weekly chart for the Nasdaq 100 further points to constructive price action. The index formed a cup and handle formation from November 2021 to November 2023. The strong surge in 2024 and 2025 has produced constructive price action. Now, the index has produced a low near the 25,000 level and recovered above the 50-week SMA.
+
+This suggests that the Nasdaq 100 may show some strength in the first half of 2027. Then, if the index breaks above the 30,600 level, it will likely trigger continued upside movement.
+
+AI stocks can continue to grow during a trade dispute, but the impact of these disputes will vary across companies. The fourth-quarter revenue forecast for Nvidia assumes no data center compute sales in China. Equipment suppliers still have substantial business there. The strong investment supports the bullish case, while elevated real yields and heavy cash spending limit room for disappointment. For the Nasdaq 100, a break above 28,500 would strengthen the recovery towards 30,600. But a break below 23,500 may trigger a deeper correction.
+
+Read more:Dow Jones Needs a Move Above 51,100 as Wider Credit Spreads Threaten Recovery
 
 --------------------------------------------------
 
