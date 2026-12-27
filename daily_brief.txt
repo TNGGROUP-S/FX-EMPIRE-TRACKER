@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 27, 2026 — 05:24
+Generated: December 27, 2026 — 15:14
 Articles from: 2026-10-28 to today
 ======================================================================
 
@@ -16309,7 +16309,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 113
+Articles in last 60 days: 114
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -21396,6 +21396,71 @@ This suggests that the Nasdaq 100 may show some strength in the first half of 20
 AI stocks can continue to grow during a trade dispute, but the impact of these disputes will vary across companies. The fourth-quarter revenue forecast for Nvidia assumes no data center compute sales in China. Equipment suppliers still have substantial business there. The strong investment supports the bullish case, while elevated real yields and heavy cash spending limit room for disappointment. For the Nasdaq 100, a break above 28,500 would strengthen the recovery towards 30,600. But a break below 23,500 may trigger a deeper correction.
 
 Read more:Dow Jones Needs a Move Above 51,100 as Wider Credit Spreads Threaten Recovery
+
+--------------------------------------------------
+
+Title : Japanese Yen Forecast 2027: Fed Hikes Could Push USD/JPY to 175
+Date  : 2026-12-27
+
+Interest rates are likely to be key drivers of most JPY pairs in 2027. TheBank of Japancontinues to raise the cost of borrowing, but the higher interest rates overseas still support the US dollar, euro and pound. The recovery in the yen may depend on how the gaps between these interest rates change.
+
+The Bank of Japan raised the policy rate from 1.25% to 1.50% on 18 December. The chart below shows the tightening cycle through 2025 and 2026. More hikes remain possible in 2027 if growth and inflation follow the outlook. Themarket expectsthe rate to rise to 1.75% by March 2027 and 2% before the end of 2027.
+
+The inflation supports that outlook. The national core inflation in Japan increased to 2.6% in November from 2.2% in October as seen in the chart below.
+
+The core inflation in Tokyo also reached 3.1% in December. Tokyo inflation excluding fresh food and fuel also reached 2.6%. The high cost of fuel adds pressure, but the BOJ must judge how widely those costs spread to wages and other prices.
+
+Wage growth gives the BOJ another reason to tighten, but the pace has slowed. The chart below shows that the average cash earnings increased by 3.6% in October, which is down from revised 4.4% in September.
+
+Real earnings grew 0.9%. But the final figures released on 23 December show that average cash earnings increased by 3.5% year on year in October. The 2027 spring wage talks will matter because stronger pay can support spending and lasting inflation. The slow gains in wages may give the BOJ the reason to take more time between hikes.
+
+The two-year government bond yield for Japan stood near 1.90% in late December, which is up about 16 basis points over a month. That suggests markets already expect some further tightening, but yields also include risk premiums. The yen may need strong guidance to gain further support. Higher rates in Japan make it more expensive to borrow yen for carry trades. If investors close these trades, they buy back yen which can strengthen the currency and push these pairs lower.
+
+The target range for the Fed funds rate was increased to 4.00%-4.25% on 9 December. At the December meeting, FOMC participants projected a median funds rate of 4.6% at the end of 2027, compared with 4.1% in their September projections. This implies about 2 further 25 bp increases to 4.50%-4.75%.
+
+Headline and core PCE inflation remained elevated at 3.8% and 3.4%, respectively, in November. Both measures remained above the Fedâs 2% target, keeping further rate hikes possible. A sharper drop in inflation or weaker employment could reduce the need for more tightening.
+
+US 2-year and 10-year Treasury yields were 4.85% and 5.02%, respectively, as seen in the chart below. The US dollar also remains strong and keeps theUSDJPYtrend positive.
+
+The pair is up 1.68% over 4 weeks. Even assuming 2 rate increases by the BOJ to a policy rate of 2%, this would still leave a differential of 2.625 percentage points with the midpoint of the US target range if the Fed also raises rates twice. If the BOJ continues to hike and the Fed maintains the rates, this could support a drop in USD/JPY.
+
+The long-term outlook for USD/JPY remains strongly bullish as seen in the monthly chart below. The pair broke the key resistance level at 125 in April 2022, triggering a strong rally. After the breakout, the pair has been trading within an ascending channel pattern since 2022 and continues to remain higher.
+
+The pair faces significant resistance near 162, followed by 164. A sustained break above 164 could open the way towards 175, the projected upper boundary of the ascending channel. The RSI indicator remains above the midline and the price remains well above the 20- and 50-month SMAs.
+
+This ascending channel pattern is also observed on the weekly chart, which shows that the pair has also formed an ascending broadening wedge pattern within this ascending channel. The short-term support remains at 154 and key resistance remains at 162. The price is attempting to break above 162, which points to further upside.
+
+The midline of this channel remains at 164, which has been the immediate resistance. A confirmed break above 164 will likely open the way for further upside towards the target of this channel near 175.
+
+TheECBincreased interest rates in December, raising the deposit facility rate by 25 bps to 2.75% with effect from 23 December. The differential with Japanâs policy rate is therefore 1.25 percentage points.
+
+Inflation in the euro area slowed to 3.7% in November from 4.0% in October as seen in the chart below. Core inflation also slowed to 2.4% from 2.6%. To the extent that these falls continue, they would argue against much more monetary tightening by the ECB.
+
+On the other hand, theECB projectsinflation at 3.1% on average in 2027 and core inflation at 2.8%, as higher energy prices feed through to general prices. I would expect at least the current restrictive levels of interest rates to be maintained, with further increases depending on the strength of inflation.
+
+The yield on 2-year German government bonds was around 3.10% in late December, which is nearly 95 bps higher than a year previously. There is little sign of a significant drop in short-term rates payable by the German government. TheEURJPYcurrently remains nearly 6% lower than a year earlier.
+
+If the BOJ continues to raise rates to 2% and the ECB maintains at 2.75%, the resulting differential of only 0.75 percentage points may result in a drop in EUR against the JPY. Further rate increases by the ECB would tend to mitigate this. On the other hand, a continued drop in oil and other energy prices could allow the ECB to maintain rates, while the BOJ might continue to increase rates.
+
+The chart below shows that EUR/JPY started a correction in 2026 after marking a high at 187.95 in April 2026. The pair continues to drop on the monthly chart and has reached the key support level at 172. This support is defined by a rising trend line linking earlier highs, which is now being retested as support. The pair has already broken below 20-month SMA and is now moving towards the support of the ascending channel pattern.
+
+This support lies between 170 and 172. A break below this support zone may open the way for further drop towards the 50-month SMA near 166. The RSI indicator is near its midline, while the price is approaching support near 172. A rebound remains possible if the support zone of 170-172 holds. The immediate resistance remains between 178 and 179 and a confirmed break above this zone may push the pair back towards 188.
+
+The Bank of England kept rates unchanged at 4% at its December meeting after the increase in November. This was a relatively close call, with 5 members voting for no change and 4 for an increase to 4.25%. The rates may well be raised further, possibly as early as February.
+
+The chart below shows that the headline CPI inflation was unchanged at 3.6% in November, with services price inflation also steady at 3.7%.
+
+Inflation is expected to peak at about 4% in mid-2027, reflecting higher energy prices. So there seems little scope for the MPC to signal rate reductions any time soon. I would expect UK interest rates to remain at or above present levels until there is more convincing evidence of slower services price and wage inflation.
+
+The 2-year gilt yield was nearly 94 bps higher than a year previously at 4.66%. GBP is currently trading around 207 versus the yen on 25 December, which is nearly 2% down on 12 months earlier.
+
+The current policy rate gap is 2.50 percentage points. If the BOJ increased the interest rate to 2% and the BoE stays at 4%, it would narrow to 2 percentage points. That would reduce the rate advantage of sterling and could pull GBP/JPY lower. A sharp drop in risk appetite could also trigger yen buying as investors close carry trades, even while UK rates remain higher.
+
+The long-term outlook forGBP/JPYshows that the pair reached significant resistance in 2026. The pair marked a high at 219 in July 2026, near the resistance area.
+
+The pair continued to drop from this resistance and is now consolidating near the 20-month SMA. A confirmed monthly close below the 20-month SMA near 207 could open the way for a further drop towards the 195 area. The key support for the pair is at 195. If this support level holds, the pair may again rebound higher.
+
+The yen could recover in 2027 if the BOJ continues to raise interest rates while other central banks pause. The high Japanese rates alone may offer limited support if the Fed, ECB and BoE also increase the cost of borrowing. USD/JPY could therefore remain strong if US inflation keeps the Fed tightening. EUR/JPY and GBP/JPY may face more pressure if their rate advantages over Japan narrow. Both pairs are also testing important support levels where a break below these support levels could lead to further losses. The spring wage talks in Japan and inflation data will help determine how quickly the BOJ can move and whether the yen can build the lasting recovery.
 
 --------------------------------------------------
 
