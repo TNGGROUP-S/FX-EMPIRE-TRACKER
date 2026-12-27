@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 27, 2026 — 15:14
+Generated: December 27, 2026 — 20:31
 Articles from: 2026-10-28 to today
 ======================================================================
 
@@ -8960,7 +8960,7 @@ But at this point, traders are willing to bet that the big move towards normaliz
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 142
+Articles in last 60 days: 143
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Silver Breaks Midpoint as Yields Climb
@@ -16302,6 +16302,89 @@ The combination of Wednesdayâs minor reversal and todayâs follow-throu
 My bias will strengthen on a sustained move over the short-term 50% level at $42.75. If this move creates enough upside momentum, then the rally could take out the pair of minor tops at $43.62 and $43.83. This move will mean the minor trend has turned up. This could trigger an acceleration into the intermediate retracement zone at $45.97 to $47.80, including the 50-day moving average at $47.55. This is where traders could face headwinds initially. However, a breakout over the 50-day moving average and the upper end of the zone at $47.80 could launch an acceleration into $52.88.
 
 If the short-term 61.8% level at $41.67 fails as support, then my bias will weaken. If the minor bottom at $40.71 is taken out, then my outlook will turn bearish in the direction of the main trend.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : AI Stocks 2027 Outlook: Nvidia, Microsoft and Alphabet Face New Test
+Date  : 2026-12-27
+
+The AI trade enters 2027 with a problem it didnât face during the first stage of the boom. Companies are still committing enormous sums to data centers and computing capacity, but investors are no longer treating every dollar of spending as an automatic reason to buy the stocks.
+
+The late-2026 sell-off exposed the difference between a growing business and a rising share price.Nvidiahas fallen sharply from its high.Alphabetis trying to recover from a break below its weekly moving average.Microsofthas also sold off, but its shares have regained several important long-term averages.
+
+TheNasdaq 100is holding above its 52-week moving average after a steep break of its own. Whether the index can maintain that recovery may depend on more than another round of large spending announcements. Investors will want to see how the projects are financed, when the capacity comes online and which companies can turn AI into earnings.
+
+My outlook for 2027 is selective. The investment cycle is still expanding, but the charts suggest buyers are treating the major AI stocks differently. The strongest spending forecast may not produce the strongest stock performance if the market has already priced in the growth.
+
+Goldman Sachs Researchexpects global AI investment to rise to $1.8 trillion in 2027 from $1.1 trillion in 2026. Much of the increase is expected to come from hardware spending in the United States. The forecast supports the view that companies are continuing to build capacity, even after the sell-off in AI-related shares.
+
+Morgan Stanleyalso expects the investment cycle to remain intact. Its outlook puts total AI hyperscaler and related capital spending at $1.7 trillion in 2027, rising to $1.8 trillion in 2028. Those estimates cover a different scope than Goldmanâs global AI investment forecast, so the figures should not be treated as competing measurements of the same spending. www.morganstanley.com
+
+The marketâs concern is not simply whether spending rises. Investors also need to decide how much growth is already reflected in share prices and what happens when the pace of spending begins to slow.
+
+Goldman expectshyperscaler capital spending to keep growing, but at a slower rate in the coming years. For chipmakers and other suppliers, that can matter even while the total amount being spent remains high. A company can report rising sales and still disappoint investors who were positioned for faster growth.
+
+The Nasdaq 100 gives us the broadest view of the trade. At the chart snapshot, the index was at 28,003.51, above its 52-week moving average at 27,623.28. It had recovered from the November 20 low at 24,910.48, but remained below the October 6 high at 31,361.37.
+
+On the monthly chart, the index was above its 12-month moving average at 27,825.64 and its 24-month average at 25,291.50. The December monthly bar was still open at the time of the snapshot.
+
+The area around 27,600 to 27,825 brings the weekly and monthly averages together. Holding above it would support the recovery heading into 2027. A sustained break below those averages would raise the possibility of another test of the lower support area and the November bottom.
+
+The weekly chart also shows a rising trend line extending from the April 2025 bottom. The index has recovered above it after testing the line near the November low. If buyers continue to defend that line as it rises, it can serve as a moving reference for the recovery.
+
+The upside objective remains the 31,361.37 top. Taking it out would confirm that buyers have recovered the ground lost during the late-2026 break. Until then, the index is recovering within a range established by the October high and November low.
+
+Nvidiaâs chart shows more damage than the Nasdaq 100 or Microsoft. The stock was at $141.83 at the snapshot, down from its October 6 high at $243.37. It had bounced from the $118.25 December low, but remained below its major moving averages.
+
+The weekly chart shows the 52-week average at $194.01. On the monthly chart, the 12-month average was $191.87 and the 24-month average was $173.44. Those readings can change during the year, particularly after a sell-off of this size.
+
+The first area to watch is $141.30, where the stock was trading near the rising trend line on the chart. Buyers need to establish a sustained recovery above that area and the line to improve the near-term picture. A move above it would not erase the damage, but it would show buyers are starting to take back ground.
+
+On the downside, $127.09 is the next horizontal level, followed by the $118.25 low and $117.21. A break below the December bottom would show sellers are still willing to press the stock. The next marked level below that is $99.65.
+
+The rising long-term trend line gives us a moving reference for 2027. Based on its current path, it projects to approximately $155 around midyear and $170 near year-end on the weekly chart. Those are areas to watch as the year develops. The forecast will need to be adjusted if Nvidia establishes a new swing bottom or the recovery changes direction.
+
+The long-term question is whether spending on AI infrastructure keeps growing fast enough to support expectations for Nvidiaâs earnings. The chart suggests investors are demanding more evidence after the stockâs sharp decline.
+
+Microsoft has also fallen from a major high, but its recovery is further along. The stock was at $466.63 at the snapshot, above its 52-week moving average at $446.11. It had rebounded from the recent $418.67 low after falling from the November high at $559.15.
+
+On the monthly chart, Microsoft was above the 12-month average at $448.74 and the 24-month average at $457.37. It had also recovered above the steeper rising trend line after trading through it.
+
+That line projects to roughly $465 around midyear and $490 near the end of 2027 on the weekly chart. If Microsoft remains above the rising line, buyers will be maintaining the pace of that longer-term advance. A sustained move below it would shift attention toward the lower rising trend line and the $386.29 horizontal level.
+
+The major upside levels are the July 2025 top at $555.45 and the November 2026 top at $559.15. Buyers would need to take out that area to resume the longer-term advance.
+
+Microsoftâs role in the AI trade goes beyond buying chips and building data centers. It is also trying to sell AI tools to customers that already use its productivity software and cloud services.
+
+That business faces competition. Alphabetâs Google Workspace competes with Microsoft 365, while other AI companies are developing tools that can create documents, analyze data and perform tasks across applications. AUK competition reviewreports that Microsoft identified Google, OpenAI and Anthropic among the companies developing potential challenges to its productivity business. The review also found that Microsoft remained substantially larger than its rivals in that market. assets.publishing.service.gov.uk
+
+For investors, the question is whether AI allows Microsoft to generate more revenue from its existing customers while defending its position against those competitors.
+
+Alphabetâs Class A shares were at $292.91 at the snapshot, below the 52-week moving average at $329.58. The stock had recovered from the recent $259.00 low, but remained well below its May high at $408.61.
+
+The monthly chart places the stock between two important averages. It was below the 12-month average at $330.61, but above the 24-month average at $273.55. The latter sits close to the $274.57 horizontal level, creating a support area to watch.
+
+Alphabet traded below that area during December and recovered. Holding above it would give buyers a base to defend. A sustained move back below it would put the $259.00 low in focus, followed by the $245.98â$242.94 support zone.
+
+On the upside, the weekly and 12-month moving averages come together near $330. Regaining that area would improve the longer-term picture and show that buyers are making progress after the break below the steeper rising trend line.
+
+Alphabet gives the article a different exposure to the AI trade. It is investing in infrastructure while also competing to sell AI services through its cloud and productivity businesses. Its share-price recovery will depend in part on whether investors see returns from that spending.
+
+The scale of spending means investors will also be watching how companies pay for it.Morgan Stanleyexpects AI-related credit issuance to rise to $940 billion in 2027, up about 25% from 2026, as capital spending needs increase. More borrowing does not mean the projects will fail, but it makes financing costs and cash flow more important to the outlook.
+
+Power availability is another constraint. A company can order chips and plan a data center, but the project still needs electricity and supporting infrastructure before it can generate the expected return. Delays could push revenue further into the future even if demand for computing remains strong.
+
+BlackRock expectsthe opportunity to broaden beyond the infrastructure build-out toward companies that can use AI to increase revenue, improve productivity or lower costs. That is an investment outlook, not proof that a broad rotation is already underway. The earnings reports and charts will show whether buyers follow that path.
+
+The AI trade begins 2027 with strong spending forecasts and very different charts.
+
+Microsoft has recovered above its weekly and monthly averages. Alphabet is holding above a monthly support cluster but faces resistance near $330. Nvidia has bounced from its December low, although buyers still have substantial ground to recover. The Nasdaq 100 is above its weekly and monthly averages after defending the November low.
+
+My outlook remains cautious but selective. Continued spending could support another advance, especially if companies show that new capacity is producing revenue and earnings. Slower spending growth, financing pressure or disappointing returns could keep sellers active.
+
+The levels and trend lines provide a starting map. As the year progresses, new swing bottoms, changing moving averages and earnings results will determine where that map needs to be adjusted.
 
 More Information in ourEconomic Calendar.
 
