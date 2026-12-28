@@ -1,12 +1,12 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 28, 2026 — 05:53
+Generated: December 28, 2026 — 18:51
 Articles from: 2026-10-29 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: ARSLAN ALI
-Articles in last 60 days: 103
+Articles in last 60 days: 106
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : US Dollar Price Forecast: Fed Holds, DXY Eyes 102.59 as EUR/USD and GBP/USD Rebound
@@ -2952,6 +2952,75 @@ The monthly closes come before all of that. Platinum above $1,330.37 and palladi
 
 --------------------------------------------------
 
+Title : EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus
+Date  : 2026-12-28
+
+On Monday, the EUR/USD pair is trading near 1.0680, pinned near 1.0668 support after a four-month drop. The euro is heading for itsworst year against the dollar since 2015, because traders expect the Federal Reserve to keep raising rates while an ECB policymaker says a pause is very likely. Sellers keep the edge while the pair stays inside its falling channel, and a daily close below 1.0668 would bring the 1.0634-1.0565 support zone into play.
+
+My bias for theEUR/USDpair is bearish over the next one to six months, with a slight bearish lean beyond 12 months. In the next one to four weeks, I see a trading range of around 1.0565-1.0734; for three to six months, 1.0243-1.1164; and for 12 months or more, 0.9732-1.1208. The interest rate gap is still the main driver. The Fedâs target range is4% to 4.25%, itsmedian projectionputs the funds rate at 4.6% by the end of 2027, and traders see an 85% chance of another hike in January, according to theCME FedWatch Tool. The ECB lifted its deposit rate to 2.75% on 17 December but said it isnot pre-committingto a rate path, and Governing Council member Yannis Stournaras told Reuters apause at the next meetingis very likely. In my view, that leaves the dollar with the higher return, and one that is still rising. Inflation does not separate the two economies, with US consumer pricesup 3.7%in the year to November andeuro area inflation at 3.7%. I would turn less bearish on a daily close above 1.0895, and neutral only on a weekly close above 1.1164.
+
+On the daily chart, EUR/USD has been falling inside a downward channel since late August. It is now squeezed between the channelâs upper line, near 1.0734, and horizontal support at 1.0668. That particular support has been held since mid-December, so the direct currency pair is moving sideways into a line that keeps falling.
+
+Above the channel, resistance is 1.0895, where the last rally failed around 10 December, then 1.1111. On the daily timeframe, a close below 1.0668 opens the 1.0634-1.0565 support zone. The middle of the channel is near 1.0523, with 1.0439 below it. The RSI is 34.65 and above its signal line at 32.71, so selling has slowed but has not reversed. A daily close above 1.0734 would be the first warning for sellers, and a close above 1.0895 would cancel my short-term bearish view. The Fed publishes theminutes of its December meetingon 30 December, and thin year-end trading could exaggerate the reaction. Eurostatâsflash estimateof December inflation follows on 6 January.
+
+On the weekly timeframe, the EUR/USD pair is sitting on the rising trendline that joins the September 2022 low and the early 2025 low. The line runs near 1.0700 and the pair trades just under it, but the weekly candle is still open, so the test is not settled. Directly below is a support zone between 1.0634 and about 1.0565, where price turned several times in 2023 and 2024. The weekly RSI is 21.90, oversold and below its signal line at 28.58, so a rebound is possible, but it is not a buy signal on its own. I would treat any bounce as a rally inside a downtrend while the pair is under 1.1164. A weekly close below 1.0565 opens 1.0243. Only a weekly close above 1.1164 would flip my view.
+
+On the monthly chart, the same trendline, drawn from the 2022 low through the January 2025 low, sits near 1.0686. The December candlestick is now resting on it following a low of 1.0663 level. That candle is still open, with a few days left, so I keep only a slight bearish lean until the month closes. The monthly RSI is 37.65, well below its signal line at 53.72, which shows momentum is against the euro but the pair is not yet oversold. A monthly close below the trendline and the 1.0634-1.0565 zone would point to 1.0243 and, over a longer horizon, 0.9732. A monthly close back above 1.1208 would end my bearish lean.
+
+EUR/USD stays bearish while the Fed is expected to keep hiking and the pair holds inside its falling channel. I am watching 1.0668 and the 1.0634-1.0565 zone below, and 1.0734 and 1.0895 above. The Fed minutes on 30 December are the next catalyst.
+
+--------------------------------------------------
+
+Title : US Dollar Price Forecast: DXY Holds 106.07 Before Fed Minutes as EUR/USD, GBP/USD Slip
+Date  : 2026-12-28
+
+The US Dollar Index keeps a slight bullish lean while it holds the 106.07 pivot point and the rising trendline from the December 11 low, and is trading near 106.32 on Monday. EUR/USD has a slight bearish lean below 1.0693 as it tests 1.0675 support, while GBP/USD has a slight bearish lean below 1.2799 after failing there again.
+
+The dollar index was up 0.2% at 106.36 on Monday, hovering near the 21-month high it touched in mid-December, and is on the path for an 8% gain in 2026, its strongest annual surge since 2022, Reuters reported. Traders are pricing in at least two more Fed hikes next year.
+
+The Fedâs own projections point the same way: the median official sees the funds rate at 4.6% at the end of 2027, up from 4.1% in September, according to the DecemberSummary of Economic Projections. Minutes of the December 8-9 meeting are due on Wednesday. In my view, minutes that show more support for a third hike would be the trigger DXY needs to clear 106.65.
+
+The euro was at $1.0677 on Monday, Reuters reported. âThe Governing Council is not pre-committing to a particular rate path,â the bank said after its December 17 hike, adding that it will follow âa data-dependent and meeting-by-meeting approach.â
+
+Pablo HernÃ¡ndez de Cos also succeeds Christine Lagarde as president on February 8, 2027, after theEuropean Councilappointed him this month.
+
+âThe sterling effective exchange rate index had depreciated by around 2% since the November Report,â theBank of Englandwrote in its December minutes, with the fall notable against the US dollar. Its next decision is due on February 4.
+
+In my opinion, a weaker pound gives the four policymakers who voted for a hike one more reason to push in February, but GBP/USD still needs the dollar side to ease before it can clear 1.2799.
+
+On the 4-hour chart, theUS Dollar Indexholds the rising trendline from the December 11 low. The 50-period moving average now sits near the 106.07 pivot point, which makes the 106.05 to 106.09 area a firm floor. RSI near 56 is above its signal line.
+
+I expect a dip toward the trendline, a rally to 106.65, a brief pullback and then a push toward 106.85. A 4-hour close below 106.07 would invalidate the slight bullish lean and expose 105.86.
+
+Another rejection at the falling trendline has leftEUR/USDnear 1.0681 on the 2-hour chart, inside a narrowing triangle. The 50-period moving average has turned lower near the 1.0693 pivot point, and RSI near 40 is below its signal line. Support at 1.0675, where S1 lines up with the rising trendline, is the first test. A 2-hour close below it can open 1.0663, the double-bottom level from December 17 and 19, then 1.0650. On the upside, a break above the pivot point and the falling trendline would invalidate the slight bearish lean.
+
+GBP/USDfailed again at 1.2799, where R2 lines up with the falling 50-period moving average, and has slipped back below 1.2775 to trade near 1.2765 on the 4-hour chart. It still holds above the rising trendline from the December 17 low near 1.2741. RSI near 43 is below its signal line.
+
+A 4-hour close below the trendline can open 1.2730, then 1.2714. The slight bearish lean holds below 1.2799, and a close above that level would invalidate it.
+
+--------------------------------------------------
+
+Title : Gold (XAUUSD) & Silver Price Forecast: Fed Minutes Loom, Can Gold Hold $3,595?
+Date  : 2026-12-28
+
+Gold has a slight bearish lean while it stays below the $3,701.71 pivot point, and is trading near $3,607 on Monday as it tests the $3,595 to $3,597 area on the daily chart. Silver has a slight bearish lean below $43.48 after a sharp rejection at its falling trendline, with $40.82 support close by.
+
+Spot gold fell 1% to $3,602.04 an ounce by 0233 GMT, and US February futures lost 0.9% to $3,614.90, Reuters reported, as the dollar held firm. Bullion posted a third straight weekly decline last week and is down more than 13% this quarter. Traders see an 85% chance of a January hike, according to theCME FedWatch Tool, and minutes of the Fedâs December 8-9 meeting are due on Wednesday.
+
+The World Gold Councilâs2027 outlooksees gold staying within 5% of current levels if conditions hold, but says stubborn inflation that keeps rates higher, or sustained dollar strength, could push it down a further 10%. It expects central bank buying to stay above the 10-year average of around 700t, after 675t through the third quarter. In my view, hawkish minutes would push gold toward that downside case rather than the base case, which fits the test of $3,595 on the chart.
+
+Silver fell 1.2% to $41.92 early on Monday, Reuters reported. TheSilver Institutenow expects a 2026 deficit of 35mn ounces, the sixth in a row, down from the 67mn it projected inFebruary.
+
+Industrial demand is set to fall 3% this year to 640mn ounces, as thrifting and substitution cut photovoltaic use, though demand outside solar is expected to rise 4.5%. In my opinion, that puts more of the weight on investors to support silver, and they face 85% odds of a January Fed hike.
+
+On the daily chart,goldis testing the $3,595 to $3,597 area, where S1 meets the 23.6% Fibonacci retracement. It stays below a falling trendline near $3,680 and under both the 50-day and 200-day moving averages, with RSI near 41 and below its signal line.
+
+A daily close below $3,595 can open $3,503.24, then $3,423.46, near the late-November low. The slight bearish lean holds below $3,701.71, where the pivot point lines up with the 38.2% level, and a close above it would invalidate the view.
+
+I would treat the sharp rejection at the falling trendline from the December 10 high as a warning for buyers.Silvertrades near $41.91 on the 4-hour chart inside a narrowing triangle, with the 50-period moving average just overhead and the 200-period well above. RSI near 48 has slipped back to its signal line. Support at $40.82, where S1 meets the rising trendline from the late-November low, is the level that matters: a 4-hour close below it would turn the slight bearish lean bearish and open $39.56. On the upside, only a break above the $43.48 pivot point and the triangle would cancel the lean.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: BRUCE POWERS
 Articles in last 60 days: 50
@@ -3811,7 +3880,7 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: CHRISTOPHER LEWIS
-Articles in last 60 days: 174
+Articles in last 60 days: 178
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold: Fed Hold Leaves Real Yields and Todayâs Inflation Data in Focus
@@ -8721,6 +8790,114 @@ At the end of the day, the crude oil market is likely to be very sensitive to ev
 There have been some strikes on tankers in the Strait of Hormuz. There have also been some strikes against on-land routes in the area, particularly the East-West Pipeline in Saudi Arabia, by the Houthis, and therefore this will remain a headline-driven market.
 
 But at this point, traders are willing to bet that the big move towards normalization is a sign that we will eventually get back to a more balanced market. At this point, this looks like a somewhat bearish year coming up for crude oil, not necessarily because demand will fall, but maybe because supply will return.
+
+--------------------------------------------------
+
+Title : What I Am Watching Today: EUR/USD, USD/JPY, Copper, and NASDAQ 100
+Date  : 2026-12-28
+
+Theeurohas struggled a bit again during the early part of the trading session here on Monday, which is no surprise. Weâve been in a downtrend for quite some time, as the interest rate differential continues to favor the U.S. dollar. TheECB raised its deposit rate to 2.75%, but the Federal Reserveâs target range remains from 4% to 4.25%.
+
+Unless thereâs some type of massive shift in expectations, I look at this as a market that I sell on short-term rallies.
+
+Todayâs Bank of Japan summary of opinions reveals thatcurrencydepreciation featured prominently in Decemberâs policy discussions. Some policymakers considered rising currency-driven price pressures an argument against delaying tightening. Others preferred to assess the effect of previous increases on consumption and wages.
+
+This is particularly important after theStatistics Bureauâs preliminary December Tokyo CPIrelease, which was published on Christmas Day. Annual inflation excluding fresh food accelerated from 2.8% in November to 3.1% in December.
+
+The BOJâs December 18 decisiondid lift its overnight policy rate to 1.5%, but their summary from today is showing no signs of commitment to further increases, allowing the U.S. dollar to break well above the Â¥162 level. Short-term pullbacks, I do believe, continue to offer buying opportunities.
+
+Coppermarkets have already shown quite a bit of volatility during the session, initially gapping higher and then falling apart. In China, theNational Bureau of Statisticsreported January-to-November industrial profits rising 14.8% year-over-year. Novemberâs annual increase was just 4.9%, compared with Octoberâs 20.1%.
+
+Computer and electronics manufacturing is up 103.1%, while nonferrous smelting and processing is up 62.4%. Electrical machinery is down 7.9%, and automotive manufacturing is down 28.5%. The profit comparisons donât measure copper directly, but they do give us an idea of whatâs going on.
+
+The supply side remains relevant, though.Anglo Americanâs December 24 announcementextended the temporary suspension at Chileâs Los Bronces mine. The company did not quantify the lost amount of output, though.
+
+Ultimately, we need sustained tightness to bring futures prices higher. I think this is a market that we still continue to buy on short-term dips, but weâre not looking for big moves.
+
+Finally, Iâm looking at the NASDAQ 100, as the market is continuing to hang around the 50-day EMA and the 28,000 level above, offering resistance.Wednesdayâs FOMC minutes, scheduled for 2 p.m. Eastern Standard Time, will be important for prospective financing costs.
+
+While higher expected rates are in the picture, the question then becomes: how committed is the Fed to that? Regardless, this is a market that does look like itâs in the midst of trying to recover, and therefore I still like buying short-term dips.
+
+--------------------------------------------------
+
+Title : Silver Bearish as $40 Support Faces Another Test
+Date  : 2026-12-28
+
+As the last week of 2026 kicks off in thesilvermarket, the question is whether weakness in financial demand is masking constraints in the physical market. The available London custody figures give a useful perspective that cannot be obtained from futures quotes alone.
+
+It is worth noting, though, that the most recent monthly observation remains from November, as December has not been released. The London Bullion Market AssociationâsNovember vault data, released December 7, put silver holdings at 27,992 metric tons at the end of the month, a decline of 3.1% from October. In contrast, London gold holdings increased 0.8%.
+
+The distinction between stored inventory and freely available supply is essential. The comparison is revealing because the two metals are often evaluated together as financial assets, yet the custody data show different changes in their physical stock positions. The decline in holdings of silver is not equivalent to an increase in global silver consumption. Metal could have been shipped from one financial center to another, transferred to different storage arrangements, delivered to a fabricator, or removed following investor redemptions.
+
+A vault can house bars that have already been allocated to particular owners and are therefore not available for immediate purchase without a corresponding sale. A substantial total stock figure does not necessarily mean that market makers can obtain metal easily.
+
+The Silver InstituteâsNovember 12 market updateprojects an annual global deficit of 35 million troy ounces. This estimate comes from Metals Focus and belongs to an industry-affiliated research exercise rather than an official government consensus. It is a full-year forecast and should not be extrapolated as a shortfall in December itself.
+
+A global deficit implies that there will be a need to draw upon existing above-ground stocks, assuming the underlying supply and demand estimates prove accurate. But comparing it directly to the change in London custody holdings would be somewhat misleading, as the global balance and local stock movement cover different periods, locations, and forms of available metal. A transfer between London and another market can change custody figures without actually changing the worldâs overall total stock.
+
+There are also longer-term complications on the supply side. TheUSGS 2026 Mineral Commodity Summariesdescribe substantial silver production in the United States as a by-product or co-product of other mining operations. Such production depends on the economics of the host metals as well as silver itself. A higher price for silver may therefore not immediately guarantee some type of increase in output.
+
+A stronger physical signal would involve a combination of persistent withdrawals across major storage centers, higher premiums for readily deliverable bars, and evidence that industrial consumers are having to compete for supplies. The London release by itself cannot establish those conditions, nor can an annual deficit projection.
+
+The distinction is particularly important during the final sessions of December, when a temporary financial liquidation can obscure longer-term fundamentals. ReutersâMonday metals coveragedescribes weaker precious metals amid restrictive U.S. rate expectations. This is the exact same conclusion that I have come to as well: although nominal rates continue to hang around 5%, the reality is that traders get paid to hold government debt well above inflation figures. This works against silver, at least from the investment side, and higher rates can greatly influence investment in manufacturing.
+
+The next London monthly report and independently verified changes in exchange inventories should help establish whether the decline in November was an isolated event or something worth watching.
+
+It is worth noting that the silver market initially gapped higher to kick off the trading session on Monday but has since fallen to form a very bearish candlestick. I look at the $40 level underneath as significant support, and if we break through there again, it could lead to an even deeper correction in the market than we have seen previously. I remain bearish on silver and look at signs of exhaustion after rallies as selling opportunities.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold Falls as Real Yields Weigh Ahead of Fed Minutes
+Date  : 2026-12-28
+
+One of the biggest things weâll be paying attention to in thegoldmarket as we head into the final week of the year is not whether or not the Federal Reserve is becoming more restrictiveâwe already know that. Itâs whether policymakers see the December rate increases as the beginning of a sustained tightening cycle or a response to a particular set of economic conditions.
+
+Wednesdayâs minutes of the last Federal Open Market Committee meeting could shed some light on that distinction. Thegoldschedules the minutes for December 30 at 2 p.m. Eastern Time. They are from the December 8 and 9 meeting and will not incorporate the subsequent November inflation release. Traders will have to interpret the document as a record of what the committee thought at the time.
+
+Thegoldputs the median year-end federal funds rate at 4.1% for 2026 and 4.6% for 2027, before declining to 4.1% in 2028 and 3.6% in 2029. These are rounded projections of the policy-setting participants consider appropriate, not a schedule of rate hikes or cuts. The shape of the projected path is more useful than simply noting that rates increased in December. It implies that the central tendency of policy thinking at the meeting was consistent with further tightening in the coming year before eventually easing.
+
+Needless to say, gold is typically more comfortable if the monetary outlook shifts toward earlier relief. The Treasuryâs December real yields table places the 10-year inflation-protected constant-maturity yield at 2.8% on December 24, compared with 2.77% on December 15. The distinction between a nominal policy rate and the inflation-adjusted yield matters. Gold does not generate any interest income, so investors considering long-term bullion exposure must weigh that feature against the real return available from government debt.
+
+A change in anticipated short-term rates matters most when it materially changes the comparison. An inflation surprise that lifts nominal yields but depresses real yields need not have the same effect.goldthat a firmer U.S. dollar and expectations of policy tightening were still weighing on gold. That reporting is consistent with my own view and the rate-sensitive backdrop that we currently find ourselves in.
+
+Thegold, based on reported official reserve changes, estimates net central-bank purchases of 40 tons in October, including additions by Poland and China. This is an older number, not confirmation of December buying, but it does suggest that there are still big players out there. Reserve managers may value gold for diversification and long-term balance-sheet purposes, which differ from the investment choices facing a leveraged futures trader. Central-bank accumulation can therefore coexist with weak short-term financial demand, which is exactly what weâve been seeing.
+
+Wednesdayâs minutes are most useful if they reveal how strongly participants agreed about the need for additional tightening and what circumstances would change their assessments. A focus on persistent underlying inflation would reinforce the existing policy headwind for the gold market.
+
+The gold market has spent the majority of the early part of the session on Monday falling, as we continue to see those real yields weigh upon the market. In this environment, gold still looks very much like a market that people will be fading on short-term rallies that show the first hints of exhaustion. I do believe that the $3,500 level is a major support level, though.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : US Crude Exports Fall to 3.961M Bpd as WTI Holds Near $81
+Date  : 2026-12-28
+
+Kicking off the last week of the year, the Americancrude marketis dealing with a sizeable production base and a less predictable export outlet. Rather than dwelling on the headline inventory increase before Christmas, it makes sense to look at how much crude is actually leaving the United States.
+
+TheEIAâs weekly export series, published December 23, puts exports at 3.961 million barrels per day for the week ending December 18, down from 4.284 million the previous week. The difference represents roughly 2.26 million barrels over 7 days if the daily rates are applied across the week. It is not a separate observed measurement of oil stocks, but it shows how a relatively modest change in shipping activity can end up altering the domestic balance.
+
+TheEIAâs weekly supply estimatesindicate domestic production at 14.194 million barrels per day, while refinery crude intake reached 17.483 million. Commercial crude stocks increased from 422.481 million to 423.309 million barrels. Imports, exports, processing, and adjustments all contribute to the outcome.
+
+One big, significant point for WTI is that the international price relationship may eventually influence the volume of American barrels sought by overseas refiners. If competing seaborne grades become more expensive, Gulf Coast exports can become more attractive, provided the price difference covers transportation costs. But a wide spread does not necessarily automatically mean that the United States exports more. Schedules, quality differences, and freight can prevent an immediate adjustment.
+
+The chart below shows that export volumes have varied considerably over the previous 6 weeks. Decemberâs last petroleum report will be useful in distinguishing a temporary scheduling change from a more persistent reduction in external demand. Watch exports alongside refinery inputs in theEIAâs next weekly release.
+
+The price action in this market is very choppy as we are just simply hanging around the $81 level. This is a market that could end up being somewhat quiet this week as traders are still dealing with holiday volumes.
+
+The new development after Christmas forBrentmarkets is the reported American proposal for direct talks with the Iranians. Earlier this morning,Reutersreported continued diplomatic obstacles despite the offer, alongside renewed security problems affecting Gulf shipping. A proposal for negotiations does not necessarily establish a ceasefire, obviously, but it does at least show that the market is moving away from a panic-type situation.
+
+The distinction matters because Brent reflects the international trade in deliverable crude. TheIEAâs December oil market reportestimated that Gulf exports averaged 17.8 million barrels per day in November. Of that amount, 11.8 million moved through the Strait of Hormuz and 6 million through alternative routes. These are estimates of November flows, not necessarily todayâs traffic.
+
+Traders therefore have two different questions to answer when it comes to the Brent market: whether diplomacy reduces the likelihood of further disruptions and whether actual cargo availability improves. The former can be repriced quickly in the futures market; the latter requires evidence of loading, deliveries, and shipping over time.
+
+The IEAâs December balance also anticipates that supply recovery could produce a surplus in 2027, while cautioning that stock replenishment may absorb some of the excess. The outlook is contingent on assumptions about output recovery, not guaranteed production.
+
+The principal risk for Brent will be a headline-driven market in which expectations change faster than the physical balance. Confirmation from seaborne flows will matter more for the January outlook than any isolated price reaction to a statement coming from a diplomat.
+
+Looking at the chart, we are hanging around just above the $90 level and sitting just below the 200-day EMA. This is a market that looks like it is trying to establish some type of short-term range, but it is also worth noting that the market is likely to remain somewhat range-bound.
 
 --------------------------------------------------
 
@@ -15817,7 +15994,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 112
+Articles in last 60 days: 116
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
@@ -20877,6 +21054,164 @@ The long-term outlook forGBP/JPYshows that the pair reached significant resistan
 The pair continued to drop from this resistance and is now consolidating near the 20-month SMA. A confirmed monthly close below the 20-month SMA near 207 could open the way for a further drop towards the 195 area. The key support for the pair is at 195. If this support level holds, the pair may again rebound higher.
 
 The yen could recover in 2027 if the BOJ continues to raise interest rates while other central banks pause. The high Japanese rates alone may offer limited support if the Fed, ECB and BoE also increase the cost of borrowing. USD/JPY could therefore remain strong if US inflation keeps the Fed tightening. EUR/JPY and GBP/JPY may face more pressure if their rate advantages over Japan narrow. Both pairs are also testing important support levels where a break below these support levels could lead to further losses. The spring wage talks in Japan and inflation data will help determine how quickly the BOJ can move and whether the yen can build the lasting recovery.
+
+--------------------------------------------------
+
+Title : S&P 500 Forecast: AI Earnings Fuel Recovery Despite High Yields
+Date  : 2026-12-28
+
+TheS&P 500gained 1.78% last week, while theNasdaq 100gained 0.49%. However, the stock price ofNvidia Corp. (NVDA)dropped 2.7% in premarket trading on Monday after President Trump said he would allow legislation restricting Chinaâs access to advanced AI chips to become law without his signature. This comes despite the extension of the US-China trade truce through 10 July 2027.
+
+Inki Cho, Senior Financial Markets Strategist atExness, commented:
+
+As markets head into 2027, the focus may increasingly shift from the scale of AI investment to its ability to generate sustainable returns. While strong demand for AI-related technologies has helped support the S&P 500, elevated bond yields and persistent inflation could make investors more selective about the valuations they are willing to accept. Companiesâ ability to translate technological investment into consistent earnings and cash flow may play an increasingly important role in shaping market sentiment, while uncertainty surrounding monetary policy could remain a source of volatility.
+
+The latest batch of company results provides further evidence of strong demand.Oracle Corp. (ORCL)reported on 14 December that cloud infrastructure revenue increased 146% from a year earlier in its fiscal second quarter to $10 billion.
+
+Broadcom Inc. (AVGO)reported on 9 December that revenue from its range of AI semiconductors reached $22.3 billion in its fiscal fourth quarter, which is up 245% from a year earlier. These earnings suggest that the demand for both chips and cloud capacity is translating into revenue. If this growth continues in 2027, AI stocks could lead the next rally.
+
+Investment data points in a similar direction. Real investment in information-processing equipment and software increased 7.1% from Q2 to Q3 as seen in the chart below. This category covers considerably more than just AI but it shows that businesses continued to expand their spending on technology. The makers of the relevant equipment and software should benefit.
+
+However, the increases were far from uniform. US production of semiconductors and other electronic components increased 0.8% in November from October. But total output of computers and electronic products decreased 1.1%, as seen in the chart below.
+
+The build-out of additional capacity can be a significant drain on free cash flow. As a result of capital spending brought forward by the accelerated delivery of some capacity, Oracle had negative free cash flow of $24.4 billion in fiscal Q2 2027. Shareholders will want to be satisfied as to the level of eventual cash flows to be generated.
+
+Adjusted US corporate profits after tax increased to a seasonally adjusted annual rate of $4.020 trillion in Q3 from $3.877 trillion in Q2. The chart below shows that corporate profits increased by 18.15% from a year earlier. This points to a stronger aggregate profit backdrop. However, this economy-wide measure differs from reported S&P 500 earnings and does not identify which sectors drove the increase.
+
+Inflation continues to be elevated. The chart below shows that the headline and core PCE remain at 3.8% and 3.4% y/y in November, respectively. Both measures of inflation are well abovethe Fedâs 2% target which suggests continued upward pressure on interest rates.
+
+The Fed hiked the target range for the fed funds rate to 4.00-4.25% on 9 December. On 24 December, the nominal 10-year Treasury yield stood at 5.04% while the 2-year yield remained at 4.85%. The 10-year real yield also remained elevated at 2.87%.
+
+The higher rates will reduce the amount that investors are willing to pay for given level of expected future earnings and increase the required return on investment in AI. Investors are now waiting for the Fed meeting minutes on Wednesday for further clues about the direction of interest rates in 2027.
+
+There are also signs of further strength in consumer spending. This was up 0.3% in real terms in November, after a fall of 0.1% in October as seen in the chart below. The increase supports the revenue outlook for businesses selling to consumers. But income growth is modest, so businesses will still have to compete for sales.
+
+The overall financial conditions continue to point to an easier environment. The Chicago Fed measure drifted down from â0.433 to â0.438 between the weeks ending 11 and 18 December, as seen in the chart below. The negative figures indicate easier-than-average conditions.
+
+The VIX dropped from 23.77 on 16 December to 14.82 on 24 December. This implies lower expected volatility in the near term. These indicators are all consistent with continued appetite to take on risk. The continued growth in earnings could support further gains in equity prices in 2027 if bond yields stop rising.
+
+The bullish candle with a lower wick in the week ended 18 December was followed by another bullish candle last week. The index closed near 7,431 and remains above its 50-week SMA, which supports the longer-term recovery.
+
+The emergence of bullish price structure above the key support at 7,000 suggests that the index may continue to rally toward 7,800 if resistance at 7,500 is broken. The overall price structure for the S&P 500 remains bullish due to the formation of an inverted head and shoulders pattern from November 2021 to November 2023. The ascending broadening wedge pattern from March 2024 points to widening price swings. A break above its upper boundary would strengthen the bullish outlook.
+
+The daily chart for the S&P 500 further points to constructive price action in the short term. The index has formed a potential double bottom pattern with lows in November and December. The index closed slightly above its 50- and 200-day SMAs on 24 December. The immediate resistance for the index remains at 7,500. A break above this level will likely suggest another move toward 7,800. A confirmed break above 7,800 will likely open the way for 8,500.
+
+It is interesting to note that a break above 7,500 will likely push the index back within the ascending broadening wedge pattern that formed from July 2025. A similar recovery in April 2026 also pushed the index within this wedge pattern and triggered a strong rally. Therefore, a break above 7,500 keeps the door open for further upside in the S&P 500.
+
+The daily chart below shows a potential double bottom pattern near the 7,000 level at the red dotted support line. The index has recovered above its 50- and 200-day SMAs but remains below the key resistance at 7,500. A break above 7,500 will likely suggest a positive move. The RSI indicator has also recovered above the midline, which points to a positive move in the S&P 500.
+
+The weekly chart for the S&P 500 Information Technology Index shows that technology stocks also continue to rally higher. The Information Technology Index gained 0.35% last week and closed at 6,240, within the symmetrical broadening wedge that developed from the highs of June 2026.
+
+A successful break above 6,300 in the S&P 500 Information Technology Index suggests continued movement towards the 7,000 level. But a break below 5,672 will suggest another drop towards the 5,200 area.
+
+The recent strength in AI stocks and price structures suggests that the AI stocks could drive further gains in the S&P 500 in 2027. The strong chip and cloud revenue support this view. But investors will want to see more cash coming in after all this spending. Even with higher profits, stocks may find it hard to rise if inflation and bond yields stay high. The new restrictions on AI chip exports to China also add another risk to the outlook for technology stocks in 2027.
+
+The confirmed break above 7,500 would strengthen the recovery in S&P 500 and open the way to 7,800. A decisive move above 7,800 would open up the way to around 8,500 on the S&P 500. The 7,000 level continues to be key support and a break below this level would cast doubt on the recovery and raise the prospect of lower levels.
+
+--------------------------------------------------
+
+Title : Copper Price Forecast: Supply Tightens Amid US Tariff Uncertainty
+Date  : 2026-12-28
+
+Copper (XCU)prices are approaching a key support area as 2026 comes to an end. The disruptions of supply in Chile and low inventories in China are supporting prices, but uncertainty over US copper tariffs and a strong dollar could limit any recovery. Copper has already lost more than 17% in the fourth quarter. The next few weeks will be important in determining whether prices recover from current levels or extend their losses into 2027.
+
+Copper price traded near $5.45 per pound on Monday as concerns about supply supported prices. Copper futures in Shanghai gained 1.2% in early trading, while the London Metal Exchange remained closed for the Boxing Day holiday.
+
+AChilean court extendedthe closure of Anglo Americanâs Los Bronces copper mine until 15 January following an environmental incident. The mine produced 164,600 tonnes of copper in 2025. The shutdown comes at a difficult time for the mining industry of Chile.
+
+The chart below shows that Chileâs copper production dropped 7.2% year-on-year to 425,533 tonnes in October after a 15.1% decline in September. Cochilco expects copper production in Chile to drop by 8.4% in 2026 to 4.94 million tonnes. Further supply disruptions could add upward pressure on copper prices.
+
+Copper inventories also remain tight in China. Copper stocks at Shanghai Futures Exchange warehouses more than halved last week to 19,493 tonnes, while the Yangshan copper import premium reached a record $525 per tonne on Friday. But combined copper inventories in US-based COMEX and LME warehouses exceeded one million tonnes at the end of November.
+
+Traders have moved large volumes of copper into the US ahead of possible import tariffs. The US is considering 15% tariff on refined copper imports from January 2027 and a 30% tariff from January 2028. These tariffs remain unconfirmed. If Washington delays or abandons these tariffs, some of the copper stored in the US could return to international markets. This could ease supply shortages in China and limit further price gains.
+
+The quarterly chart for copper shows that the copper price has lost over 17% in Q4 2026 and dropped below the $6 level. If the copper price closes below $6 in Q4 2026, it will likely increase the possibility of further drop towards the $4.95 support level, which is defined by the ascending channel pattern.
+
+However, the short-term support at $5.30 remains important. The copper price must break below $5.30 to trigger further downside. But a break below $4.95 will invalidate the ascending channel pattern and could trigger a deeper correction in copper prices towards the $3-$3.30 area.
+
+The monthly chart for copper also shows the importance of the support zone of $5.20-$5.30. This support zone is defined by the red line that stretches from the highs of May 2021. A confirmed break below $5.20 will suggest a further drop towards the $4.80 level. However, a recovery above the $5.75 level will likely open the way for further upside towards the $6 area.
+
+A confirmed break below $4.80 may trigger a deeper correction in copper prices. Overall, the long-term trend for copper remains bullish and the recent drop in copper prices follows the strong rally earlier in 2026.
+
+The chart below shows that copper has remained in a long-term bull market since the early 2000s. The price has formed higher lows since 2009 and broke above the rising resistance line in 2025. But the recent correction has brought the copper price close to this breakout level at $5.30. This level is important because the previous resistance could now act as support.
+
+The US dollar index has reached the resistance of the descending trend line that stretches from the highs of 2022. A break above this line could put further pressure on copper prices and increase the risk of a break below $5.30. However, if the US dollar turns lower from this resistance, copper could find support near $5.30 and start to recover.
+
+Copper prices remain supported by supply disruptions in Chile and low inventories in China. However, uncertainty over US copper tariffs remains a major risk for the market in early 2027. If Washington delays or decides against imposing the proposed tariffs, more copper could return to international markets and ease supply shortages in China.
+
+The support zone of $5.20-$5.30 remains important for the short-term outlook. A break below this zone could push copper prices towards $4.95-$4.80. On the other hand, a recovery above $5.75 could trigger a move towards $6. The outlook for copper remains bullish in the long term, but a break below $4.80 would increase the risk of a deeper correction.
+
+--------------------------------------------------
+
+Title : Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Selloff
+Date  : 2026-12-28
+
+Gold (XAU)dropped nearly 1% on Monday and traded near $3,600 per ounce at the start of the final trading week of 2026. The gold price has recorded three consecutive weekly losses and is down more than 13% this quarter. The persistent inflation in the US and expectations of further rate hikes continue to weigh on gold prices. The market now awaitsthe Fedmeeting minutes on Wednesday for more clues about monetary policy in 2027.
+
+I remain bearish on gold in the short term and neutral over the next 3-6 months. The recent rebound in gold price lacked strength and the price is again approaching the key support area. However, lower prices are attracting physical buyers in Asia. This demand could limit the extent of the correction. I remain bullish over the longer term, but a sustained recovery above $4,000 is necessary to confirm a meaningful improvement in the gold outlook.
+
+The US PCE inflation report released last week offered little relief to the gold market. Headline PCE inflation dropped to 3.8% y/y in November from 3.9%, but core PCE inflation increased to 3.4% from 3.3%. This suggests that the underlying inflation remains difficult to control despite some relief from the drop in energy prices.
+
+Other data pointed to continued robust activity in the US. The third estimate of GDP confirmed annualized growth of 4.3% in the third quarter as compared with 2.2% in the second quarter. Real consumer spending increased 0.3% m/m in November after the 0.1% decline in October. This data points to further scope for the Fed to hike rates.
+
+The US 10-year nominal yield reached 5.04% on 24 December while the 10-year real yield stood at 2.87%. The elevated yields may keep gold prices under pressure. The market is pricing in an 85% chance of further 25 bp hike at the January FOMC meeting, as per theCME FedWatch Tool.
+
+The minutes of the December FOMC meeting will be published on 30 December. With much of the expected January hike already factored in, gold could come under further selling pressure if there is evidence of substantial support for more hikes after January. But any hints of caution about further tightening would be positive for gold.
+
+TheUS has asked for direct talkswith Iran to resolve the ongoing dispute, but there has been no response from Tehran.Brent oilwas trading close to $90.30 a barrel on Monday, with the prospect of talks easing some fears over oil supplies. But tensions in the key oil-producing region of the Middle East remain after a series of maritime incidents.
+
+Any progress in US-Iran talks could reduce demand for safe-haven gold. However, a sustained decline in oil prices could ease inflationary pressures and reduce expectations of further interest rate hikes. If this leads to lower real yields, gold could benefit.
+
+Moreover, trading activity is likely to remain limited this week due to the New Year holidays. Lower liquidity could increase price volatility and produce false technical breakouts.
+
+The daily chart for spot gold shows that the price remains under pressure in the short term after failing to break above $3,850. A confirmed break below $3,570 could open the way towards the $3,400-$3,500 support zone. The support at $3,400 is defined by the lower boundary of the descending channel that stretches from the highs of January 2026.
+
+The RSI indicator remains below the midline, and the price is well below the 50-day and 200-day SMAs. This suggests a negative trend in the gold market. A break above $3,850 could open the way towards $4,000. A sustained recovery above $4,000 would increase the likelihood of a move towards the 200-day SMA near $4,230.
+
+The strength of the US economy remains a challenge for gold heading into 2027. But the recent consumer confidence data point to some weakness beneath the strong economic growth figures. The Conference Boardâs consumer confidence index dropped from 102.4 in November to 92.2 in December. The expectations index also declined to 73.8. This suggests that households have become more concerned about future economic conditions.
+
+The impact of high cost of borrowing may become more visible over the coming months. If consumer spending and employment weaken, the Fed may find it difficult to continue to increase interest rates at the expected pace. This development could reduce Treasury yields and support gold to establish a bottom in the medium term.
+
+The weekly chart for spot gold shows that the price failed to break above the $3,850 level and continues to drop towards the $3,400 support zone. The price has formed a head and shoulders pattern. As long as the price remains below the $4,000 area, the risk of further selling pressure in gold remains high.
+
+The recent decline in gold prices has encouraged physical buying in Asia. Indian gold dealers charged premiums of up to $8 per ounce last week, compared to $3 the previous week. The drop in gold prices has also encouraged consumers to bring forward wedding-related purchases. Theimports of goldin India also reached $9.68 billion in November, which is more than double the value recorded a year earlier.
+
+The investment demand in India also remains strong.Indian gold ETFsattracted around $1 billion in November despite global gold ETFs recording outflows of $1.6 billion. Indian gold ETFs added 38 tonnes during the first 11 months of 2026. This exceeds the purchases for the whole of 2025. This suggests that gold demand is expanding beyond traditional jewellery purchases.
+
+Meanwhile, China added around 20 tonnes of gold to the official reserves in November. This marked the 25th consecutive month of purchases and increased the total holdings to around 2,455 tonnes. The accumulation by the central banks and growing investment demand in Asia remain important factors that support the outlook for gold in the long term.
+
+The monthly chart for spot gold shows that the price is attempting to form an inside candle in December, which indicates consolidation within the broader correction. A break below $3,400 may trigger further downside within the long-term uptrend. The key support at $3,400 is defined by the midline of the ascending channel pattern that has been supporting the long-term outlook in the gold market.
+
+--------------------------------------------------
+
+Title : Gold and Silver Price Forecast: Strong Dollar Adds to Selling Pressure
+Date  : 2026-12-28
+
+Gold (XAU)lost around 1% in Asia on 28 December and consolidated around $3,600 an ounce, weighed down by a strong US dollar and the likelihood of further interest rate rises in 2027. The market is pricing in an 85% chance of a Fed rate hike in January as per theCME FedWatch.
+
+A strong dollar also makes the precious metal more expensive for buyers using other currencies. The market now watches for the minutes of the December Fed meeting, due on Wednesday, 30 December, for further clues on the future direction of rates.
+
+TheUS is seekingdirect negotiations with Iran over its nuclear program. A top Iranian official said on Sunday that these talks had been proposed, but there has been so far no official Iranian response.Brent oilslipped towards $90 a barrel on Monday on hopes that the talks may ease the threat to global oil supplies. Any sign of progress between the US and Iran could hit gold by removing a key reason to seek safety in the precious metal, while lower oil prices could ease inflationary pressures.
+
+But the threat to shipping in the region remains after UK Maritime Trade Operations said that a tanker had been struck close to port of Khasab in northern Oman on Sunday. The crew was reported safe. The continued strikes may support gold but a significant jump in oil prices may drive up inflation and keep US interest rates elevated.
+
+The daily chart for spot gold shows that the price remains under pressure below the $3,700 level and looks set to drop towards the key support area of $3,400 to $3,500. This support is defined by descending channel pattern that stretches from the highs of January 2026.
+
+The initial resistance remains near the $3,700 level. A break above $3,700 may push the price towards the $3,850 level. A confirmed break above $3,850 may push the price towards the $4,000 area. The resistance area of $3,850 to $4,000 remains the key resistance zone in the spot gold market. A break above this zone may open the way for further upside towards the $4,250 level.
+
+The weekly chart shows a head and shoulders pattern, with the price trading below the neckline near $4,000. The price is currently trading above the key support zone of $3,500. The price formed bullish hammer candle in the key support area of $3,400 to $3,500 but failed to break above the $3,850 level.
+
+This suggests that if the price breaks below the $3,400 level, it may open the way for further downside towards the $3,100 level. On the other hand, a sustained break above $4,000 would strengthen the recovery and weaken the bearish outlook.
+
+The daily chart for spotsilver (XAG)shows that the silver price also remains under pressure below the 20-day EMA. A confirmed break above the 20-day EMA at the $43.50 level may suggest a rally towards the 50-day SMA near the $47 area. The $47 level remains the key resistance in the silver market.
+
+A break above this level is required to push prices higher towards the next resistance area of the descending wedge pattern near $53 to $55. A confirmed break above the $55 level may open the way for further upside towards the 200-day SMA in the $60 to $62 area.
+
+The negative price action in silver is also observed on the 4-hour chart below. The chart shows that the price has been trading within the descending channel pattern from the peak of May 2026. The price must break above the $47 level in order to suggest rally towards the $55 area. The resistance at $55 is defined by the resistance of the descending channel pattern. A break above $55 may suggest further upside.
+
+Gold and silver prices remain under pressure from a strong US dollar and expectations of further hikes in US rates. The Fed minutes on Wednesday could guide the next move, while news from Iran may add to price swings. Gold could retest $3,400-$3,500 if the price remains below $3,700. A break above $4,000 would strengthen the case for recovery. Silver needs to clear $47 before a move towards $53-$55 becomes more likely.
+
+Read more:More Downside Risk in Gold Before the Next Rally
 
 --------------------------------------------------
 
