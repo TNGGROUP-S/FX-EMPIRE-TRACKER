@@ -1,46 +1,13 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 28, 2026 — 18:51
-Articles from: 2026-10-29 to today
+Generated: December 29, 2026 — 02:52
+Articles from: 2026-10-30 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: ARSLAN ALI
-Articles in last 60 days: 106
+Articles in last 60 days: 105
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Title : US Dollar Price Forecast: Fed Holds, DXY Eyes 102.59 as EUR/USD and GBP/USD Rebound
-Date  : 2026-10-29
-
-The dollar steadied on Thursday after a divided Federal Reserve held rates but left the path ahead unclear. Attention now turns to US inflation data and an ECB meeting likely to be dominated by France.
-
-The Fedheld ratesat 3.75% to 4% in a 10-2 vote, with two officials voting for a hike. It upgraded its view of the economy to growing at a âstrong paceâ and signaled that upcoming inflation data would steer its next move, Reuters reported. Chair Kevin Warsh gave no clear steer on December, and his silence on further hikes was read as slightly dovish: traders pared bets on 2027 hikes, and two-year Treasury yields slipped to as low as 4.678% after his press conference. Even so, CMEâsFedWatchtool, which turns futures prices into rate odds, still shows about a 78% chance of at least one hike by December. The dollar index held near 102.26 because that December bet survived the meeting intact. SeptemberPCE inflationand third-quarter GDP land Thursday.
-
-The ECB is expected to hold itsdeposit rateat 2.5% on Thursday, but questions aboutFrench bond turmoiland whether Christine Lagarde leaves early are likely to overshadow the decision, Reuters reported. Berenbergâs Holger Schmieding said the latest oil spike has tilted inflation risks further to the upside. Algebris economists said the ECB might deploy itsTransmission Protection Instrument, its emergency bond-buying tool, for other euro members while holding the line on France. Eurozone third-quarter GDP follows on Friday, with October inflation due on November 4.
-
-Chancellor John Healeyâs first Budget left Â£15bn of fiscal headroom, the spare room against his own borrowing rules, for 2029-30, down from Â£23.6bn in March, as the Iran war pushed up borrowing costs. The OBR, the governmentâs independent forecaster, raised 2026 growth to 1.2% but cut its 2027 forecast to 1% from 1.6%, citing high energy prices.
-
-Gilts, Britainâs government bonds, outperformed Treasuries after the statement. Schroders called the Budget uneventful and said that was exactly what the bond market wanted. The thin buffer still leaves sterling and gilts exposed if growth comes in weaker. A Bank of England hike onNovember 5remains fully priced.
-
-The US Dollar Index is trading near 102.23 on the 4-hour chart. After climbing to about 102.50, DXY pulled back to retest the 102.03 zone, an old ceiling that now acts as a floor, and is bouncing. A rising trendline, a line connecting higher lows, still supports the uptrend.
-
-Resistance, where sellers tend to step in, is 102.59, then 102.92. Support, where buyers tend to step in, is 102.03, then 101.54.
-
-RSI, which measures the strength of recent buying and selling, has cooled from overbought, meaning prices had risen too fast, to about 57. I keep a slight bullish lean while DXY holds 102.03. A close above 102.59 would open 102.92, while a drop below 102.03 would point to 101.54.
-
-EUR/USDis trading near 1.1139 on the 4-hour chart. Buyers defended the 1.1113 zone again, the same floor that held on October 14. The rebound stalled near 1.1158, where a falling trendline has capped prices since last week.
-
-The first resistance is 1.1158, then 1.1191. On the downside, 1.1113 is the first support, followed by 1.1081.
-
-RSI has recovered to about 41 from near oversold, so selling is easing. My bias stays a slight bearish lean while EUR/USD trades below the trendline. A close above 1.1191 would favor buyers, while a drop below 1.1113 would open 1.1081.
-
-GBP/USDis trading near 1.3315 on the 4-hour chart. The pound bounced from the 1.3281 zone, a level that capped prices through early October and now acts as a floor. It remains below both moving averages, lines showing the average price over time, and below a falling trendline from August.
-
-The first resistance is 1.3356, then 1.3419. Support sits at 1.3281, then 1.3230.
-
-RSI has climbed to about 46 from near oversold, which is close to neutral. In my view, the pound keeps a slight bearish lean below 1.3356. A close above it would open 1.3419, while a drop below 1.3281 would point to 1.3230.
-
---------------------------------------------------
 
 Title : Gold (XAUUSD) & Silver Price Forecast: Split Fed Keeps December Hike Alive, Can Gold Hold $4,024?
 Date  : 2026-10-30
@@ -3026,21 +2993,6 @@ ANALYST: BRUCE POWERS
 Articles in last 60 days: 50
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Title : Gold (XAU/USD) Price Forecast: Bearish Reversal Threatens Key Support
-Date  : 2026-10-29
-
-Goldsignaled a one-day bearish reversal on Thursday, reaching a two-day low of $5,005, at the time of writing. A lower daily high of $4,069, now daily resistance, may have completed a successful test of resistance near a rising trendline that was previously representing support. Thursdayâs reversal was decisive and on track to close near the lows of the day, as sellers continue to control prices. Wednesdayâs high of $4,082 is now a lower swing high, further indicating selling pressure.
-
-With the downtrend structure retained on all timeframes, including daily, weekly, and monthly, gold faces the prospect of new trend lows, with a possible decline below the June swing low of $3,942. A decisive decline below the recent low of $3,975 would signal a continuation of the bearish trend and put that low at risk of breaking. That would open the possibility of a test of support near the higher swing low of $3,886 from October 2025. If that level failed to hold as support, lower levels may be tested, including a measured move target near $3.786 and a Fibonacci retracement range from $3,706 to $4,350.
-
-Alternatively, the current support range from around $3,975 to $3,942 may continue to hold and eventually attract buyers and increasing demand. The monthly chart shows dynamic support near the 20-month moving average being tested during October and this is the first time it has been touched since October 2023. Also, unless there is a sharp advance on Friday, October is on track to close in the lower quarter of the monthâs range, which shows weakness. This adds to the significance of support at the $3,795 low, especially since this month will end after only one more session.
-
-At the same time, a drop below Octoberâs low after Friday will provide a bearish monthly signal and a decline below the 20-month moving average. The recent establishment of a lower swing high and successful test of resistance near the 200-day average, after it had previously represented dynamic support until early-June, supports this scenario.
-
-If youâd like to know more about how to trade gold and silver, please visit oureducational area.
-
---------------------------------------------------
-
 Title : Gold (XAU/USD) Price Forecast: Breakdown Puts $3,500 in Focus
 Date  : 2026-10-30
 
@@ -3878,120 +3830,27 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 --------------------------------------------------
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-ANALYST: CHRISTOPHER LEWIS
-Articles in last 60 days: 178
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Title : Silver (XAG/USD) Price Forecast: Key Support Holds as Reversal Potential Builds
+Date  : 2026-12-28
 
-Title : Gold: Fed Hold Leaves Real Yields and Todayâs Inflation Data in Focus
-Date  : 2026-10-29
+Downward pressure onsilvercontinued during Mondayâs session, as it established a bearish engulfing pattern and a slightly lower swing high. Although momentum has been sluggish since the breakdown from a bearish flag several weeks ago, the new lower swing high shows sellers remain in control. Since that breakdown, silver has formed a downward-sloping consolidation pattern near resistance at the 20-day moving average.
 
-Goldopens the Thursday session facing the Federal Reserve decision that paused without declaring victory over inflation.The October 28 decisionmaintained the federal funds target range at 3.75% to 4%. The vote was 10 to 2, with Lisa Cook and Beth Hammack favoring a quarter-point rate increase. The statement described continued economic strength and elevated inflation running at the same time.
+Mondayâs bearish price action shows further weakening relative to the 20-day moving average and continued testing of support near the 61.8% Fibonacci retracement of the prior advance at $41.67. Support for the current range is defined by a low of $40.71, which is last weekâs low.
 
-The practical issue for gold is the return available on competing assets. Treasuryâs October 28 daily par real yield table showed a10-year rate of 2.67%, up from 2.64% on October 27. It remained below the 2.80% recorded on October 19. The 5-year real yield was 2.36% on October 28.
+Despite the bearish implication of the flag breakdown, this is the third week in which the 61.8% retracement zone has held as support. Support at last weekâs low of $40.71 was reinforced by the 200-week moving average on the weekly chart, currently near $40.46. Last week ended with a potentially bullish hammer candlestick pattern, which would trigger a bullish weekly reversal signal on a rally above last weekâs high of $43.61. Therefore, the high and low from last week provide key resistance and support levels, respectively.
 
-The chart below shows every available business-day observation from October 19 through October 28. It shows why describing yields as simply rising or falling can be a bit misleading when trading gold. The latest daily move and broader movement over the selected period point in different directions.
+A rally above $43.61 would establish a higher swing low on the weekly chart, which has the potential to challenge and possibly exceed the recent lower swing high of $47.29. A recovery above that level would signal a continuation of the first leg up from the November bottom at $38.20. Support at the low was reinforced by the lower boundary of a large falling channel.
 
-Positive real yields remain a meaningful problem for gold, but the hurdle can change without a policy rate adjustment. Investors compare the prospective value of holding bullion when return is available elsewhere. A decline in real yields can reduce that opportunity cost, so this is something that must be watched.
-
-Inflation does complicate the comparison. BLS reported on October 14 that Septemberâs CPI headline rose 0.6% on the month and 3.7% over the year. Core CPI increased 0.3% monthly and 2.6% annually. Gasoline did rise 9.1% during the month and accounted for more than half of the headline monthly increase.
-
-Energy-heavy inflation can produce competing responses. Some investors may seek protection against lost purchasing power, which would, in theory at least, help gold. Others may expect monetary policy to stay restrictive, which in theory could work against gold.
-
-The most recent announcement was earlier during thesession at 8:30 a.m. Eastern. The advance estimate of third-quarter GDP, quarter over quarter, was 3.4%, above the expected 3.2% reading, but core PCE month over month came in at 0.3%, as anticipated.
-
-Firm growth alongside persistent price pressure could sustain concern about restrictive policies. Slower inflation with continued expansion would allow investors to reconsider the future interest-rate path. Right now, it looks like growth and inflation remain somewhat elevated.
-
-The most constructive combination going forward would be easing real yields and renewed demand for portfolio protection. As things stand right now, it looks like gold is still taking it on the chin.
-
-From a technical analysis standpoint, itâs worth noting that gold has dropped during the trading session, and it looks as if the $4,000 level remains the floor in the market. Breaking below $3,900 would be a very ugly turn of events, while a move above $4,100 could bring in the idea of retesting the $4,200 barrier above.
-
-I believe at this point, the interest rate markets and central banks will continue to be some of the biggest movers of markets. Longer-term, I believe in gold, but the setup isnât really showing itself in this environment.
+An initial weekly bullish reversal signal has already occurred, suggesting the potential to eventually challenge resistance near the upper boundary of the channel. Although that outcome is not assured, it points to further upside potential if another bullish signal triggers and receives confirmation from additional signs of strength.
 
 If youâd like to know more about how to trade gold and silver, please visit oureducational area.
 
 --------------------------------------------------
 
-Title : Silver: Industrial Resilience Meets a Restrictive Monetary Backdrop
-Date  : 2026-10-29
-
-The fundamental picture forsilveris currently divided between its exposure to industrial activity and its sensitivity to financial conditions. The most recent development was the Federal Reserveâs decision to leave the federal funds target range at3.75% to 4% yesterday. Two policymakers, though, did prefer to raise rates.
-
-For silver, that leaves a setting in which industrial resilience can support the demand narrative, while the cost of holding the asset due to its non-yielding properties remains a relevant issue.
-
-The latest U.S. industrial production release was published onOctober 16, reporting a 0.7% increase in total industrial production during September. Manufacturing increased 0.3%, mining increased 0.2%, and utilities increased 3.5%. Manufacturing output was 1.1% above the level last year, compared with 2.2% for total industrial production.
-
-The chart follows the manufacturing index fromApril through September, the most recent reading, including every month in that range. The published readings were 98.1, 98.1, 98.4, 98.2, and 98.4, with the year 2017 equal to 100. The September number is preliminary, while the preceding observations have already been revised.
-
-The industrial backdrop is more accurately described as modestly resilient than as some type of manufacturing boom. The distinction matters, as the strong headline production increase contains a large utility contribution. Electricity output and manufacturing activity are different scenarios, and neither can be converted directly into ounces of silver demanded.
-
-The longer-term industrial appeal needs to be looked at through broad expansion possibly helping silver, but not necessarily demanding it. The amount of metal used also depends on the mix of products, inventories, and substitution of quantity required to fuel the output. Higher activity does not necessarily produce an increase in silver purchases.
-
-On the monetary policy side, the10-year real yield is at 2.67%. That was 3 basis points above the previous dayâs reading, although below October 19âs 2.8%. This is a background to keep in mind when dealing with precious metals that do not produce any type of income.
-
-Economic strength can support industrial activity while limiting the case for easier monetary policy. Growth disappointment can reduce expectations for borrowing costs but simultaneously weaken the industrial outlook.
-
-Todayâs BEA release of the advanced third-quarter GDP estimate and September personal income and outlays could have an influence on how the markets play out. The income and outlays report supplies consumption and PCE inflation information.Advanced GDPwas 3.4%, 0.2% above forecast, while the core PCE price index came in as anticipated at 0.3%.
-
-For silver, this provides a bit of a mixed picture, although taken through the longer-term outlook, it is worth noting that interest rates remain elevated. Strong growth with sticky inflation is a bit ambiguous at this point in time.
-
-The technical analysis for silver seems to be getting worse as we are pulling away from that previous cluster of support near the $54 level. As GDP continues to climb and inflation remains elevated, this could continue to put pressure on the Federal Reserve to raise rates.
-
-Currently, it looks as if the silver market could very well find its way down to the $50 level if historical precedent is taken into account. Rallies at this point in time have to be looked at with suspicion until we break well above the $55 level.
-
-If youâd like to know more about technical analysis and how traders use it, please visit oureducational area.
-
---------------------------------------------------
-
-Title : WTI and Brent: Crude Draw Supports Oil, but Gasoline Sends a Different Signal
-Date  : 2026-10-29
-
-WTIopens Thursday with a fresh decline in U.S. commercial crude inventories, although the final product picture is a bit mixed. TheEIAâs October 28release showed that crude stocks of 410.625 million barrels for the week ending October 23 were down 1.892 million barrels from the previous week. Gasoline inventories increased 3.87 million barrels to 209.18 million, while distillate stocks had fallen 1.462 million barrels to 102.824 million.
-
-The decline in crude does extend the reduction visible across the month of October. Commercial stocks stood at424.134 million barrelson October 2. They have subsequently fallen by 13.50 million barrels based on the published figures. The chart just below includes every weekly observation from September 18 through 23.
-
-This suggests that the inventory trend supports the physical market argument for WTI but does not establish that consumption alone is responsible for the readings that we are seeing. Stocks reflect the combined effects of production, processing, imports, and exports. Therefore, a draw of stock could occur under several different demand conditions.
-
-The gasoline increase is a useful reminder to check product balance before thinking that the entire petroleum complex is tight. A crude barrel has value partly because of the products that can be sold from it, obviously, so if gasoline availability continues to improve while other distillates remain tighter, the incentive to process crude will depend on product margins and operating flexibility.
-
-The BEA is going to be releasing third-quarter advanced GDP and September personal income and outlays for the United States at8:30 a.m. today. For the WTI market, stronger activity would potentially reinforce the demand outlook, while persistent inflation could complicate financing conditions. This could pull in a couple of different directions.
-
-For the technical outlook, we have gapped lower only to turn around and bounce. It looks like the market is still in the buy-the-dip type of attitude that we have seen for some time. The $105 level continues to be a massive barrier. At the moment, support seems to be found near the $100 level.
-
-The key question forBrentis whether improving export access can outpace the depletion of available stocks. Brent continues to pay close attention to the availability and transportation of exports. The latest EIA Short-Term Energy Outlook, published October 6 and completed October 1, estimated Middle Eastern production shut-ins at4.8 million barrels per day in September, compared to 5.8 million in August. These are simply estimates and forecasts, not a verified number.
-
-A smaller disruption still leaves some production unavailable. Equally, an estimated constraint of supply does not necessarily prove conditions are deteriorating overnight. The chart underneath therefore separates the monthly historical estimates from the quarterly forecasts rather than presenting them as a continuous series of figures.
-
-The EIA estimated a global inventory draw averaging 1.9 million barrels per day in the third quarter and forecasts another 700,000-barrel daily draw in the fourth. Its projected fourth-quarter Brent spot average was$105 a barrel. This, of course, is based on several assumed conditions.
-
-Restoring production helps only if barrels can reach refiners reliably. Shipping availability, delivery times, and insurance costs can all matter alongside the headline production number. The demand side reminds us of its importance. High delivered energy costs can encourage conservation or reduce economically attractive consumption. A supply problem can initially support crude pricing while eventually weakening the demand needed to sustain those higher prices.
-
-The technical analysis for crude is a bit different in the Brent grade, as the market has rolled over to the January contract with a massive gap lower. Nonetheless, despite the fact that futures traders believe that supply could be a little bit more plentiful in January, this is still a market that has plenty of support from previous moves and is sitting right on top of the $110 level as we kick off the session. There is also potential support near the $107 level and the 50-day EMA, currently at the $103.26 level. Any drop and bounce represents the buy-the-dip scenario that we have seen for so long.
-
---------------------------------------------------
-
-Title : What I Am Watching Today â USD/CAD, EUR/USD, GBP/USD, and AUD/USD
-Date  : 2026-10-29
-
-TheU.S. dollaris seeing a little bit of a shift in balance after the Bank of Canada raised its overnight target rate by 25 basis points to 2.5% in the previous session. The Federal Reserve held its interest rate at 3.75% to 4%, a range of 25 basis points. Using the Fed midpoint, the rate advantage has narrowed to 1.375 percentage points in favor of the Americans.
-
-So, while the Canadian dollar is strengthening, it still shows that there is a carry trade to be had to the upside. The 200-day EMA is offering a little bit of support here, with the 50-day EMA above offering resistance. For me, Iâm looking for the return to the upside, which we havenât seen quite yet, but it is telling that we are avoiding the 200-day EMA. If we go positive for the session, thatâs probably when I get interested in going long.
-
-Theeurohas drifted a little bit lower. The ECB decision today could make this very noisy. What Iâm looking for is to see whether or not we can sustain a move above 1.12. If we cannot, then I see that as a potential shorting opportunity. Now, I may not take that position until very late in the day. Weâll just have to wait and see.
-
-Interest rates in America continue to outperform. The ECB isnât necessarily going to be overly hawkish; at least thatâs not the estimate, but weâll have to wait and see how that plays out. Again, I need to see a daily move above 1.12 on the close to shift my view, and even then, I donât think I would be a buyer for some time. I need a couple of days of strength. If we rally and pull back a bit, or show a long wick above there, thatâs my setup for the day.
-
-TheBritish poundinitially fell during the trading session, but there is a bit of inflation to worry about in the United Kingdom. So, I think with its CPI being at 3.5%, and the central bank decision not until November 5, this is a market that may continue to try to go higher against the U.S. dollar. Weâll have to wait and see.
-
-The rates in the United Kingdom are just a hair below the United States as far as the midpoints of the ranges are concerned, but I do think there are growing thoughts that perhaps the Bank of England may have to do something, and that adds a little support. If we can break above the high of the previous session, Iâm probably buying the British pound.
-
-Finally, theAustralian dollaris an interesting market right now. We had broken above a resistance barrier and been repudiated twice. CPI in Australia increased to a reading of 4.3%, over the 4% in August, while the annual trimmed mean number was actually 3.6% instead of the anticipated 3.5%.
-
-So, with that, it seems like with the RBA raising rates as of late, there should be some support, but the price action is a little bit hesitant. What I would like to see is a move back above the 0.7050 level on a sustained move, maybe a couple of hours. Then I would go long, looking to perhaps try to get to the 0.7120 level. Thatâs the plan at the moment. Whether or not that holds, weâll have to wait and see.
-
-If we break down from here, there are a lot of currencies that Iâm comfortable shorting against the U.S. dollar. The Australian dollar is not one of them.
-
---------------------------------------------------
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ANALYST: CHRISTOPHER LEWIS
+Articles in last 60 days: 175
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold Price Forecast â Gold Drops Below $4000
 Date  : 2026-10-30
@@ -8901,147 +8760,35 @@ Looking at the chart, we are hanging around just above the $90 level and sitting
 
 --------------------------------------------------
 
+Title : Tech Stocks Slide as Dollar Strengthens Ahead of Fed Minutes
+Date  : 2026-12-28
+
+Financial markets opened the final trading week of the year under pressure as renewed geopolitical tensions and concerns over U.S. technology exports continued to weigh on equities. The U.S. dollar strengthened while the Japanese yen fell to its weakest level in 5 months.
+
+Investors are preparing for Wednesdayâs Federal Reserve meeting minutes, which could offer further insight into the outlook for interest rates in 2027. The latest developments came during a holiday-shortened week characterized by thin trading. According to LSEG data cited by Reuters, hourly trading volumes in European stocks and U.S. equity futures were running at a fraction of normal levels. This creates conditions in which relatively modest headlines or sentiment changes can produce outsized movements.
+
+U.S. equity futuresdeclined as investors assessed the implications of proposed restrictions on advanced semiconductor exports to China. President Donald Trump said on Sunday that he would allow legislation intended to curb Chinese access to advanced artificial intelligence chips to become law without his signature. Early in the session,S&P 500 futureswere down 0.6%, while Nasdaq 100 futures had declined 1.1%. The MSCI All-Country World Index was lower by 0.2%, although European equities showed greater resilience, with the STOXX 600 up 0.1%.
+
+AI-related investment has supported valuations across semiconductor manufacturers, cloud computing businesses, and infrastructure providers. This has been particularly telling in places such as South Korea, which have massive semiconductor segments within its index. European equities are a little less directly exposed to this particular issue, and that could help explain why the STOXX 600 has been less influenced.
+
+The U.S. dollar continues to gain against the Japanese yen as we approach intervention levels, leaving it near 21-month highs reached earlier in December. The Japanese yen remains vulnerable as the market continues to test the resolve of both the Federal Reserve and the Bank of Japan.
+
+The Bank of Japan released itsDecember Monetary Policy Summaryof Opinions on Monday. The document showed that policymakers had discussed the inflationary consequences of yen depreciation. Some members supported further adjustments to monetary accommodation, while others favored waiting to assess wage growth and domestic consumption figures as they come out. The Bank of Japan set itsovernight rate guidelineat about 1.5% on December 18. Meanwhile, the Federal Reserve raised itstarget rangeto a band of 4% to 4.25% on December 9.
+
+This difference is the main driver of why the U.S. dollar remains attractive to investors seeking higher short-term yields, although currency risk can offset that advantage at times. The euro also weakened at one point, while theAustralian and New Zealand dollarsdid the same in early trading.
+
+Geopolitical uncertainty increased after President Trump said the United States had struck military facilities in Cuba. Reuters reported limited immediate disruption across broader financial markets, although the announcement contributed to demand for the U.S. dollar. Oil prices drifted a little lower early in the session, but at this point it seems like they are still looking for some type of direction.
+
+The Federal Reserve is scheduled to publish the minutes of itsDecember 8 and 9 meetingon Wednesday, December 30, at 2 p.m. Eastern Time. The central bankâs December statement described economic activity as expanding strongly and inflation as elevated. Markets are looking to find out whether or not additional tightening is likely from policymakers.
+
+Reuters reported that money markets were pricing in at least 2 further Federal Reserve rate increases during 2027. Those expectations can and will change as inflation and employment data evolve, though.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 136
+Articles in last 60 days: 134
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Title : Silver Price Forecast: Downtrend Continues as Fed Hike Risk Remains
-Date  : 2026-10-29
-
-To me, the fundamentals are clear once you set aside the stories about Comex and London running out of silver and China buying all the silver to make solar panels. My primary focus at this time is the direction of interest rates. When pure demand becomes the story then Iâll build my case for that being the main driver, but right now Iâm watching interest rates.
-
-Near the end of October 2025, the chatter on the street was the Fed was going to cut interest rates 2 or 3 times in 2026. That outlook came to a screeching halt on January 28, 2026, when then Fed Chair Powell wouldnât confirm even two cuts and said the central bank would watch the data. The next day silver topped. At that time, the CME started to raise margins, which took out the little guys chasing the rally.
-
-As the year moved forward, prices continued to drop as the Fed left rates on hold then gradually, the chances of a rate hike started to increase and silver selling increased. In September, the Fed raised rates and left open the possibility of another rate hike. Yesterday, the Fed left rates on hold, but the FedWatch tool indicates the market sees another rate hike in December.
-
-Spot silvercontinues to edge lower for a second session on Thursday. The main trend is down according to the daily swing chart. The main trend will change to up on a trade through $61.46.
-
-The minor trend is also down. A trade through $54.63 will change the minor trend to up. This will shift momentum to the upside. Until the market establishes an actual swing bottom, we have no minor retracement zone targets, but based on the current intraday low at $52.48, we have an active minor trend 50% level at $55.55. This will move lower if $52.48 is violated.
-
-The market is also well below the 50-day moving average at $62.12 and the 200-day moving average at $70.60. Besides acting like resistance, they are also trending lower.
-
-That analysis covered the short-term price action. When dealing with the long-term view, I believe one has to start with the all-time high at $121.67. In the bigger picture, all this market is doing is correcting 50% to 61.8% of the all-time record. The 50% level is $60.835 and the 61.8% level is $46.48. Itâs a wide range, but I donât think it should be treated any differently than any other similar retracement zone.
-
-During the first leg down from the January top at $121.67 to the March bottom at $61.00, traders showed respect for the 50% level at $60.835. In June and July, traders lost respect and the market plunged to $54.78, but still remained inside the long-term retracement zone.
-
-On August 5, the subsequent breakout over $60.835 drove spot silver to $71.18. Then on October 12, it made its last breakdown under $60.835 to take us where we are today at about $52.48.
-
-With the main trend down on the swing chart and the market well below the key moving averages as well as on the bear side of the long-term 50% level at $60.835, one cannot question that the market is in a well-established downtrend.
-
-Furthermore, itâs trading on the weak side of what I consider to be the breakout point that launched the final rally to $121.67. That breakout top is $54.48.
-
-So now that Iâve revealed nearly every technical reason why spot silver is bearish and in a downtrend, letâs start looking for value. The market usually shows weakness when traders stop taking offers and start passively bidding. That passive bidding usually means buyers want the market to come to them. I can see a little of that going on in the market too.
-
-At this time, I donât see enough passive bidding to turn the market around. We may see some that is designed to put in a short-term bottom and alleviate some of the downside pressure, but until the market recognizes value, Iâm expecting the lows to keep getting lower.
-
-On October 28, 2025, spot silver made its final bottom at $45.55 before it rallied to $121.67. Perhaps the best place to watch for value is $46.48 to $45.55 because under this area, itâs anyoneâs guess where the selling will stop.
-
-I have to conclude that silver is unlikely to establish a durable bottom until it is clear that the Fed is done raising rates. So right now, we have silver nearing the bottom of a major value area, but we still have the possibility of a Fed rate hike in less than two months. Until price and the fundamentals align properly, gains are likely to be limited and prices may drop another $6.00 to $7.00.
-
-More Information in ourEconomic Calendar.
-
---------------------------------------------------
-
-Title : Natural Gas News: EIA Storage Report Could Test Bearish Trend and Spark Volatility
-Date  : 2026-10-29
-
-December natural gas futuresare a little better ahead of todayâs U.S. Energy Information Administration (EIA) weekly storage report, due to be released at 14:30 GMT. The guesses for this week are wide at 68 Bcf to 75 Bcf. This could be the source of volatility, depending on which way the market is leaning.
-
-With the main trend down on the daily chart, bearish traders are likely to react stronger to the high end of the range or any number that comes in higher than expected. Counter-trend traders who have been building a support base most of week may react positively to a low number or a miss to the downside.
-
-The current amount of gas in storage is 3644 Bcf. The EIA is forecasting about 3850 Bcf at the end of October, about 2% above the five-year average.
-
-Overnight, I didnât find any significant changes in the near-term weather outlook. NatGasWeather is looking for light demand over the next 7 days. Over the next 15 days, it sees weather patterns that are âquite bearishâ. Commodity Weather Group added some cooling, but overall, it sees above-average temperatures in the high-demand eastern United States through November 6.
-
-Nearby markets are getting some support from improving LNG flows, while the deferred futures markets are still pricing in the potential impact of the Super El Nino this winter that could bring warmer temperatures to the north, leading to lower demand and higher storage ahead of the summer cooling season.
-
-December natural gas futuresare slightly higher early Thursday as prices continue to consolidate near multi-month lows, following a steep eight-session retreat.
-
-The main trend is down according to the daily swing chart. A trade through $3.652 will change the main trend to up. Taking out the swing bottom at $2.932 will signal a resumption of the downtrend.
-
-The minor trend is also down. A new minor top has formed at $3.092. Taking out this level will change the minor trend to up and shift momentum to the upside.
-
-The minor range is $2.932 to $3.092. Trader reaction to its 50% level at $3.012 is likely to set the tone on Thursday.
-
-The main range is $3.652 to $2.932. Its retracement zone at $3.292 to $3.377 is the primary upside target. This is followed by the 50-day moving average at $3.412, which is providing trend guidance and likely resistance.
-
-Last weekâs close at $3.047 is also an important level to watch especially on Friday. The market started the week with a lower low. A close above $3.047 on Friday could produce a potentially bullish closing price reversal bottom. If confirmed, this could lead to a 2-to-3-week counter-trend rally.
-
-The market is always giving traders choices. This is one of those cases where the main trend is down, but the minor trend is threatening to turn up.
-
-April natural gas futuresare inching lower early Thursday. The main trend is down according to the daily swing chart. A trade through $2.712 will change the main trend to up. Taking out $2.391 will signal a resumption of the downtrend.
-
-So far this week, we really havenât seen any significant minor price swing activity, just consolidation inside Mondayâs wide range of $2.472 to $2.391. Additionally, the market remains on the weak side of last weekâs close at $2.443.
-
-The bearish swing chart and the prolonged trade under the 50-day moving average have me leaning to the downside until the market breaks the pattern.
-
-Some may see the consolidation inside $2.472 to $2.391 as setting up for a potential upside breakout and a relief rally into the retracement zone at $2.551 to $2.589. Others may see it as a temporary stop before a plunge through $2.366.
-
-December Natural Gas Futures
-
-Trading below the 50-day moving average and in the direction of the swing chart trend indicator is giving me a downside bias. However, the minor trend formation is weakening that outlook a little.
-
-Holding the 50% level at $3.012 will indicate the presence of counter-trend buyers. If the move creates enough upside momentum to overtake $3.047 and the minor top at $3.092 then the outlook for the main trend could weaken further with $3.292 the next potential upside target.
-
-So far this week, it looks as if counter-trend traders are trying to build a support base so a move to $3.292 may take days or even weeks to develop. Iâm just saying that if youâre short because of the downtrend, you may have risk all the way up to $3.292.
-
-If $3.012 canât hold as support then we could see a retest of $2.932. If this fails then $2.748 will hit the radar.
-
-April Natural Gas Futures
-
-Iâm looking for the downtrend to continue, but my short-term outlook will weaken on a Friday close over $2.443, or if $2.472 is taken out.
-
-Since the market posted a lower low earlier in the week, a close above $2.443 on Friday could produce a potentially bullish weekly closing price reversal bottom. If confirmed, this could lead to a 2-to-3-week counter-trend rally.
-
-More Information in ourEconomic Calendar.
-
---------------------------------------------------
-
-Title : Nasdaq Index: Alphabet Miss Hits Tech Stocks as Fed Hike Bets Build
-Date  : 2026-10-29
-
-TheS&P 500 IndexandNasdaq Compositeare lower Thursday, pressured by disappointing earnings reports. At 17:45 GMT, the tech-heavy Nasdaq Composite is off by 1.3%, while the broad-based S&P 500 Index is down 0.3%.
-
-Driving most of the negative sentiment isAlphabet, which dropped over 12%. Sellers were reacting to an unexpected miss on adjusted earnings per share and revenue in the third quarter.Caterpillaralso took a hit, falling nearly 8%. The company beat on revenue and earnings for the third quarter, but missed on sales for its construction industries business.
-
-Microsoftwas also lower, giving back early gains. It rose initially after an Azure beat, but may have run into sellers reacting to the weakness in Alphabet. The weakness in Microsoft spread to the neoclouds, sendingCoreWeavemore than 1% lower andNebiusdown by more than 3%.
-
-Chip stocks that had carried the S&P 500 and Nasdaq Composite higher throughout the week were also lower. TheiShares Semiconductor ETF (SOXX)and theRoundhill Memory ETF (DRAM)were down more than 1% and 4%, respectively.
-
-In other news, investors showed little response to the Fedâs decision to hold rates steady, but this was likely priced in for weeks. Traders now expect the Fed to raise rates in December. The Fed said inflation âremains elevatedâ but added that it is also awaiting the âaccumulation of more informationâ before taking further steps.
-
-TheS&P 500 Indexis trading lower shortly after the midsession on Thursday. The main trend is down according to the daily swing chart. A trade through 7770.40 will change the main trend to up. Taking out 7612.07 will signal a resumption of the downtrend.
-
-The minor trend is also down. A trade through 7758.43 will change the minor trend to up. This may even shift momentum enough to take out the main top at 7770.40.
-
-Traders are also testing the 50-day moving average at 7698.24. This indicator has been acting more like a pivot the last two weeks rather than a trend indicator. This may be part of the reason why the trade has been so choppy.
-
-On the upside, retracement zone resistance is 7728.30 to 7755.72. On the downside, retracement zone support is 7685.25 to 7667.98. The tight separation of these two zones is also indicative of a market trying to find direction.
-
-Trader reaction to the 50-day moving average at 7698.24 is likely to set the tone today into the close.
-
-Holding above the 50-day moving average will indicate the presence of buyers. If they can create enough upside momentum then look for an attempt to overtake the retracement zone at 7728.30 to 7755.72. This area stopped the rally on Wednesday. If they can clear the retracement zone then I think the minor top at 7758.43 and the main top at 7770.40 could fall quickly. Only then will the index have a clean shot at 7821.67 and the record high at 7844.52.
-
-A sustained move under the 50-day moving average will be a sign of weakness. This could lead to a quick test of the minor retracement zone at 7685.25 to 7667.98. If this fails then sellers could have a clean shot at 7612.07, followed by the major retracement zone at 7579.22 to 7516.61.
-
-TheNasdaq Composite Indexis also under pressure as we enter the last half of the trading session. The main trend is down according to the daily swing chart. A trade through 26778.90 will change the main trend to up. Taking out the swing bottom at 25866.15 will reaffirm the downtrend.
-
-The minor trend is down. A trade through 26587.34 will change the minor trend to up. This could shift momentum to the upside.
-
-Since crossing to the weak side of the 50-day moving average on October 15, the index has been acting like resistance. Yesterday, it essentially stopped the rally at 26587.34. Today, the 50-day moving average is at 26586.85.
-
-Retracement zone resistance is 26794.45 to 27013.53. Today, the market crossed to the weak side of a minor retracement zone at 26322.53 to 26430.23, making it resistance.
-
-The long-term range is 24425.34 to 27722.75. Its retracement zone is 26074.05 to 25684.95. This zone stopped the selling at 25866.15, fueling this weekâs rally to 26587.34. Todayâs low at 26053.16 tested the upper or 50% level at 26074.05.
-
-Lower tops and lower bottoms and the rejection at the 50-day moving average have me leaning to the downside into the close. My outlook will weaken if the index regains the minor 50% level at 26322.53. It will strengthen if the long-term 50% level at 26074.05 fails as support.
-
-I also think that continued trade under the 50-day moving average could eventually lead to a test of the 200-day moving average at 25045.78. Sellers just have to clear the long-term 61.8% level at 25684.95 in order to achieve this.
-
-More Information in ourEconomic Calendar.
-
---------------------------------------------------
 
 Title : Gold Price Forecast: Mass Liquidation Puts $3,886â$3,708 in Play
 Date  : 2026-10-30
@@ -15992,223 +15739,67 @@ More Information in ourEconomic Calendar.
 
 --------------------------------------------------
 
+Title : S&P 500 and Nasdaq-100: Futures Hold Key Levels Despite Chip Stock Weakness
+Date  : 2026-12-28
+
+The Nasdaq fell Monday as sellers returned to semiconductor stocks, extending last weekâs weakness in a group that has been central to the marketâs artificial intelligence trade. The S&P 500 also slipped, while the Dow held near unchanged.
+
+TheNasdaq Compositewas down 0.4% and theS&P 500was off 0.2%.Nvidia,Micron Technology,Advanced Micro DevicesandMarvell Technologywere among the chip stocks trading lower.
+
+The selling continued even after President Donald Trump said Sunday night that he would not sign legislation tightening restrictions on advanced chip exports to China. Congress passed the bill last week, and Trump had suggested Thursday that he would sign it.
+
+The reversal did not bring buyers back to the chip group on Monday. For now, traders appear more concerned about the pressure on semiconductor shares than the prospect of the export bill becoming law.
+
+Robert Conzo, CEO of The Wealth Alliance, said the controversy surrounding Nvidia CEO Jensen Huang had become a tipping point for the industry. He expects investors to reconsider the trade and valuations in the short run, although he does not believe the artificial intelligence trade is over.
+
+The U.S. strike on Cuba added another concern as traders began the final week of the year. Thedollarrose 0.3%, whilegoldfell 1% andbitcoinlost around 3%.Brent crude oilgave up its earlier gains.
+
+Stocks entered Mondayâs session after a strong finish to the holiday-shortened week. The Dow gained more than 400 points, or 0.9%, on Thursday. The S&P 500 rose 0.7% and the Nasdaq added 0.6%.
+
+Thursday also marked the start of the seven-session Santa Claus rally window, which covers the final five trading days of the year and the first two of January.The S&P 500 has gained more than 1% on average during that stretch since 1950, according to the Stock Traderâs Almanac, although the rally has failed to appear in each of the past three years.
+
+March E-mini S&P 500 Index futuresare trading lower late in the session on Monday.
+
+The main trend is down according to the daily swing chart. A trade through the main top at 7508.00 will change the main trend to up. Taking out the main bottom at 6922.25 will reaffirm the downtrend.
+
+The minor trend is up. A trade through the minor bottom at 7344.25 will change the minor trend to down.
+
+The market is trading above the long-term retracement zone at 7086.75 to 7257.00, making it support. The short-term retracement zone at 7449.75 to 7574.25 is controlling the near-term direction.
+
+The market is trading below the 50-day moving average at 7488.02 and the 200-day moving average at 7555.55. The 50-day moving average remains on the weak side of the 200-day moving average.
+
+March E-mini Nasdaq-100 Index futuresare trading lower late in the session on Monday.
+
+The main trend is up according to the daily swing chart. The minor trend is also up. A trade through the minor bottom at 27577.75 will change the minor trend to down and could shift momentum to the downside.
+
+The market is trading above the long-term retracement zone at 26911.00 to 27877.75, making it support. The next upside target is the retracement zone at 28611.00 to 29404.50.
+
+The market is trading above the 50-day moving average at 27994.46, but below the 200-day moving average at 29013.89. The 50-day moving average remains on the weak side of the 200-day moving average.
+
+My bias is to the upside with the minor trend up and futures trading on the strong side of the short-term 50% level at 7449.75. Sellers briefly took the market below this level earlier in the session, but could not sustain the move.
+
+Buyers still have some work to do. The first test is the 50-day moving average at 7488.02, followed by the main top at 7508.00. Taking out the main top will change the main trend to up.
+
+If the move through 7508.00 creates enough upside momentum, look for a possible test of the 200-day moving average at 7555.55 and the short-term 61.8% level at 7574.25.
+
+A sustained move under 7449.75 will weaken my upside bias. Taking out the minor bottom at 7344.25 will change the minor trend to down and shift momentum to the downside.
+
+My bias remains to the upside with the main and minor trends up and futures trading above the 50-day moving average at 27994.46. Sellers briefly pushed the market below the moving average and the long-term 50% level at 27877.75, but buyers came in to support the market.
+
+A sustained move over the 50-day moving average could lead to a test of 28611.00. Overcoming this level could extend the rally into the 200-day moving average at 29013.89, followed by 29404.50.
+
+A sustained move back below the 50-day moving average will weaken my outlook. If the selling continues, the next level to watch is the long-term 50% level at 27877.75.
+
+A trade through the minor bottom at 27577.75 will change the minor trend to down and shift momentum to the downside.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 116
+Articles in last 60 days: 111
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Title : Gold and Silver Forecast: Breakdown Risk Ahead of Fed Minutes
-Date  : 2026-10-29
-
-Gold (XAU)andsilver (XAG)prices edge lower in early Asian trading on Wednesday. Gold trades near $4,150 an ounce while silver consolidates around $60.90. The correction in the US dollar on Tuesday supported the recovery in metals but traders remain cautious ahead of the September meeting minutes later today.
-
-The market now expects 20.5% chance of a rate hike in October. But the probability of a December increase remains much higher. The drop in expectations for a rate hike in October supports the metal, but further rate hikes could still limit demand for both metals.
-
-Oil prices also rebounded on Wednesday, withBrent oilrising over $104 a barrel. A developing storm threatens oil facilities in the US Gulf, while renewed attacks in the Middle East keep traders concerned about supply. The high energy prices could add to inflation and strengthen the case for further tightening.
-
-Traders will watch the Fed minutes for clues about how officials weigh these risks. In my view, gold and silver remain vulnerable if the rise in oil prices revives the expectations for higher interest rates.
-
-The daily chart for spot gold shows that the price has been consolidating at the edge of the triangle and remains under bearish pressure. A break below $4,100 will likely open the way for a quick drop towards the $4,000 area.
-
-But a recovery above $4,300 is required to initiate a rebound towards the 200-day SMA at $4,500. The resistance of the triangle now intersects with the 200-day SMA at $4,530. A break above this level will likely open the way for a strong rally towards the $5,000 region. The RSI remains below the midline and continues to drop, which suggests bearish pressure in the short term.
-
-The 4-hour chart for spot gold shows negative price action below $4,300. The price is now consolidating around $4,100. A break below this level will likely trigger a strong drop towards the $4,000 area. The RSI on the 4-hour chart also remains below the midline, which suggests negative price action in the short term.
-
-The daily chart for spot silver also shows a negative price structure below the $72 area. The price failed multiple times in August to break above $68. The RSI remains below the midline, which increases the likelihood of further downside.
-
-A recovery above $64 is required to initiate a rally towards the $72 area. However, the strong US dollar and positive momentum in Treasury yields suggest negative price action in the short term.
-
-A break below $60 will likely push spot silver prices towards the $55 area, but a recovery above $64 is required to push the prices back to $72.
-
-The 4-hour chart for spot silver shows consolidation between $60 and $62.60 in the short term. However, the development of bearish price action below $72 increases the possibility of a breakdown below $60. A break below $60 will open the way for a further drop towards the $55 area.
-
-Traders will watch the Fed minutes for clues about further rate hikes. A strong US dollar could pressure the metals while the increase in oil prices may keep inflation concerns alive. The key support level for gold remains at $4,100. A break below this level could bring $4,000 into view, but a recovery above $4,300 would improve the outlook.
-
-Silver faces a similar test at $60. A break below this level may open the way toward $55. Buyers need to push silver above $64 to support a rebound towards $72. Until both metals regain these resistance levels, the risk of another drop is high.
-
-Read more:Gold and Silver Rebound Faces Risk of a Deeper Drop
-
---------------------------------------------------
-
-Title : Gold and Silver Price Forecast: Key Breakout Levels to Watch Before September CPI
-Date  : 2026-10-29
-
-Gold (XAU)trades near $4,210 an ounce in early Asian trading on Monday, whilesilver (XAG)increased to $61. The market now waits for the US CPI report for September on October 14. The market expects nearly 85% chance of a rate hike by the Fed by December. This leaves both metals sensitive to the fresh inflation data.
-
-The US dollar also remained near an 18-month high and added pressure to the recovery in gold and silver prices. A hot CPI reading could strengthen the expectations for a rate hike and push the dollar and Treasury yields higher. But the soft data could ease those pressures and give both metals more room to recover.
-
-The developments in energy markets also shape the outlook for precious metals.President Trump announceda Russia-Ukraine energy ceasefire, which helpedBrent oildrop to $105.45 a barrel on Monday.
-
-However, Ukraine was still waiting for details and Russia had not confirmed the agreement. The fresh tanker attacks near Oman and in the Strait of Hormuz also kept the risk of supply in focus.
-
-In my view, these tensions could support gold as investors seek safety. But another increase in oil prices could keep inflation elevated and reinforce the case for further tightening by the Fed. This creates competing pressures for precious metals. A sustained decline in energy prices and the softer US inflation would provide strong support for gold and silver.
-
-The daily chart for spot gold shows that the price has been trading within the triangle pattern since 2025. The rebound in the gold market last week was supported by this triangle pattern. The price is now moving towards the initial resistance at $4,225.
-
-A break above $4,225 will likely push the gold price towards the 50-day SMA in the $4,330 area. The key resistance in the gold market remains at the resistance of the triangle at $4,530. A break above $4,530 will likely push the gold price towards the $5,000 area.
-
-The current range in the gold market remains between $4,000 and $4,530. The market is looking for a confirmed breakout from these levels to define the next move.
-
-The 4-hour chart for the gold price shows that the rebound in gold developed from the ascending trend line that stretches from the June 2026 lows. The price has hit the first resistance in the $4,215 area. The next important resistance is $4,250.
-
-A confirmed break above $4,250 will likely open the way for a rally towards the 50-day SMA in the $4,330 region. On the other hand, a break below $4,100 will likely push the gold price towards the $4,000 area.
-
-The daily chart for spot silver shows that the price has been trading within the triangle pattern. The latest rebound in the silver market developed from the support of the triangle. The price is now moving towards the 50-day SMA in the $64 area.
-
-A break above the $64-$65 resistance zone will likely push the silver price towards the $72 area. The $72 resistance is now at the 200-day SMA. A break above $72 will likely indicate a strong rally towards the $90 area.
-
-The 4-hour chart for spot silver also shows significant resistance in the $64 region.
-
-Another chart for spot silver shows that the key resistance in spot silver remains at $62.60. A break above $62.60 is required to push silver prices towards the $64-$65 area in the short term.
-
-Gold and silver face a key test with the US CPI report on October 14. The softer inflation could ease the expectations of a rate hike by the Fed and support both metals. Stronger inflation data could lift the dollar and Treasury yields and limit the recovery in precious metals. Gold needs a confirmed break above $4,250 to open the way towards $4,330.
-
-On the other hand, silver must clear $62.60 before testing the resistance zone of $64-$65. In my view, easing inflation pressures and confirmed breaks above resistance would strengthen the rebound in gold and silver. But another increase in oil prices could keep inflation concerns alive and limit further gains in both metals.
-
-Read more:Silver Rebound Faces Fed Hike Risks Ahead of CPI
-
---------------------------------------------------
-
-Title : Gold and Silver Price Forecast: AI Funding Fears Fuel Rebound
-Date  : 2026-10-29
-
-Gold (XAU)rose towards $4,183 in early Asian trading on Monday as US Treasury yields continue to drop. Concerns about AI funding needs and shipping risk in the Middle East pushed investors towards government bonds.
-
-Oil prices also eased after Trump waived some Russian sanctions, but the policy remains under review. However,Brent oiltrades above $108 and leaves the cost of energy elevated. In my view, the drop in Treasury yields could support further gains in both metals. But another surge in oil could revive fears of inflation and weaken the recovery.
-
-The rate hikes by the Fed remain the main threat to the gold and silver outlook. US inflation increased to 3.7% in September from 3.4% in August. Gasoline prices jumped 9.1% during the month. The market expects a pause in October, but expectations for a hike in December still remain at 85%.
-
-Fed Chair Kevin Warshgave no clear signal about the next move. The high rates could strengthen the US dollar and renew pressure on both metals.Silver (XAG)could face additional pressure if the high cost of borrowing weakens industrial demand. This leaves room for a rebound but a strong recovery needs further relief in yields and the US dollar.
-
-The daily chart for spot gold shows that the price is still trading at the support of the triangle pattern that has been forming since May 2025. The price remains below the 50- and 200-day SMAs, and the RSI remains below the midline. This suggests a negative trend and indicates that prices remain under pressure.
-
-The immediate resistance in the gold price remains the $4,220 region. A break above $4,220 will likely push the price towards $4,330. However, the gold price needs to break above the $4,500 area near the 200-day SMA to indicate that the bottom is in and open the way for a strong rally in the gold market.
-
-The weekly chart for spot gold also shows that the price is consolidating below the ascending trend line that stretches from the October 2023 lows. However, the price must break below $3,950 to indicate a strong drop and a deeper correction. However, if the price recovers successfully above the ascending trend line at $4,300, it will likely confirm a positive trend and open the way for further upside towards the $5,000 level.
-
-The 4-hour chart for spot gold also shows that $4,200 remains the key resistance in the short term. The price must break above the $4,200-$4,250 zone to signal a recovery in the short term. However, a break below the ascending trend line at $4,070 will likely push prices further down towards the $3,900-$4,000 area.
-
-The daily chart for spot silver shows that the price produced a rebound from the $55 support zone. The price must break above the $64 area to open the way for further upside towards the 200-day SMA at $72. A recovery above $72 is required to push prices towards $89.
-
-On the other hand, a break below $55 will open the way for a further drop towards the $45 support area. The RSI also entered oversold territory as the price reached the $55 support. However, a break below $55 will likely push the RSI into oversold territory. If the silver price continues to drop, it will likely mark a long-term bottom at the $45 support zone.
-
-The 4-hour chart for spot silver also shows strong consolidation in prices above the $55 area. The price remains between $55 and $63. A break of either of these levels is required to push prices in the next direction.
-
-A break below $55 may push prices towards the $50 area, as indicated by the lower boundary of the descending wedge pattern. However, a break above $63 is required to push prices up to the $72 region.
-
-Gold and silver prices could extend their rebound if Treasury yields continue to drop. However, high oil prices and the risk of further rate hikes by the Fed could limit gains by keeping inflation pressures elevated. Gold needs to break above $4,200-$4,250 to strengthen the recovery, while silver needs to clear $63-$64. On the downside, a break below $3,950 in gold or $55 in silver could open the way for deeper losses. Both metals need further relief in yields and the US dollar to build a stronger recovery.
-
-Read more:Falling Yields Fuel Rebound in Gold and Silver Despite Hot PPI
-
---------------------------------------------------
-
-Title : Gold and Silver Price Forecast: Dollar Strength Threatens Rebound
-Date  : 2026-10-29
-
-Gold (XAU)prices rebounded on Tuesday after marking a low at $3,975 last week as oil prices corrected lower due to hopes of peace in the Middle East. The correction in oil prices eased inflation concerns in the short term and triggered the rebound in gold prices.
-
-However, oil prices are again rising on Wednesday and the US dollar index remains strong. The strong rally in the US dollar index after marking a low at the support of the 101.45 level suggests that the rebound in gold might be limited.
-
-Moreover, the US Treasury yields are also consolidating around the 50-day SMA at the support of the 5% level. This suggests that the yields may create a rebound from the current level. I think that these conditions will likely keep gold under pressure in the short term.
-
-Silver (XAG) prices also rebounded towards the $54 level after forming support at the $52.66 level on Tuesday. Despite the rebound, the silver price still remains below the key level of $55. The market is now waiting for the Fed decision and core PCE price index data. In my view, a strong inflation reading may keep the expectation of rate hikes in the future high and limit rebounds in gold and silver prices.
-
-The daily chart for spot gold shows that the price rebounded from the strong support in the $3,950 to $4,000 area and gained nearly 1% on Tuesday. However, the price still remains below the 10-day SMA at $4,088. This indicates that the rebound may be limited in the short term.
-
-A break below $3,950 will open the way for quick drop towards the $3,800 area. This area is seen as strong support at the descending trend line that stretches from October 2025 highs.
-
-On the other hand, if the price recovers above $4,088 in the short term, it may rebound further towards the 50-day SMA near $4,280. As long as the price remains below $4,088 in the short term, the likelihood of downside break is high.
-
-The weekly chart for spot gold also shows that the price remains under pressure as it has formed a head and shoulders formation below the $5,600 level. A weekly close below $3,950 will activate the potential head and shoulders pattern and trigger strong drop towards $3,800. However, a break below $3,800 may push the price further towards the $3,500 area.
-
-The importance of $3,950 is also seen on the 4-hour chart, where the price rebounded from the support area. The immediate resistance is seen at the ascending trend line at the $4,088 level, which is also seen as resistance at the 10-day SMA. A break below $3,950 will indicate further downside. But a recovery above $4,088 may push the price further higher towards the $4,200 level.
-
-The daily chart for spot silver shows that the price has been consolidating below $55. The price remains at the upper boundary of the accumulation zone as seen in the chart below. A recovery above $55 may push the price back within the primary support zone between $ 55 and $ 60.
-
-As long as spot silver remains below $72, the price may consolidate further. But a break above $72 will likely confirm bottom and open the way for further upside towards the $90 level.
-
-The 4-hour chart for spot silver also shows that the price remains under bearish pressure despite the strong rebound yesterday. The price remains within the descending wedge pattern that stretches from January 2026 highs. The support of this wedge pattern lies in the $48 to $50 area. However, a recovery above $63 may break the wedge and trigger strong rally towards $72.
-
-Gold and silver prices still remain vulnerable in the short term despite the strong rebound from the key support levels. The strength in the US dollar, oil prices and US Treasury yields may limit the rebound in gold and silver in the short term. Gold must break above $4,088 to suggest further upside in the short term. But a break below $3,950 will open the way for further downside to $3,800.
-
-Silver price must recover above $60 and $64 to ease the bearish pressure and avoid deeper correction to $48-$50. The Fed decision on Wednesday and core PCE price index data on Thursday will likely provide further direction for the gold and silver prices.
-
-Read more:Metals Face Pressure Ahead of the Fed
-
---------------------------------------------------
-
-Title : Gold Price Forecast: Dow Ratio Warns of More Downside as Yields Rise
-Date  : 2026-10-29
-
-Gold (XAU)remains under pressure as U.S. Treasury yields rebound from key support at 5% and the risk of another rate hike by the Fed persists. The key support in gold is the $3,900 to $4,000 area. A break below this range will open the way for deeper correction in gold. Despite this correction, the structure for gold still remains bullish in the long term. The Dow to gold ratio and S&P 500 to gold ratio also suggest that gold prices may remain under bearish pressure in the short term. A reversal in these ratios may suggest a major bottom in the gold market.
-
-The gold price faces difficult mix of strong growth and high interest rates. The Federal Reserve maintained interest rates at the current range of 3.75%-4% in October. But two members voted for a rate hike. The Fed also said that the economy is growing well and inflation remains high.
-
-This strong growth in economy can support the stock market. This gives the Fed less reason to lower interest rates which can limit any recovery in gold in the short term.
-
-Treasury yields also show the same pressure. The chart below shows that the 10-year U.S. Treasury yield has produced a rebound from support in the 5% area after the Federal Reserve meeting. The strong structure and positive movements after the U.S.-Iran war suggest that Treasury yields may remain high in the short term.
-
-The chart below shows that two-year Treasury yields remain well above the target range of Federal Reserve. It is observed that when U.S. Treasury yields started to increase in 2015 and continued to surge higher to mark a high around 2018, the Federal Reserve started to increase rates.
-
-When U.S. Treasury yields dropped after 2018, the Federal Reserve reduced the target range to near 0.25% and maintained rates until 2022. Another increase in U.S. Treasury yields after the COVID-19 crisis resulted in the increase in interest rates towards 5.5%.
-
-Now, the Treasury yields have again surged after the U.S.-Iran war and remain well above the target range. If U.S. Treasury yields remain elevated and continue to rally above 5%, it will likely increase expectations of another increase in interest rates in the near future. The increase in Treasury yields and interest rates may keep gold prices under pressure.
-
-The latest financial conditions also show signs of stress in the market. The chart below shows that Chicago Fed National Financial Conditions Index has continued to drop since 2022 and remains negative. The index has created a rebound but still remains below average at â0.487.
-
-The St. Louis Fed Financial Stress Index also remains below zero in 2026. These readings suggest that financial conditions remain loose. This environment suggests that the demand for stocks remains high and reduces the demand for gold as a safe haven. A clear increase in the stress index will likely increase buying pressure on gold and create rebound against equities.
-
-The market is now waiting for the Q3 GDP data and the PCE price index report which are due today. If growth remains strong and inflation remains high, it may keep the risk of another increase in rates by the Fed. But soft inflation may create rebound in gold prices.
-
-I think that gold needs weak growth and the correction in real yields to form strong support in prices against stocks.
-
-The correlation between theDow Jones Industrial Averageand gold prices has been used to pinpoint major bottoms and tops in the gold market. The relationship between these two assets can be understood by using the Dow Jones to gold ratio in the chart below. It is observed that gold prices have produced three major peaks during the past five decades.
-
-Gold prices produced a major peak in 1980 at $873 when the Dow Jones to gold ratio hit a low near 0.99. Once the ratio started to accelerate higher after 1980, it produced a high at 44.84 in 1999. When the ratio produced a high, gold prices produced a major bottom and started to accelerate higher.
-
-This initiated the gold bull market of the 21st century. During this gold bull market, the Dow to gold ratio started to drop towards the support area and produced low at the 6.39 level in 2011. Once the ratio produced a low, gold prices formed a major peak at $1,921 in 2011 and started to correct lower. The correction in gold after 2011 created a rebound in the Dow to gold ratio to form a high in 2018.
-
-When the ratio produced a high, gold prices produced a major bottom again and started to surge higher. During this surge, gold produced another peak at $5,600 in 2026, when the ratio hit a low at 8.81.
-
-It is observed that the peak in 1999 and the rounding top formation from 2013 to 2024 in the ratio have produced strong bearish pattern. However, the ratio must break below the 8.81 level to initiate further downside. This analysis suggests that peaks in the ratio are correlated with major bottoms in the gold market.
-
-Now, the ratio has already produced a low at the important support of the ascending trend line that stretches from the 1980 lows. This suggests that the ratio may accelerate higher towards the neckline of the rounding top pattern at the 14.50-15 level.
-
-Once the ratio rebounds towards this resistance area, gold prices will likely remain under pressure before finding the next bottom. It is interesting to note that the market may be watching for a top formation in the ratio that may provide a case for the next major bottom in the gold market.
-
-The ratio of theS&P 500to gold is also very useful to pinpoint major bottoms and tops in the gold market. It is observed that the S&P 500 to gold ratio marked a high during 2000-2001, when gold produced a major low of the 21st century.
-
-The significant drop in the ratio from 5.47 in 2000 towards the low of 0.67 in 2011 suggests that the overall trend in the ratio remains bearish in the long term. This suggests that the long-term outlook for gold remains strongly bullish.
-
-The ratio then produced a rounding top pattern, similar to the top pattern in the Dow to gold ratio. This rounding top pattern extends from 2014 to 2025. However, the ratio rebounded above the neckline of the rounding top pattern in 2026 during the major correction in the gold market.
-
-Now, the ratio is moving toward the resistance of the rounding top pattern near the 2.0 level. Once the ratio reaches this level, it may increase the possibility of major bottom in the gold market.
-
-It is observed that when the ratio produced a peak at 2.45 in 2018, gold prices produced a major bottom and a major breakout. Similarly, when the ratio produced a peak at 2.49 in 2024, gold prices produced a major breakout and surged towards the record high of $5,600.
-
-When the ratio produced a low at 1.30 in 2026, gold prices produced a high and started to correct lower. Now, the market is watching for the next peak in the ratio to look for the next bottom in gold.
-
-Similarly, the gold to SPX ratio also suggests that there may be more room for gold to drop toward the support area. This can be seen in the symmetrical triangle formation extending from the high in the 1980s.
-
-The ratio produced a peak at the resistance of this triangle pattern at the 0.76 level in 2026, when gold prices produced a high at $5,600. Now, the ratio has broken below the red dotted trend line and is pushing towards support at the 0.45 level of the symmetrical triangle. Once the ratio hits the 0.45 area, it will increase the possibility of a bottom in gold and may create a strong rebound.
-
-From a technical perspective, the gold price is currently consolidating around the key level and looking for the next move. If the price can successfully break this key level, it may initiate deeper correction toward the key support areas.
-
-This key level is defined by the support of the ascending channel pattern that was previously broken in 2025. This ascending channel pattern stretches from the 1976 lows. If the gold price maintains support in the $3,900-$4,000 range and triggers a rally toward the $5,600 level, it will likely confirm major bottom in the long term.
-
-However, if the price breaks below the $3,900-$4,000 range, it will likely open the way for a further drop towards the $3,000-$3,500 range. The $3,000 level remains the long-term support of this bull market. This support is defined by the ascending trend line that stretches from the high in the 1980s and runs through the 2011 highs.
-
-As long as the gold price remains above the $3,000 level, it will likely form bottom and rally higher again towards new record highs. The formation of cup and handle patterns within this ascending channel pattern from August 2011 to February 2024 suggests that the overall price structure for gold remains strongly bullish.
-
-The strong growth in economy and persistent inflation may keep U.S. Treasury yields in positive territory. This may limit the recovery in gold. But weak growth and increase in market stress may provide support to gold prices.
-
-The key level to watch in gold is the range of $3,900 to $4,000. A break below this range may extend correction in gold towards the $3,000 to $3,500 area. This is considered support in the gold market in the long term. But if the price holds the current range, it may initiate a rebound higher.
-
-The Dow to gold ratio near 14.5 to 15 and the S&P 500 to gold ratio near 2.0 also remain important to watch for the next move in gold. I think that if these ratios form a top and start to drop, it will increase the possibility of major bottom in the gold market in the long term.
-
-Read more:Rebound at Risk as Treasury Yields Remain Near 5%
-
---------------------------------------------------
 
 Title : Gold and Silver Price Forecast: Silver Lags as Fed Hike Fears Grow
 Date  : 2026-10-30
@@ -21217,132 +20808,8 @@ Read more:More Downside Risk in Gold Before the Next Rally
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: VLADIMIR ZERNOV
-Articles in last 60 days: 146
+Articles in last 60 days: 142
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Title : NASDAQ Index, SP500, Dow Jones Forecasts â NASDAQ Retreats As Alphabet Dives 12%
-Date  : 2026-10-29
-
-SP500is losing ground as traders react to strong GDP data. GDP Growth Rate was +3.4% in the third quarter, compared to analyst forecast of +3.2%. The report indicated that economy continued to grow at a robust pace, increasing the probability of a rate hike at the next Fed meeting in December.
-
-Traders also had a chance to take a look at inflation data. PCE Price Index increased from 3.4% in August to 3.6% in September, in line with analyst estimates. Core PCE Price Index grew from 3% to 3.1%. The report has also met analyst expectations.
-
-Personal Income increased by +0.2% month-over-month in September, compared to analyst forecast of +0.3%. Personal Spending increased by +0.5%, below the analyst forecast of +0.6%.
-
-Initial Jobless Claims report indicated that 194,000 Americans filed for unemployment benefits in a week, compared to analyst forecast of +199,000. Job market remains in decent shape, which is another reason why Fed will likely raise rates in December.
-
-Traders also monitored the situation in the oil markets. Oil prices gained some ground as traders prepared for the potential restart of the war against Iran. However, the moves were not strong as bulls remained cautious amid uncertainty.
-
-Real estate and healthcare stocks were among the biggest gainers today amid sector rotation. Communication services and tech stocks found themselves under strong pressure. Basic materials stocks have also moved lower as precious metals markets suffered a strong sell-off.
-
-SP500 declined below the support at 7720 â 7730 and is trying to settle below the 50 MA at 7703. In case SP500 declines below the 50 MA, it will head towards the next support at 7615 â 7625.
-
-NASDAQis losing ground as traders react toAlphabetâs report. Alphabet is down by -12% as the report missed analyst estimates and showed that AI hurt traditional search business. Traders are worried that Alphabet spends too much money on AI, which cannibilizes companyâs traditional business.
-
-Currently, NASDAQ is trying to settle below the support level at 29,250 â 29,300. In case NASDAQ manages to settle below the 29,250 level, it will head towards the next support, which is located in the 28,850 â 28,900 range. RSI is in the moderate territory, so there is plenty of room to gain additional downside momentum in case the right catalysts emerge.
-
-Dow Jonesis losing ground amid broad pullback in the equity markets. The sell-off in Alphabet stock put significant pressure on the Dow Jones index.Caterpillar, which was down by -9.5%, was another big loser in the index today. The stock declined despite the better-than-expected earnings report.
-
-Dow Jones attempts to settle below the support at 52,300 â 52,400. If Dow Jones settles below the 52,300 level, it will head towards the next support, which is located in the 51,700 â 51,800 range.
-
-On the upside, a move above the 50 MA at 52,449 will push Dow Jones towards the resistance level at 52,800 â 52,900.
-
-For a look at all of todayâs economic events, check out oureconomic calendar.
-
---------------------------------------------------
-
-Title : Natural Gas, WTI Oil, Brent Oil Forecasts â Oil Moves Higher As Netanyahuâs Bloc Wins Israel Election
-Date  : 2026-10-29
-
-Natural gasis losing ground as traders focus on theWeekly Natural Gas Storage Report. The report showed that working gas in storage increased by +80 Bcf from the previous week, compared to analyst forecast of +75 Bcf.
-
-At current levels, stocks are -147 Bcf less than last year and +38 Bcf above the five-year average for this time of the year.
-
-Natural gas failed to settle above the support at $3.00 â $3.05 and pulled back towards the $2.90 level. in case natural gas settles below $2.90, it will head towards the support level at $2.80 â $2.83. RSI remains in the moderate territory, so there is plenty of room to gain momentum in the near term.
-
-On the upside, natural gas needs to climb above the $3.03 level to have a chance to gain upside momentum in the near term. In this case, natural gas will head towards the $3.10 level. A move above $3.10 will open the way to the test of the resistance at $3.25 â $3.28.
-
-WTI oilgains some ground as traders stay focused on the situation in the Middle East.
-
-According to final results of election in Israel, Prime Minister Netanyahuâs bloc secured 53 seats, while the main opposition bloc got 48 seats. Netanyahuâs victory is bullish for oil markets as he is extremely hawkish on Iran.
-
-Traders are trying to guess whether U.S. will restart the military operation against Iran after midterm elections. The market believes that the risk of strikes against Iran is high. However, bulls are not ready for big moves as any sign of serious negotiations between U.S. and Iran may lead to a sell-off.
-
-From the technical point of view, WTI oil continues its attempts to settle above the resistance level at $100.50 â $101.00. In case WTI oil manages to stay above the $101.00 level, it will head towards the $104.00 level. A move above $104.00 will push WTI oil towards the next resistance at $106.00 â $106.50.
-
-On the support side, WTI oil needs to settle back below the psychologically important $100.00 level to have a chance to gain downside momentum in the near term. In this case, WTI oil will head towards the support at $96.50 â $97.00.
-
-Brent oilremains stuck near the resistance level at $114.50 â $115.00 as traders wait for news from the Middle East. Some reports indicate that U.S. is ready to strike Iran after midterm elections, but itâs impossible to verify whether such reports are based on true knowledge.
-
-If Brent oil settles above the $115.00 level, it will head towards the next resistance level, which is located in the $119.50 â $120.00 range. A move above the $120.00 level will indicate that the market has started to price in a major war in the Middle East.
-
-If youâd like to know more about how commodity markets work, please visit oureducational area.
-
---------------------------------------------------
-
-Title : Gold (XAUUSD), Silver, Platinum Forecasts â Gold Retreats As U.S. GDP Growth Rate Exceeds Estimates
-Date  : 2026-10-29
-
-Goldis losing ground as traders focus on strong economic data from the U.S. and bet that Fed will raise rates in December.
-
-GDP Growth Rate was +3.4% in the third quarter, compared to analyst forecast of 3.2%. The report showed that U.S. economy continued to grow at a robust pace.
-
-Yesterday, Fed left the federal funds rate unchanged despite inflation risks. During the press conference, Fed Chair Warsh said that the move was not influenced by upcoming midterm elections.
-
-Anyway, traders believe that Fed will be forced to raise rates in December due to high oil prices and strong economy. Accoring to FedWatch Tool, the probability of a rate hike at the next meeting is 79.6%. At this point, the market believes that Fed will also raise rates in March 2027.
-
-Interestingly, Treasury yields moved lower despite worries about potential rate hikes from the Fed. The yield of 2-year Treasuries declined towards the 4.66% level, while the yield of 10-year Treasuries pulled back below the psychologically important 5.00% level. Iâd note that falling Treasury yields did not provide support to gold markets in todayâs trading session.
-
-U.S. dollar pulled back against a broad basket of currencies as forex traders focused on falling Treasury yields. Weaker dollar is bullish for dollar-denominated commodities as it makes them cheaper for buyers who have other currencies. However, dollarâs pullback did not provide support to gold as traders focused on longer-term Fed policy outlook.
-
-Today, traders also focused on ECB Interest Rate Decision. The European Central Bank left the interest rate unchanged, in line with analyst expectations. ECB also signaled that it could raise rates at the next meeting in December.
-
-Currently, gold is trying to settle below the support level at $4000 â $4020. In case this attempt is successful, gold will head towards the next support, which is located in the $3890 â $3910 range. RSI is in the moderate territory, so there is plenty of room to gain momentum in case the right catalysts emerge.
-
-Silveris losing ground as gold/silver ratio climbed towards the 77.00 level. If gold/silver ratio settles above 77.00, it will head towards the 78.00 level, which will be bearish for silver.
-
-From the technical point of view, silver attemtps to settle below the support at $51.00 â $52.00. If silver manages to settle below the $51.00 level, it will head towards the next support at $47.00 â $48.00. RSI has recently moved into oversold territory, but there is enough room to gain downside momentum in the near term.
-
-Platinumis losing ground amid broad pullback in precious metals markets. Palladium prices are down by -1.2%, which is bearish for platinum.
-
-The nearest support level for platinum is located in the $1440 â $1460 range. A successful test of this level will open the way to the test of the next support at $1350 â $1370.
-
-If youâd like to know more about how to trade gold and silver, please visit oureducational area.
-
---------------------------------------------------
-
-Title : U.S. Dollar Pulls Back Despite Strong GDP Data: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY
-Date  : 2026-10-29
-
-U.S. Dollar Index is losing ground as traders stay focused on yesterdayâs Fed decision and react to GDP Growth Rate report.
-
-The report indicated that GDP Growth Rate was 3.4% in the third quarter, compared to analyst forecast of 3.2%.
-
-Traders also had a chance to take a look at the PCE Price Index report, which is Fedâs preferred inflation gauge. PCE Price Index increased from 3.4% in August to 3.6% in September, in line with analyst estimates.
-
-EUR/USDgained ground as traders focused on ECB Interest Rate Decision. The European Central Bank left the interest rate unchanged at 2.65%, in line with analyst estimates.
-
-ECB President Christine Lagarde would leave the ECB on February 7, nine months before her term was scheduled to end. Most likely, the EU is trying to hedge against a potential win of Marine Le Pen in French presidential elections in 2027. Her successor will be chosen later.
-
-GBP/USDrallied as traders reacted to U.S. economic reports and focused on ECB decision.
-
-From the technical point of view, GBP/USD climbed above the 50 MA at 1.3352 and moved towards the resistance level at 1.3385 â 1.3400. This resistance level has been tested many times and proved its strength. In case GBP/USD manages to settle above the 1.3400 level, it will head towards the next resistance, which is located in the 1.3485 â 1.3500 range.
-
-USD/CADis losing ground despite the strong pullback in precious metals markets. Gold is down by -1.2%, while silver pulled back by -3%. Other commodity-related currencies are mixed in todayâs trading session.
-
-Currently, USD/CAD is trying to settle below the support level at 1.3985 â 1.4000. In case this attempt is successful, USD/CAD will head towards the next support at 1.3900 â 1.3915.
-
-On the upside, USD/CAD needs to climb back above 1.4000 to have a chance to gain upside momentum in the near term. In this case, USD/CAD will head towards the 50 MA at 1.4032. A move above the 50 MA will open the way to the test of the resistance level at 1.4070 â 1.4085.
-
-USD/JPYremains stuck near key resistance at 158.00 â 158.50 as traders focus on the weaker-than-expected Consumer Confidence report from Japan. The report showed that Consumer Confidence declined from 35.4 in September to 35.0 in October, compared to analyst forecast of 35.1.
-
-The Japanese yen did not show strong reaction to Fed decision. Traders are waiting for BoJ interest Rate Decision, which will be released tomorrow. Analysts expect that BoJ will leave the rate unchanged at 1.25%.
-
-If USD/JPY manages to settle above the 158.50 level, it will head towards the resistance at 160.00 â 160.50. RSI is in the moderate territory, so there is plenty of room to gain momentum in the near term. Iâd note that traders should be prepared for fast moves when BoJ releases its Interest Rate Decision.
-
-If youâd like to know more about how to trade forex, please visit oureducational area.
-
---------------------------------------------------
 
 Title : NASDAQ Index, SP500, Dow Jones Forecasts â NASDAQ Dives As Intel Collapses 31%
 Date  : 2026-10-30
