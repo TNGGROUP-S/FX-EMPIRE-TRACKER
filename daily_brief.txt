@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 29, 2026 — 12:15
+Generated: December 29, 2026 — 22:06
 Articles from: 2026-10-30 to today
 ======================================================================
 
@@ -3899,7 +3899,7 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: CHRISTOPHER LEWIS
-Articles in last 60 days: 175
+Articles in last 60 days: 179
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold Price Forecast â Gold Drops Below $4000
@@ -8835,9 +8835,135 @@ Reuters reported that money markets were pricing in at least 2 further Federal R
 
 --------------------------------------------------
 
+Title : Natural Gas Price Outlook: Gas Plummets as Weather Doesnât Cooperate
+Date  : 2026-12-29
+
+For the Henry Hub contract, the latest international development concerns the destination of liquefied natural gas rather than temperatures in the United States. Europe is approaching an important deadline in its plans to eliminate Russian gas imports. The implications for American natural gas depend on the ability of U.S. terminals to deliver more cargoes, not simply the disappearance of one massive source of energy supply.
+
+According to theCouncil of the European Unionâs phase-out timetable, the prohibition affecting existing long-term Russian LNG contracts takes effect January 1. Restrictions on pipeline gas under long-term contracts generally take effect later in the year. Short-term contracts have already been subject to earlier restrictions.
+
+Reuters reported yesterdaythat Russian Deputy Prime Minister Alexander Novak said cargoes previously supplied to Europe would be redirected starting next year. The remarks establish an announced intention not to verify replacement shipments. That distinction has important consequences for global gas prices. If Russian LNG is sold into another region, part of the worldwide supply remains available, albeit through a different trade route. Europe may compete more aggressively for cargoes from other exporters, while the markets receiving Russian gas could have less need for alternative supplies.
+
+Related guide:Why And How To Trade Commodities: A Complete Introduction
+
+TheEIAâs December Short-Term Energy Outlook, published December 8 with a December 3 forecast cutoff, puts U.S. liquefied natural gas exports at an estimated 17.7 billion cubic feet per day for 2026 and projects 19.2 billion cubic feet per day next year. For a domestic natural gas trader, rising exports represent additional demand only to the extent that more gas is actually purchased and delivered to liquefaction plants. An American terminal already operating near its physical limit cannot export substantially more simply because European importers are prepared to pay higher prices.
+
+There is some scope, though, for additional capacity. TheDepartment of Energyâs Corpus Christi authorization, announced earlier in December, allows Cheniereâs facility to export up to another 0.69 billion cubic feet per day. The authorized volume is not a verified increase in actual exports, but it does give Cheniere the ability to expand its exports.
+
+The production side cannot be ignored. The same EIA outlook projects dry natural gas output rising from 113.21 billion cubic feet per day in 2026 to 118.68 billion cubic feet per day next year. The additional production would exceed the forecast increase in exports, although domestic consumption and other routes, pipeline trade and storage, will also affect the balance.
+
+TheClimate Prediction Centerâs December 28 afternoon forecastcontinues to favor above-normal temperatures across the contiguous United States for January 3 to January 7 and January 5 through January 11. In the absence of a colder shift, winter heating demand will more likely than not be less supportive than usual. The forecast is probabilistic, not a measurement of actual consumption.
+
+The European deadline should therefore be viewed as a structural development that could influence U.S. LNG demand, while weather and available production remain important for near-dated Henry Hub contracts.
+
+The price action has been absolutely miserable to kick off the trading session
+
+As we find ourselves rolling over into February, there has been a significant drop. A gap of almost 8% to the downside has been seen, and we now find ourselves pressuring significant support.
+
+This time of year, I still favor buying, but quite frankly, there has been nothing on this chart to suggest that is how we should be behaving. Ultimately, it is a little bit too negative at this point to start shorting, but if we do get some type of support, perhaps around the $2.60 level, then it may open up the possibility for a short-term buying opportunity.
+
+This winter so far has been an absolute disaster for natural gas bulls.
+
+This article is for information only and is not investment advice. Trading CFDs, forex, stocks and cryptocurrencies carries a high risk of losing money; past performance is no guide to future results.
+
+--------------------------------------------------
+
+Title : What I Am Watching Today: EUR/USD, USD/CHF, USD/CAD, and Copper
+Date  : 2026-12-29
+
+Thefirst chartIâm looking at is the euro against the US dollar. We can see that we did rally a little bit early during the trading session here on Tuesday, but we continue to see downward pressure. U.S. yields continue to rise, which, of course, is a big part of the story right now.
+
+But itâs also worth noting that we do have a couple of things coming up worth watching. TheSpanish Statistics Office December 15 releaseshowed annual national consumer inflation falling from 4.9% in October to 4% in November, with core inflation falling from 3.1% to 2.6%, while a harmonized measure declined to 4.1%.
+
+The Spanish release theirnext inflation estimate tomorrowand will give us more input as to what the European Central Bank may or may not have to do. Meanwhile, Yannis Stournaras, the ECB policymaker, on Christmas Eve did tell Reuters that apause at the next meetingis highly likely, and you are seeing that priced in here.
+
+Wednesday has theFOMC minutes at 2 p.m.Eastern Standard Time coming from the United States. It will more likely than not show more of a hawkish tinge to it, so I am more than willing to fade short-term rallies. The 1.06 level underneath is support at the moment. Weâll have to see whether or not we can get through there, but we are pressing lower and lower. I fade rallies going forward.
+
+TheSwiss National Bankâs December quarterly bulletinreveals a huge difference between thefrancâs performance against its 2 major counterparts. Between the September monetary policy assessment and mid-December, the currency strengthened by 1.1% against the euro but weakened by 4% against the U.S. dollar.
+
+The Swiss National Bank traced part of the francâs autumn strength to concerns about French government finances, so that is but a blip on the radar. The markets are paying attention to the Swiss National Bankâs data portal, updated Monday, showing domestic banksâ sight deposits at approximatelyCHF435 billionfor the week ending Christmas. This is influenced by liquidity operations and the like. Itâs not necessarily money flying into Switzerland for safe-haven demand.
+
+TheSwiss policy rate remains at 0%, and theFederal Reserve is between 4% and 4.25%. I have no qualms whatsoever about buying dips here.
+
+The U.S. dollar is rallying against the Canadian dollar during the early part of the Tuesday session after testing that crucial 1.4350 level.Statistics Canadaâs payroll report, released on December 23, showed payroll employment increasing by 14,400 in October following a gain of 22,000 in September. Over the year, employment has risen by 0.7%.
+
+Itâs less encouraging for the consumer economy because of the composition of these numbers, though. Health care and social assistance added 7,800 positions. Public administration added 5,000, so it does not show strength per se.
+
+TheBank of Canadaâs December deliberations, published on the 23rd, acknowledged relatively soft labor conditions despite November improvements. The next rate announcement is January 27 for both of these currencies. The Canadian economy needs a sustained improvement in private-sector hiring. Right now, the carry trade still favors the U.S. dollar. I look at this dip as a potential buying opportunity.
+
+And finally, copper has a new wrinkle to supply during the last 24 hours. Peru is introducing emergency electricity measures as the country prepares for unusually high temperatures associated with El NiÃ±o.
+
+Supreme Decree 034-2026-EM, published 36 hours ago, declares a national emergency for the electrical system from January 1 through May 31 next year. Itâs intended to maintain the continuation of electrical supply during periods of elevated demand and potential system stress.
+
+This matters to copper because Peruâs mine output was already pretty uneven before this emergency. The Peruvian state news agency Andina reported on Christmas Eve, citing Ministry of Energy and Mines statistics, that October output reached 227,240 tons of contained copper, up 3% from September but down 8.5% from October 2025.
+
+In other words, production is slipping. January-to-October production slipped 0.9% to2.28 million tons. This doesnât necessarily mean that mines are closing, but what it does do is put more pressure on supply.
+
+Chile is still a place to watch as well, and theShanghai Metals Market briefingtoday indicated weakness in Chinese futures overnight despite tight immediate supply. Pay attention to Chinese manufacturing. It has been slipping into contraction as of late, but it is improving. So those will be worth watching as well.
+
+From a technical analysis standpoint, I still like the idea of buying dips as we build this base. These are very short-term trades, though.
+
+--------------------------------------------------
+
+Title : Silver Outlook: Rising Stocks, Weaker Output Cloud Demand Signals
+Date  : 2026-12-29
+
+New American wholesale inventory data suggests thatsilverâs industrial demand story deserves a bit of distinction between goods already produced and the need to manufacture additional goods. An increase in stocks at a distributor does not necessarily indicate stronger final demand.
+
+The Census Bureauâs Advanced Economic Indicators report, released December 28, estimated overall merchant wholesale inventories at$1.028 trillionin November. The accompanyingdetailed inventory tableshows a considerably different pattern underneath the total. Durable goods inventories increased 1.1% from October, while non-durable goods inventories fell 1.2%.
+
+Durable wholesale stocks were estimated at $647 billion, compared to $640.5 billion in October and $585.7 billion one year earlier. These values are preliminary and adjusted for seasonal effects and trading-day differences, but not for changes in price. They therefore cannot be interpreted as a 10.6% increase in the physical quantity of goods held over the year.
+
+The distinction is important for industrial silver because much of the metal consumed in manufacturing becomes part of finished equipment or components. An electronics wholesaler with substantial inventory may be able to meet new retail orders without ordering more products from manufacturers. That can delay the eventual demand follow-through.
+
+On the other hand, businesses may intentionally build inventories ahead of anticipated demand. The Census report measures stocks at the wholesale stage, not the intention behind those stocks. It covers many products that use little or no silver and provides no real direct measurement of metal content, but it does give the backdrop of business.
+
+The Federal Reserveâs December 16Industrial Production Reportprovides another relevant measure. November manufacturing production declined 0.2% from the preceding month. Within durable manufacturing, production decreased 0.6%, including declines in computers, electronics, and electrical equipment, all of which are relevant for the silver market.
+
+The production figures and wholesale inventories describe different stages of the supply chain. The rise in durable stocks occurred alongside weaker domestic durable manufacturing output. Imports, earlier production, changes in prices, and the timing of sales can all contribute to that relationship.
+
+The useful question for the upcoming month will be whether rising wholesale stocks are followed by stronger sales and a new round of factory orders, or instead by an effort to reduce inventory. In the latter case, demand for newly manufactured components could weaken even if sales of goods already in stock remain reasonable.
+
+The Silver Instituteâs November 12 Industry Assessment Forecast expects that 2026 industrial silver use outside photovoltaics will rise4.5%. The same research anticipates weaker overall industrial consumption as solar manufacturers are starting to use less silver per product and pursue substitutes for that metal. These are industry estimates for the year, not measured demand from todayâs market.
+
+A recovery in factory orders would therefore have implications for the metal that depend on which industries are responsible. Higher electrical and electronic component output could support demand, whereas other products may not.
+
+Early on Tuesday,Reuters reportedthat silver has been participating in broader precious-metals rebounds, but this is not improved evidence of industrial purchasing. The upcoming Census report on December inventories is scheduled for January 27, 2027. Until more detailed sales and output data become available, the latest wholesale numbers are a reason to monitor restocking rather than ensure that industrial demand is accelerating.
+
+Related guide:What Really Drives Gold, Silver, and Precious Metals Prices: A Comprehensive Guide
+
+Silver did rally early in the session, but weâve seen it give back quite a bit of the gains. Ultimately, silver looks as if it is more or less consolidating in this area, with a massive support level below at the $40 level and a major ceiling above near the $44 level. I suspect that silver remains somewhat sideways for the time being.
+
+This article is for information only and is not investment advice. Trading CFDs, forex, stocks and cryptocurrencies carries a high risk of losing money; past performance is no guide to future results.
+
+--------------------------------------------------
+
+Title : Gold Gives Back Early Gains as Rising Rates Put $3,500 in Focus
+Date  : 2026-12-29
+
+Markets attracted a little bit of buying early on Tuesday after the weakness that we had seen on Monday. The market is trying to rally, based partly on the U.S. dollarâs advance slowing down andbargain huntingahead of the new year. This offers an explanation for the short-term recovery, but it has not been able to sustain any type of turnaround.
+
+The Treasury market will give us a useful way of judging the durability of such a recovery. The U.S. TreasuryâsDecember 28 real yield curveput the 5-year real yield at 2.7%, the 10-year at 2.87%, and the 30-year at 3.27%. The 10-year reading was unchanged from Christmas Eve.
+
+The level across maturities will matter because investors considering gold do not necessarily operate on the same time horizon. Someone deciding between bullion and inflation-protected government securities over several years has a much different opportunity cost from a short-term futures trader. The positive inflation-adjusted yields available across the curve help explain why a cheaper gold price is not by itself sufficient to make bullion more attractive to all investors.
+
+The investor who owns bullion instead of an inflation-protected Treasury security forgoes that income and takes the risk of price movement. On the other hand, gold is not someone elseâs debt obligation, and it does not have the same exposure to changes in bond yields as a long-duration security will. It can therefore have a role that differs from the role of a Treasury portfolio. The two assets do not necessarily substitute for each other.
+
+The most recent completed monthly global fund-flow figures give a useful starting point for measuring gold-investor sentiment. The World Gold CouncilâsDecember 8 report on November ETF flowsrecorded net withdrawals of $1.6 billion and a reduction of 21 tons in the physical gold held by the funds it tracks. Nevertheless, aggregate holdings were still higher by 225 tons since the start of the year.
+
+These numbers cover November and not December. There is also an important distinction between redemptions and a fall in the value of assets under management. The dollar value of fund assets is influenced by the market price of metal. Holdings measured in tons are more revealing than the monetary value.
+
+The December flow report, when it becomes available, will help answer whether investors have begun rebuilding positions. Until then, this morningâs reported buying cannot be interpreted as confirmation of anything changing. In fact, we have seen the market give that back rather quickly.
+
+TheDecember 9 FOMC decisionraised the federal funds target range to between 4% and 4.25%. Minutes from that meeting are due tomorrow, according to the timetable given by the Federal Reserve. They may affect expectations for subsequent decisions, but they describe a meeting that has already taken place. Quite frankly, I am not looking for any type of shock.
+
+The price action has been somewhat anemic during the early part of the trading session on Tuesday, as we did try to rally but gave those gains back rather quickly. By doing so, gold has reasserted its overall malaise, and with rates rising early in the session, it does make a certain amount of sense that it may only be a matter of time before gold goes searching for that $3,500 support level.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 134
+Articles in last 60 days: 137
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold Price Forecast: Mass Liquidation Puts $3,886â$3,708 in Play
@@ -15843,6 +15969,169 @@ A sustained move back below the 50-day moving average will weaken my outlook. If
 A trade through the minor bottom at 27577.75 will change the minor trend to down and shift momentum to the downside.
 
 More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise
+Date  : 2026-12-29
+
+With thedollarbreaking higher andTreasury yieldsrising, spot silver was forced to give back some of its gains from earlier in the day when the dollar stalled.
+
+The combination of the dollar moving higher and Treasury yields staying close to their highs has put silver in a difficult position, with both dollar buyers and Treasury yields working against it.
+
+TheDollar Indexgained 0.37% to 106.816 and took out the recent top at 106.650. The index had been trading below this level for the past few sessions.
+
+This is significant for silver as a higher dollar tends to be negative for the metal. Silver did get some relief when the dollar stalled, but now that the dollar is breaking higher, silver does not have that support anymore.
+
+The key thing to watch here is if dollar buyers can maintain the market above 106.650. If they can, then this could continue to be a problem for silver. If the market falls back below 106.650, then it will show that the break is not gaining strength and silver buyers could have another chance.
+
+The10-year Treasury yieldmoved up to 5.103% before falling back to 5.064%. It is still up almost four basis points for the session.
+
+The30-year yieldwas up more than three basis points to 5.462%. Thetwo-year yieldwas up to 4.864% after hitting 4.895% during the session.
+
+Higher Treasury yields are generally negative for silver as they provide a better return for investors who want to invest in interest-bearing assets. This increases the opportunity cost of holding silver, which does not pay interest.
+
+The fall in the 10-year yield from its high could provide some relief for silver buyers, but the yield is still above 5%.
+
+If the yield moves back above 5.083%, then it will show that bond sellers are continuing to push. A bigger drop in yields could provide some relief for silver, though a weaker dollar could also help silver buyers make a stronger case.
+
+Another area for silver traders to watch is Treasury supply. The auctions for the two-year and five-year notes on Monday came in at higher yields than expected, showing weaker demand.
+
+The $44 billion seven-year auction on Tuesday will show if buyers require another concession. If demand is weak, then this could push yields higher. A better auction could be helpful for the bond market.
+
+The next big event for the dollar, Treasury yields and silver will be the Fed minutes on Wednesday. The Fed increased its benchmark rate to 4.00%â4.25% in December and indicated that there would be at least two more increases in 2027.
+
+TheCME FedWatch toolpreviously indicated an 85% probability of a quarter-point increase in January, up from 82.7% the previous day. So there is already a strong expectation of another increase, and the focus is now on what happens after that.
+
+If theFed minutesreinforce the case for more tightening, then silver could remain under pressure. However, if there is any indication of disagreement on further increases, then this could provide some relief for silver, especially if Treasury yields and the dollar fall.
+
+Spot silveris trading lower late in the session on Tuesday after reversing earlier gains. The market has fallen back below the short-term retracement zone at $42.75 to $41.67, shifting my near-term bias to the downside.
+
+The main trend is down according to the daily swing chart. A trade through $47.29 will change the main trend to up. Taking out $38.20 will signal a resumption of the downtrend.
+
+The minor trend is also down. Taking out $43.62 will change the minor trend to up. A trade through $43.83 will reaffirm the minor trend. Taking out the minor bottom at $40.71 will signal a resumption of the downtrend on the minor swing chart.
+
+The short-term range is $38.20 to $47.29. Spot silver is trading below its retracement zone at $42.75 to $41.67, making the zone resistance.
+
+The intermediate range is $53.73 to $38.20. Its retracement zone at $45.97 to $47.80 is the next major upside target. It stopped the recent rally at $47.29, forming a main top in the process. Also inside this area is the 61.8% retracement of the all-time high at $46.48 and the 50-day moving average at $46.93.
+
+With both the main and minor trends down and silver trading below the short-term retracement zone, my near-term bias is bearish.
+
+My downside bias will strengthen if sellers take out the minor bottom at $40.71. This would reaffirm the minor downtrend and could lead to a test of the main bottom at $38.20. A trade through $38.20 will reaffirm the main downtrend.
+
+My bearish outlook will weaken if buyers recover the short-term 61.8% level at $41.67. A sustained move over the 50% level at $42.75 would be another sign of strength, with todayâs high near $42.96 the next level to watch.
+
+Taking out the minor tops at $43.62 and $43.83 would turn the minor trend up and shift momentum to the upside. This could open the door to a rally into the intermediate retracement zone at $45.97 to $47.80, including the 50-day moving average at $46.93.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Nasdaq 100: Tech Selling, Rising Treasury Yields Pressure Stocks
+Date  : 2026-12-29
+
+The Nasdaqâs second straight decline has left buyers with a problem: Treasury yields are rising while selling continues in the technology stocks that could help lead a rebound.
+
+TheNasdaq Compositefell 0.5% on Tuesday, while theS&P 500lost 0.4%. TheDowwas down 67 points, or 0.1%, holding up better than the tech-heavy index.
+
+The10-year Treasury yieldrose about two basis points to 5.056%, keeping it above 5%. That puts pressure on stock valuations as investors weigh returns available in the bond market against the outlook for technology companies.
+
+Alphabetshares fell nearly 1% after Google said an attacker stole copies of code from two Gemini artificial intelligence models over Christmas. The decline extended Mondayâs losses in the stock.
+
+The selling reached beyond Alphabet.Micron Technologydropped more than 2%,Intellost nearly 2% andOraclefell more than 1%.
+
+Technology shares also weighed on Wall Street Monday, whenAppleandIBMdeclined and Alphabet andMeta Platformseach lost about 1%. Tuesdayâs losses show buyers have yet to step in across the group, even as the broader market approaches the end of the year.
+
+Traders are also watching legislation tightening controls on advanced AI chip exports. President Donald Trump said Sunday that he would allow the bill to become law without his signature. China-linked technology shares fell Monday, including a nearly 4% decline inBaidu.
+
+Melissa Brown of SimCorp said the chip legislation could keep technology stocks in focus for months.She also questioned whether the conditions were in place for a year-end rally, citing the latest inflation reading and Wednesdayâs release of the Federal Reserveâs December meeting minutes.
+
+The U.S. strike on Cuba has added another source of uncertainty. The stock market will be closed Friday for New Yearâs Day.
+
+March E-mini Nasdaq-100 Index futuresare lower at mid-session Tuesday as prices continue to consolidate on the strong side of the 50-day moving average.
+
+The main trend is up according to the daily swing chart. A trade through the minor top at 28389.50 will signal a resumption of the uptrend. The main trend will change to down on a trade through 25811.50.
+
+The minor trend is also up. Taking out the minor bottom at 27577.75 will change the minor trend to down. It will also shift momentum to the downside.
+
+The market is currently trading on the strong side of its long-term retracement zone at 27877.75 to 26911.00, making it support.
+
+The intermediate-term range is 31974.00 to 25247.75. Its retracement zone at 28611.00 to 29404.50 is resistance.
+
+Thecash Nasdaq-100 Indexis lower at mid-session Tuesday, but remains on the strong side of its 50-day moving average.
+
+The main trend is up according to the daily swing chart. A trade through the recent top at 28118.45 will signal a resumption of the uptrend. A trade through the main bottom at 25725.86 will change the main trend to down.
+
+The minor trend is also up. A trade through the minor bottom at 27290.38 will change the minor trend to down and shift momentum to the downside.
+
+The index is trading above the 50-day moving average at 27586.54, making it support. The 200-day moving average at 28332.87 is resistance.
+
+The intermediate range is 31361.37 to 24910.48. Its retracement zone at 28135.93 to 28897.13 is resistance. The 200-day moving average falls inside this zone.
+
+My outlook is bullish because the index is trading on the strong side of the long-term retracement zone at 27877.75 to 26911.00 and the 50-day moving average at 27962.13. More importantly, both the main and minor trend indicators are trending up.
+
+Taking out the current minor top at 28389.50 will strengthen my upside bias. However, the market could still face headwinds at the intermediate retracement zone at 28611.00 to 29404.50, including the 200-day moving average at 29027.91. The intermediate 61.8% level at 29404.50 could be the trigger point for an acceleration to the upside.
+
+My bias will weaken on a sustained move under the 50-day moving average at 27962.13 and the long-term 50% level at 27877.75. My outlook could turn bearish if the minor bottom at 27577.75 fails to hold. This could shift momentum to the downside and could lead to a test of the long-term 61.8% level at 26911.00.
+
+My outlook is bullish while the main and minor trends are up and the index holds above the 50-day moving average. Taking out 28118.45 will strengthen my upside bias, but buyers will still have to overcome the 50% level at 28135.93 and the 200-day moving average at 28332.87.
+
+My bias will weaken on a sustained move below the 50-day moving average at 27586.54. Taking out the minor bottom at 27290.38 will change the minor trend to down and could shift momentum to the downside. The next marked support zone is 26514.47 to 26135.92.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Gold News: Dollar Pauses, but 10-Year Yield Above 5% Keeps Buyers in Check
+Date  : 2026-12-29
+
+Goldis struggling to hold a rally Tuesday even with theU.S. dollartaking a break. The bigger problem for buyers is the Treasury market, where the10-year yieldremains above 5% and traders are pricing in anotherFederal Reserve rate hike in January.
+
+The dollarâs pause has given gold some breathing room after its sharp decline this year. But a pause is not the same as a breakdown. The dollar is still close to its recent highs. At the same time, higher Treasury yields are giving investors a reason to hold bonds instead of gold.
+
+That leaves gold buyers facing two problems. The dollar has not fallen enough to offer much relief, and the bond market is still rewarding investors for holding interest-bearing assets.
+
+The10-year Treasury yieldrose to 5.06% Tuesday after climbing more than two basis points. The 30-year yield also gained more than two basis points to 5.46%, while the two-year yield edged up to 4.87%.
+
+The 10-year yield chart shows a high of 5.103% for the session before it pulled back to 5.06%. The move took it above the marked 5.083% level, but the yield had slipped back below that level at the time of the chart. A sustained move above it would be a sign that bond sellers are pressing again.
+
+For gold, the issue is whether yields can keep climbing or start to retreat. Higher yields raise the opportunity cost of holding gold, which pays no interest. A pullback in yields could give gold buyers room to push back, but a yield near 5% still presents competition.
+
+Treasury supply is also on the radar. Mondayâs two-year and five-year note auctions sold at higher yields than expected, a sign of softer demand. Traders will watch Tuesdayâs $44 billion seven-year auction to see whether buyers demand another concession.
+
+TheDollar Indexwas near 106.407 on the supplied chart, just below its recent top at 106.650. It remains well above the 50-day moving average at 103.910.
+
+The dollar has stopped advancing for now, but it has not given up much ground. That matters for gold because a stronger dollar makes the metal more expensive for buyers using other currencies.
+
+A move through 106.650 could put fresh pressure on gold. If the dollar starts to retreat instead, gold buyers may get some relief. Tuesdayâs pause alone has not been enough to produce a sustained gold rally.
+
+Wednesdayâs Fed minutes are the next major test. The central bank raised its benchmark rate to 4.00%â4.25% in December and signaled at least two more increases in 2027.
+
+The suppliedCME FedWatch snapshotputs the probability of a January quarter-point hike at 85%, up from 82.7% the previous day. That expectation helps explain why yields and the dollar remain firm.
+
+If the minutes reinforce the case for further tightening, gold could remain under pressure. Signs of disagreement over additional hikes could give buyers a reason to challenge that view, particularly if Treasury yields and the dollar retreat with it.
+
+Spot goldis slightly lower on Tuesday after giving back earlier gains as traders continue to test the retracement zone at $3625.07 to $3578.28.
+
+The main trend is down according to the daily swing chart. The main trend will change to up on a trade through the December 9 swing top at $3854.38. A trade through $3567.93 will signal a resumption of the downtrend.
+
+The minor trend is also down. The series of lower minor swing tops at $3747.66, $3719.30 and $3662.57 suggests the minor trend is controlling the downside momentum. A trade through $3662.57 will change the minor trend to up and could shift momentum to the upside.
+
+The intermediate range is $3426.80 to $3854.38. The market is currently testing the lower boundary of its retracement zone at $3625.07 to $3578.28.
+
+Potential long-term support is the 50% level at $3526.83 to the closing price reversal bottom at $3426.80.
+
+The current short-term range is $3854.38 to $3567.93. If the minor trend changes to up then its retracement zone at $3695.64 to $3725.77 will become the next upside target area.
+
+Additional retracement zone resistance is $3787.76 to $3872.94. Inside this zone is the 50-day moving average at $3803.67.
+
+With both the main and minor trend indicators down and spot gold firmly positioned on the weak side of the 50-day moving average at $3803.67, my near-term bias is to the downside.
+
+My bearish outlook will strengthen if the swing bottom at $3567.93 fails to hold as support. This would open the door to a further decline into the potential support zone formed by the long-term 50% level at $3526.83 and the closing price reversal bottom at $3426.80.
+
+My downside bias will weaken if traders can recover the intermediate 50% level at $3625.07. It could change to bullish if $3662.57 is taken out, but the market is still likely to face headwinds until there is a sustained move over the 50-day moving average at $3803.67.
+
+If youâd like to know more about how totrade gold, please visit our educational area.
 
 --------------------------------------------------
 
