@@ -1,12 +1,12 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 29, 2026 — 02:52
+Generated: December 29, 2026 — 12:15
 Articles from: 2026-10-30 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: ARSLAN ALI
-Articles in last 60 days: 105
+Articles in last 60 days: 107
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold (XAUUSD) & Silver Price Forecast: Split Fed Keeps December Hike Alive, Can Gold Hold $4,024?
@@ -2985,6 +2985,56 @@ On the daily chart,goldis testing the $3,595 to $3,597 area, where S1 meets the 
 A daily close below $3,595 can open $3,503.24, then $3,423.46, near the late-November low. The slight bearish lean holds below $3,701.71, where the pivot point lines up with the 38.2% level, and a close above it would invalidate the view.
 
 I would treat the sharp rejection at the falling trendline from the December 10 high as a warning for buyers.Silvertrades near $41.91 on the 4-hour chart inside a narrowing triangle, with the 50-period moving average just overhead and the 200-period well above. RSI near 48 has slipped back to its signal line. Support at $40.82, where S1 meets the rising trendline from the late-November low, is the level that matters: a 4-hour close below it would turn the slight bearish lean bearish and open $39.56. On the upside, only a break above the $43.48 pivot point and the triangle would cancel the lean.
+
+--------------------------------------------------
+
+Title : US Dollar Price Forecast: DXY Eyes 106.65 as EUR/USD Tests 1.0664, GBP/USD Holds 1.2757
+Date  : 2026-12-29
+
+The US Dollar Index keeps a slight bullish lean while it holds the 106.34 pivot point, and is trading near 106.45 on Tuesday inside a tight range on the 2-hour chart. EUR/USD has a slight bearish lean below 1.0692 as it tests 1.0664, the level that has held since December 16, while GBP/USD has a slight bullish lean above 1.2757.
+
+Leveraged funds, the group that includes hedge funds, cut their short positions in ICE US Dollar Index futures by 4,698 contracts between December 16 and 21,CFTC datashow, leaving them with 16,975 longs against 11,082 shorts. Asset managers went the other way and trimmed their longs by 3,280 contracts to 20,568.
+
+The dollar rose 0.3% on Monday on concerns over chip export restrictions and US military strikes on Cuba, Reuters reported, and traders price an 83% chance of a January hike, according to theCME FedWatch Tool. Minutes of the Fedâs December 8-9 meeting are due on Wednesday. In my view, the short covering shows the hike outlook is already doing most of the work for DXY, so minutes that only confirm two hikes may add little above 106.65.
+
+Asset managers held 487,506 long euro futures against 240,383 shorts as of December 21, while leveraged funds sat on the other side with 111,727 longs and 191,852 shorts, the CFTC data show.
+
+Governing Council member Yannis Stournaras gave euro bulls little to work with, telling Reuters on December 24 that the bank will very likely pause rate increases at its next meeting. âWe donât intend to have forceful responses at this stage,â he said, adding that âwe cannot pre-commit what will happen in the next meeting or the meeting after the next.â
+
+Leveraged funds cut their long sterling futures by 5,110 contracts and added 1,745 shorts between December 16 and 21, leaving 56,981 longs against 58,648 shorts, which tipped them into a small net short. Asset managers added on both sides, lifting longs by 6,534 to 69,509 and shorts by 6,101 to 105,289.
+
+In my opinion, a net short this small can unwind quickly, which fits the pound holding 1.2757 on the chart even after the funds turned.
+
+TheUS Dollar Indextrades near 106.45 on the 2-hour chart, inside a tight 106.34 to 106.53 range. The rising trendline from last weekâs low and the 50-period moving average meet just below, near 106.26, and RSI near 61 is level with its signal line.
+
+I expect a push to 106.53, a dip toward 106.43 and then a move toward 106.65, the December 16 high. A break above 106.53 would strengthen the slight bullish lean, while a 2-hour close below 106.18 would invalidate it.
+
+EUR/USDis testing 1.0664, where the pivot point lines up with the lows since December 16, and trades near 1.0665 on the 2-hour chart. The falling trendline from mid-December presses down from above, forming a descending triangle below the 50-period moving average, and RSI near 37 is below its signal line. A 2-hour close below 1.0664 would break the triangle base and can open 1.0650, then 1.0635. The slight bearish lean holds below 1.0692, and only a close above the trendline near 1.0702 would invalidate it.
+
+Buyers keep stepping in near 1.2757, where S1 lines up with the rising trendline that runs just under the December 17 low, and sellers keep capping rallies near 1.2806. In between,GBP/USDtrades near 1.2778 on the 2-hour chart, right on the 50-period moving average, with RSI near 51 above its signal line.
+
+Given this, the slight bullish lean holds above 1.2757. A break above 1.2806 would turn it bullish, with 1.2823 next. A 2-hour close below 1.2757 and the trendline would invalidate it.
+
+--------------------------------------------------
+
+Title : Gold (XAUUSD) & Silver Price Forecast: Hike Odds Ease to 83%, Silver Eyes $43.02
+Date  : 2026-12-29
+
+Gold keeps a slight bearish lean below $3,701.73, but it is holding the $3,595 area on the daily chart and trades near $3,603 on Tuesday. Silver has turned to a slight bullish lean above $40.82 after rebounding from its rising trendline, and trades near $42.40.
+
+Spot gold was up 0.3% at $3,602.22 an ounce by 0203 GMT, after a drop of more than 1% on Monday, and US February futures rose 0.3% to $3,615.00, Reuters reported. The dollar rose 0.3% on Monday on concerns over chip export restrictions and US military strikes on Cuba. Traders now price an 83% chance of a January hike, according to theCME FedWatch Tool, down from 85% on Monday.
+
+Minutes of the Fedâs December 8-9 meeting are due on Wednesday, and bullion is already down more than 35% from the record high it hit in January. In my view, the small dip in hike odds explains why gold is holding $3,595 rather than breaking it, but minutes that lean toward three hikes next year would put that support back under pressure.
+
+Spot silver rose 0.5% to $42.09 an ounce early on Tuesday, while platinum gained 1.6% to $1,397.10, Reuters reported.
+
+Futures traders have not joined in yet. In the latestCFTC data, as of December 21, money managers held 17,902 short COMEX silver contracts against 14,805 longs.
+
+Goldis holding the $3,595 area on the daily chart, where the pivot point lines up with the 23.6% Fibonacci retracement, and trades near $3,603. It still sits below a falling trendline near $3,666 and under both the 50-day and 200-day moving averages, with RSI near 41 and below its signal line.
+
+A daily close below $3,595 can open $3,503.61, then $3,422.61, just below the late-November low. Thus, the slight bearish lean holds below $3,701.73, where R1 meets the 38.2% level, and only a close above that level and the trendline would invalidate it.
+
+Silverrebounded from the $40.82 area, where S1 sits just under the rising trendline from the late-November low, and trades near $42.40 on the 4-hour chart. It is back at the 50-period moving average, the 200-period stays well above, and RSI near 55 is above its signal line. I would treat a break above the $43.02 pivot point as the confirmation this rebound needs, with $44.43 next. A 4-hour close below $40.82 and the trendline would invalidate the slight bullish lean.
 
 --------------------------------------------------
 
@@ -15798,7 +15848,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 111
+Articles in last 60 days: 112
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold and Silver Price Forecast: Silver Lags as Fed Hike Fears Grow
@@ -20803,6 +20853,45 @@ The negative price action in silver is also observed on the 4-hour chart below. 
 Gold and silver prices remain under pressure from a strong US dollar and expectations of further hikes in US rates. The Fed minutes on Wednesday could guide the next move, while news from Iran may add to price swings. Gold could retest $3,400-$3,500 if the price remains below $3,700. A break above $4,000 would strengthen the case for recovery. Silver needs to clear $47 before a move towards $53-$55 becomes more likely.
 
 Read more:More Downside Risk in Gold Before the Next Rally
+
+--------------------------------------------------
+
+Title : Platinum Price Forecast: Supply Deficit Outlook Fuels Year-End Rally
+Date  : 2026-12-29
+
+Platinum (XPL)prices increased more than 3% on Tuesday and traded near $1,425 per ounce, which is the highest level in six weeks. The recovery in platinum prices comes after the price lost more than half its value from its record high in January 2026. Expectations of a renewed supply deficit in 2027 and strong platinum imports into China are supporting platinum prices. However, the high US interest rates and strong US dollar remain major risks to a sustained recovery in platinum prices.
+
+TheWorld Platinum Investment Councilforecasts that the platinum market will swing from a surplus of 468,000 oz in 2026 to a deficit of 279,000 oz in 2027. The global demand is expected to grow by 12% and supply by only 1%. The investment demand for bars and coins may rise by 55% to 448,000 oz. Platinum held in ETFs fell by 528,000 oz in 2026 to an eight-year low, according to a 28 December report from Saxo Bank. A return of investment demand would therefore be very supportive of higher prices, given relatively low levels of global stocks.
+
+Meanwhile, the supply outlook remains weak in South Africa. The chart below shows that the mining production of the country dropped 7.3% year-over-year in October, following the decline of 10.5% in September. The production of platinum group metals dropped by 4.8% year-on-year in October.
+
+On the other hand, net platinum imports in China increased by 28% to 2.24 million ounces during the first ten months of 2026. The increase in platinum lease rates also points to tight physical supplies. However, Chinese manufacturers are currently using their existing inventories rather than making large purchases.
+
+Motor vehicle production and sales continue to disappoint in China. Total industrial profits increased 14.8% y/y in the first eleven months of 2026 as compared with 16% in the first ten months. The industrial production growth slowed from 4.8% in October to 4.6% in November, and vehicle sales fell 9.9% y/y in November.
+
+Poor sales of petrol and diesel vehicles are expected to impact platinum usage in auto catalysts adversely. The WPIC expects global automotive demand for platinum to decline by 5% in 2027. But a projected 4% increase in industrial platinum demand could partially offset these losses.
+
+The monthly chart for platinum shows that the price has produced a low at $1,202.70 in November 2026. This support zone has been a major support in the platinum market on a long term basis. The price has rebounded from this support zone. The rebound in platinum has pushed the price above the $1,350 level. This suggests that platinum prices may continue to rally towards the $1,500-$1,530 area in the short term.
+
+The importance of support in the $1,200 region is defined by the neckline of the inverted head and shoulders pattern. A confirmed break above $1,530 could push platinum prices towards the next resistance at $1,580. A break above this level could open the way towards the $1,700-$1,900 area. But a break below $1,200 will likely trigger deeper correction in platinum prices.
+
+The weekly chart below also shows constructive price action above the long-term support of $1,200. The price has formed a bullish hammer candle on the weekly chart and then continued to rally higher. The next resistance remains in the $1,500-$1,530 region as seen on the weekly chart. A break above this region will likely suggest strong recovery in the platinum market.
+
+The daily chart for platinum shows that the price is currently consolidating around the 50-day SMA near the $1,400 area. A confirmed break above the 50-day SMA will likely suggest a continued move higher within descending channel pattern that stretches from the highs of March 2026. This descending channel has resistance near the $1,580 area. A break above this descending channel pattern may push the price towards the 200-day SMA near the $1,700 area.
+
+The 4-hour chart below shows that the recent rebound in platinum price has also broken the short-term resistance at the $1,400 region. The chart also shows the formation of descending channel from the highs of September. This descending channel has been broken, which suggests that prices may continue to move higher in the short term. The breakout from this descending channel on the 4-hour chart suggests a move towards the $1,580 region in the platinum market.
+
+The monthly chart for the platinum-to-silver ratio shows the formation of a falling wedge pattern since 2005. The ratio has recovered above the lower boundary of this pattern and gained over 12% so far in December to reach 33.50. The recent recovery indicates that platinum is gaining strength against silver.
+
+This is also evident from the performance of both metals over the past month. Platinum has gained around 9% while silver has lost around 1% over the past month. A break above the resistance zone of 35-37 would strengthen the outlook for continued outperformance by platinum against silver.
+
+The strength in platinum is further evident from the monthly chart of the silver-to-platinum ratio. The ratio has formed a long-term rising wedge pattern and dropped 10.40% so far in December. It has moved back below the upper boundary of the wedge and is approaching key support at 0.0265.
+
+A confirmed break below this level would indicate further weakness in silver relative to platinum. But this relative strength does not necessarily mean that platinum prices will rise in absolute terms as both metals remain exposed to higher US interest rates.
+
+Platinum prices have rebounded from strong support at $1,200 as expectations of a supply deficit in 2027 improve the outlook. But the weak automotive demand in China, high US interest rates and a strong US dollar could limit the recovery. A break above $1,530 would open the way towards $1,700-$1,900, while a break below $1,200 could trigger another sharp decline. The recent strength of platinum against silver also supports the recovery but a sustained move above the key resistance level is needed to confirm the strong bullish trend.
+
+Read more: If youâd like to know more abouthow commodity marketswork, please visit our educational area.
 
 --------------------------------------------------
 
