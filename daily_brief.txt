@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 30, 2026 — 15:57
+Generated: December 30, 2026 — 21:58
 Articles from: 2026-10-31 to today
 ======================================================================
 
@@ -8909,7 +8909,7 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 138
+Articles in last 60 days: 140
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : The Week Ahead: AI Earnings, U.S. Midterms and Jobs Data Test U.S. Stocks
@@ -16159,6 +16159,110 @@ Taking out the recent top at 28118.45 will strengthen my upside bias. Buyers wil
 My bias will weaken on a sustained move below the 50-day moving average. A trade through the minor bottom at 27290.38 will change the minor trend to down and could shift momentum to the downside.
 
 More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes
+Date  : 2026-12-30
+
+Stocks fell for a third day Wednesday as sellers kept pressure on technology shares ahead of the Federal Reserveâs December meeting minutes. The Dow lost more than 400 points, while the Nasdaq Composite led the major indexes lower.
+
+TheNasdaqfell 1%, theS&P 500lost 0.8% and theDowdropped 429 points, or 0.9%. The decline followed Tuesdayâs selling, when technology stocks weakened as the10-year Treasury yieldclimbed above 5.06%. The benchmark yield was little changed Wednesday.
+
+NvidiaandMeta Platformseach fell nearly 2%.AlphabetandApplelost more than 1%, whileMicron TechnologyandQualcommwere down around 1%.
+
+SpaceXshares declined 3% after The New York Times reported that employees at SpaceX andTeslahad been cut off from Anthropicâs AI models. The decision followed the discovery that SpaceX engineers had used the models to train the Grok chatbot, according to the report.
+
+Cybersecurity stocks moved against the broader market.CrowdStrikerose almost 6%,Palo Alto Networksgained nearly 5% andFortinetclimbed more than 5%. TheGlobal X Cybersecurity ETFrose more than 6% and reached a new high.
+
+Traders are waiting for the December Fed meeting minutes at 19:00 GMT. The central bank raised its benchmark rate by a quarter point at that meeting, bringing the target range to 4.00%â4.25%.
+
+The median forecast from Fed officials called for two more quarter-point hikes in 2027, buteight of 19 officials projected three increases. The minutes could give traders a closer look at the discussion behind those projections.
+
+Ben Fulton, CEO of WEBs Investments, questioned whether the Fed is reading inflation correctly, given uncertainty about the future impact of lower energy prices. He said waiting a month or two before taking further action would give policymakers more time to assess the data.
+
+TheDow Jones Industrial Averageis sharply lower at mid-session Wednesday, trading below its 50-day and 200-day moving averages.
+
+The main trend is down according to the daily swing chart. A trade through the main top at 51429.33 will change the main trend to up. Taking out the main bottom at 47513.97 will signal a resumption of the downtrend.
+
+The long-term retracement zone at 49900.81 to 48757.73 is support. The Dow is approaching the upper end of this zone.
+
+The intermediate range is 54744.33 to 47513.97. Its retracement zone at 51129.15 to 51982.33 is resistance. The 50-day moving average at 50853.15 and the 200-day moving average at 50930.50 are also resistance.
+
+TheS&P 500 Indexis sharply lower at mid-session Wednesday after crossing to the weak side of its 50-day and 200-day moving averages.
+
+The main trend is up according to the daily swing chart. A trade through the recent top at 7436.95 will signal a resumption of the uptrend. A trade through the main bottom at 6885.91 will change the main trend to down.
+
+The minor trend is also up. Taking out the minor bottom at 7277.36 will change the minor trend to down and shift momentum to the downside.
+
+The intermediate range is 7844.51 to 6882.66. Its retracement zone at 7363.59 to 7477.08 is controlling the near-term direction. The index is trading below the 50% level at 7363.59.
+
+The 50-day moving average at 7386.61 and the 200-day moving average at 7402.01 are resistance.
+
+The short-term retracement zone at 7159.81 to 7094.40 is potential support. The long-term retracement zone at 7080.71 to 6900.45 is additional support.
+
+My bias has shifted to the downside as the Dowâs inability to overcome the 50-day and 200-day moving averages has generated downside momentum.
+
+A sustained move below the long-term 50% level at 49900.81 will support my bearish outlook. Taking out the minor bottom at 49585.40 will strengthen it and could expose the long-term 61.8% level at 48757.73.
+
+Recovering the 50-day moving average at 50853.15 and the 200-day moving average at 50930.50 will shift my bias back to the upside. If buyers can overcome both averages, the next target is the intermediate 50% level at 51129.15, followed by the main top at 51429.33.
+
+My bias has shifted to the downside after the S&P 500 failed to sustain a move above its 50-day and 200-day moving averages and crossed below the intermediate 50% level at 7363.59.
+
+A sustained move under 7363.59 will support my bearish outlook. Taking out the minor bottom at 7277.36 will change the minor trend to down and strengthen my downside bias. This could lead to a test of the short-term retracement zone at 7159.81 to 7094.40.
+
+A sustained move back above 7363.59 will weaken my downside bias. Recovering both the 50-day moving average at 7386.61 and the 200-day moving average at 7402.01 will shift my bias back to the upside. Buyers could then make another attempt to take out the recent top at 7436.95.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes
+Date  : 2026-12-30
+
+Gold tradersare watching two markets that have offered little relief: theU.S. dollarremains near a 22-month high, and the10-year Treasury yieldis holding above 5%.
+
+Both havebenefitted fromtheanticipationofanother rate hike bytheFederalReservein January. Theminutesof the December meetingcoming out on Wednesdaywill be important for this thesis.
+
+TheDollar Indexrose to 107.020 before easing to 106.835. It remains above the recent top at 106.650, a level traders can watch for signs of whether the breakout is holding.
+
+The stronger dollar makes gold more expensive for buyers using other currencies. A sustained move above 106.650 would keep the currency in position to pressure gold. A fall back below that level could give gold buyers some room, although the dollar would still be holding much of its recent advance.
+
+The10-year Treasury yieldwas near 5.064%, little changed on the session, after reaching 5.093%. It moved above 5.083% during the session but slipped back below that level.
+
+The yield has not extended Tuesdayâs advance, but it has not given up much ground either. Holding above 5% gives investors a return from Treasurys while gold pays no interest.
+
+A sustained move above 5.083% would put the recent high at 5.103% back in focus.Shouldyieldspull back then gold may benefitfrom the bond market. Themovementin thedollar isalsoimportant.
+
+The Fed will release the minutes from its December 8â9 meeting at 19:00 GMT. Policymakers raised the benchmark rate by a quarter point to 4.00%â4.25% at that meeting and projected further increases in 2027.
+
+TheCME FedWatch toolshowed traders pricing in roughly an 84% to 85% chance of another quarter-point hike in January.This is one reason forthestrengthin Treasury yields and thedollar.
+
+The question for gold traders is whether the minutes give the market a reason to expect even more tightening. If they reinforce the current outlook, the dollar and yields may continue to limit goldâs recovery. Signs that policymakers are less certain about further hikes could lead traders to reassess those positions.
+
+Spot goldis slightly lower on Wednesday after testing the long-term 50% level at $3526.83. Buyers drove the market back above that level after an intraday low at $3521.54.
+
+The main trend is down according to the daily swing chart. A trade through the swing top at $3854.38 will change the main trend to up. Taking out todayâs intraday low at $3521.54 will signal a resumption of the downtrend.
+
+The minor trend is also down. A trade through the minor top at $3662.57 will change the minor trend to up and could shift momentum to the upside.
+
+The closing price reversal bottom at $3426.80 remains intact. It formed below the long-term 50% level at $3526.83.
+
+The retracement zone at $3625.07 to $3578.28 is now resistance. The next retracement zone is $3787.76 to $3872.94. Inside this area is the 50-day moving average at $3791.31.
+
+My near-term bias remains to the downside with both the main and minor trends down and spot gold trading below the retracement zone at $3578.28 to $3625.07. However, the recovery above the long-term 50% level at $3526.83 suggests buyers are responding to the test of support.
+
+A sustained move below $3526.83 will strengthen my bearish outlook. Taking out todayâs low at $3521.54 could lead to a test of the closing price reversal bottom at $3426.80. A trade through that level would expose the August 20, 2025 bottom at $3311.56.
+
+My downside bias will weaken if buyers continue to hold above $3526.83 and recover the 61.8% level at $3578.28. A sustained move above the 50% level at $3625.07 would be another sign of strength.
+
+Taking out the minor top at $3662.57 will change the minor trend to up and could shift momentum to the upside. The main trend will remain down unless buyers take out $3854.38.
+
+Essentially, a sustained move over $3625.07 will support my bullish outlook, while a breakdown under $3578.28 will weaken it. Taking out $3567.93 will shift my bias back to bearish.
+
+For longer-term traders, weâre looking for the secondary higher bottom at $3567.93 to create enough upside momentum to break out over the 50-day moving average, the main swing top at $3823.34 and the intermediate 61.8% level at $3872.94.
+
+If youâd like to know more about how totrade gold, please visit our educational area.
 
 --------------------------------------------------
 
