@@ -1,12 +1,12 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: January 01, 2027 — 01:19
+Generated: January 01, 2027 — 12:29
 Articles from: 2026-11-02 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: ARSLAN ALI
-Articles in last 60 days: 108
+Articles in last 60 days: 109
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : US Dollar Price Forecast: DXY Holds 101.54 Ahead of US Midterms as EUR/USD and GBP/USD Rise
@@ -3052,6 +3052,61 @@ Gold keeps a slight bearish lean while it stays below the trendline and the $3,6
 Silverrebounded sharply from the $40.27 area, where S1 lines up with the rising trendline from the late-November low, and trades near $41.97 on the 4-hour chart. Price is pushing back above the 50-period moving average, and RSI near 52 is above its signal line.
 
 Lower highs near the $42.94 pivot point still cap the upside. My bias is a slight bullish lean while silver holds $40.27, and a 4-hour close above $42.94 would turn the view bullish and can open $44.45, then $45.81 and $47.28. Support under the trendline is $38.99, then $37.53, and a break below the trendline would invalidate the lean.
+
+--------------------------------------------------
+
+Title : Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12
+Date  : 2027-01-01
+
+The USdollar indexstarts 2027 at 107.45 following its best year since 2015. I see it staying firm through the first quarter while it holds above 101.65 mark, with 110.15 the next test. The EUR/USD pair has closed below a trendline that held since 2022, and USD/JPY is back under 164.12, the area where Japan intervened in July.
+
+The dollar index gained 9.32% in 2026, its best year since 2015, according to Reuters. The euro as a single currency lost 10.23%. Alongside, sterling and the yen also finished lower. Three things drove the move: a Federal Reserve that went back to raising rates, money flowing into US assets tied to AI, and safe-haven buying when stocks turned volatile.
+
+Other central banks raised rates too, but it did not help their currencies. The European Central Bank hiked three times and the Bank of Japan took its rate to the highest since 1995. Japan alsospent 15.4tn yen on interventionbetween July and September. The yen still ended the year weaker.
+
+The Fed ended 2026 at 4.00% to 4.25%, and itsmedian projectionpoints to two more hikes this year. Minutes of the December meeting showed a solid majority of policymakers saw the need for further increases in 2027, Reuters reported. Thefirst decisionis due on January 27.
+
+Forecasters agree on the direction and disagree on the timing. In the Reuters poll published on December 1, 44 of 57 strategists said the dollar was more likely to beat their three-month forecasts than to miss them. The same poll had the euro at $1.10 in three months and $1.14 in a year. So most still expect a weaker dollar, only later than they did a few months ago.
+
+In my view, the date of the last Fed hike is the one to get right. Until inflation figures let the Fed pause, rate gaps favor the US dollar and rallies in the other majors are likely to be sold. Two soft inflation reports in a row would change that for me.
+
+ING expectsthe Fed to finish hiking in the first quarter and sees a first cut as early as the fourth. That would give the dollar a firm start to the year and less support after the summer. Kenneth Broux of Societe Generale told Reuters the dollar âremains a âbuyâ on dips.â
+
+The risk to that view is inflation. If it stays high, the Fed keeps going and the dollarâs peak moves further out.
+
+The index closed December at 107.45 on the monthly chart, two months after it broke above 101.65. That level capped it through the summer, and the 50-month moving average now sits just under it near 101, so this is the support that matters for the year.
+
+Resistance is 110.15, the January 2025 high, and a monthly close above it can open the way for 114.76, the 2022 peak. RSI is near 64 and above its signal line, which still leaves room before the index is overbought. The bias is bullish above 101.65. A close back under it would bring the long-term rising trendline near 97.50 into play, then 95.50.
+
+ING seesEUR/USDpossibly trading between 1.05 and 1.07 in January, back in a 1.10 to 1.15 range by summer and at 1.16 by December.
+
+The euro has its own calendar to get through first. The ECBlifted its deposit rate to 2.75%on December 17 and raised its 2027 inflation forecast to 3.1%, and economists polled by Reuters are split on whether one more hike follows in March. Christine Lagarde steps down on February 7, three days after the ECBâsfirst meeting of the year. France then votes for a new president on April 11 and 25.
+
+I would not look for a lasting euro recovery before the French result is known. A calm outcome and a Fed pause together would be the strongest case for the pair.
+
+Decemberâs candle closed below the rising trendline that connects the September 2022 low with the early 2025 low at 1.0177. The pair starts January near 1.0540, under both the 50-month and 200-month moving averages, and RSI is near 36 and below its signal line.
+
+My bias is bearish below 1.0929, which puts my chart well under INGâs year-end target. The path I have drawn is a slide to 1.0177 first, then a rebound towards 1.0929 to retest the broken trendline. I would treat that as a rally inside a downtrend rather than a turn. Under 1.0177, the next level is 0.9874. Only a monthly close back above 1.0929 would bring 1.1337 into view again.
+
+The Bank of Englandheld Bank Rate at 4%on December 17, but only by five votes to four. Inflation is 3.6%, and the Bank expects it to rise to about 4% by the middle of 2027. Its next decision is on February 4.
+
+A hike that day would narrow the gap with the Fed for a while. ING, though, expects no BoE hikes at all this year. In my view, sterling stays tied to the dollar side of the pair, and a February hike would slow the decline more than reverse it.
+
+GBP/USDhas traded inside a narrowing triangle since 2020. The lower line rises from the month of September 2022 low at 1.0362, and the pair is resting on it at 1.2675 after Decemberâs candle closed under 1.3098 and the 50-month moving average.
+
+So the line decides the next leg. A monthly close below it can open 1.2088, then 1.1160, and RSI near 42 leaves plenty of room for that. If it holds into the February 4 decision, 1.3098 is the first resistance, with 1.3780 and the top of the triangle above. The lean is slightly bearish while the pair stays under 1.3098.
+
+The Bank of Japanraised its policy rate to 1.5%on December 18 in a seven to two vote. The yen weakened anyway, because US rates are still far higher. Brent Donnelly of Spectra Markets told Reuters that Japanâs finance ministry is in an âawkward spotâ and may need a new, higher intervention level.
+
+That leaves two ways for the pair to turn lower: a faster pace of Japanese hikes, or the Fed stopping. The BoJ meets onJanuary 22, five days before the Fed. I expect official warnings to get louder if the pair keeps rising, but intervention alone did not hold the yen up in 2026.
+
+USD/JPY has moved between 152.97 and 164.12 since late 2023, and it starts the year at 162.55, just under the top. The July 2026 high marks that ceiling, and Japan sold dollars on July 30 and 31. Below price, the rising trendline from 2021 sits near 158 and the 50-month moving average near 149.
+
+A monthly close above 164.12 can open 171.10, then 177.79, though a break at the level Tokyo defended last summer is one I would not chase. Another failure there points back to the trendline, then 152.97. RSI is near 61 and flat against its signal line. The lean is slightly bullish above the trendline.
+
+January 22 brings the Bank of Japan, and the Fed follows on January 27. The ECB and the Bank of England both decide on February 4, and Lagarde leaves the ECB on February 7. France votes on April 11 and 25.
+
+The first quarter has most of the risk. If the Fed hikes in January and signals more, the dollar keeps its lead into the spring. If it pauses, the recovery that forecasters expect in the other majors could start earlier.
 
 --------------------------------------------------
 
@@ -16683,7 +16738,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 111
+Articles in last 60 days: 112
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver Price Forecast: Tech Sell-Off Raises Risk of a Drop to $45
@@ -21612,6 +21667,73 @@ Copper rebounded from the support area of $5.30 after the earlier oversold readi
 The sharp rally in copper has improved the outlook heading into 2027. New US tariffs could tighten supplies outside the US, while production losses in Chile add support to prices. But large US inventories, weak Chinese demand and a strong dollar could limit further gains in the copper market. A yearly close above $6 would strengthen the bullish outlook for 2027. Copper still needs to break above the resistance area of $6.70-$6.95 to extend the recovery. The key support still remains at the $5.20-$5.30 area.
 
 Read more:Rebound Builds as Chile Extends Mine Shutdown
+
+--------------------------------------------------
+
+Title : Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar
+Date  : 2027-01-01
+
+US interest rates look set to rise further in 2027, as inflation remains elevated and economic growth is strong enough for theFederal Reserveto continue tightening policy. I expect two quarter-point increases to take the target range to 4.50%-4.75%, followed by a pause. Higher rates could support the US dollar if the Fed tightens more than markets expect. However, weaker spending and lower inflation could lead officials to stop sooner.
+
+The Fedâs target range remains at 4.00%-4.25% after the quarter-point increase on 9 December, as seen in the chart below. The range stood at 3.50%-3.75% at the end of 2025. The two increases during 2026 mark a clear change from the earlier easing cycle.
+
+TheFed meeting minutesin December showed that almost all participants considered further increases likely to be appropriate under the current economic outlooks. But officials kept future decisions tied to incoming economic data. The year begins with a tightening bias but the timing remains open.
+
+Inflation data remain the Fedâs concern. The chart shows that the headline PCE inflation increased from 3.4% in July to 3.8% in November. The core PCE inflation also increased from 3.0% to 3.4%. This indicates that the price pressure has persisted beyond volatile energy costs.
+
+There are also signs of improvement in the latest PCE inflation figures. The monthly price increases in November slowed to 0.1% for headline PCE and 0.2% for core PCE. If the inflation readings come in softer than expected several times, it may weaken the case for repeated hikes by the Fed.
+
+The unemployment rate also dropped from 4.2% in September to 4.0% in November. The chart below shows that the unemployment rate follows a negative trend in 2026. That gives policymakers some room to focus on inflation. But the payrolls increased by 144,000 in October, then dropped by 6,000 in November.
+
+Real GDP grew at a 4.3% annualized rate in Q3, which is up from 2.2% in Q2. Strong spending could keep inflation high and give the Fed another reason to raise rates. But weak hiring may lead officials to move more slowly.
+
+The median projected year-end federal funds rate midpoint rises from 4.1% in 2026 to 4.6% in 2027 as shown in the chart below. It then falls to 4.1% in 2028 and 3.6% in 2029. The projected path allows for further tightening before eventual easing.
+
+The underlying 2027 median is 4.625%, which corresponds to the target range of 4.50%-4.75%. Nine participants projected that midpoint, but eight projected a midpoint corresponding to 4.75%â5.00%. These estimates imply different amounts of further tightening.
+
+In my view, two further quarter-point increases during 2027 are likely, followed by a pause. That would take the range to 4.50%-4.75%. This view is supported by the persistent core inflation. A sharper rise in prices could require more tightening, while weaker demand could bring the cycle to an earlier end.
+
+The gross federal debt reached $40.17 trillion at the end of the third quarter of 2026. It stood at $38.51 trillion at the end of 2025. The gross federal interest outlays increased from about $1.22 trillion in fiscal 2025 to $1.36 trillion in fiscal 2026. These are gross payments. The Treasury reported that net interest expenses totaled around $1.05 trillion in fiscal 2026, as more expensive new debt was issued to refinance maturing securities.
+
+The chart below compares two-year and ten-year Treasury yields. These yields ended 2026 at 4.98% and 5.21%, respectively, compared with 3.47% and 4.18% at the end of 2025. The gap narrowed from 71 to 23 basis points as the shorter yield increased faster.
+
+That shift is consistent with tighter expected policy in the near term. But Treasury yields also reflect risk premiums and investor demand. The large borrowing needs could keep longer yields high even if the Fed pauses. A policy pause would not necessarily bring the cost of borrowing down.
+
+The rate hikes by the Fed could support the US dollar in 2027. A rise towards 4.50%-4.75% could make US assets more attractive if rates elsewhere increase more slowly. The strong growth in the US could also support demand for the currency.
+
+But the reaction of the US dollar will depend on market expectations. Investors already expect the rate hikes which may provide little support to the US dollar. The strong rally in the US dollar would need signs that US rates will rise further or stay higher for longer period than expected.
+
+The US dollar could lose support if inflation cools and hiring weakens. Those changes could lead investors to expect an earlier pause by the Fed or rate cuts. In this scenario, Treasury yields may drop as markets adjust and reduce appeal of US assets.
+
+Higher yields could help the dollar if they reflect strong US economy or expectations of more Fed rate hikes. But yields driven by concerns about debt and inflation may weaken confidence in US assets.
+
+From a technical perspective, the US dollar index produced a low in 2008 and continues to rally within the ascending channel pattern that stretches from the lows of 2008. The index lost 9.40% in 2025 and gained 9.33% in 2026.
+
+This suggests that the outlook for the US dollar index remains constructive. A break above the 110 level will likely suggest a strong move towards the 120 level. This resistance at the 120 level is defined by the resistance of the ascending channel pattern. This level was also the high of 2001.
+
+The quarterly chart for the US dollar index also shows constructive price action as the index continues to rally after marking a low in 2025 near the 96 level. The index gained over 5.90% in Q4 2026 and closed above the descending trendline that stretches from the highs of 2022.
+
+This breakout within the ascending channel pattern suggests that the index may rally towards the 110 level, which is the resistance in 2027. A stronger rally in the US dollar index may push the index towards the 114 level. But a confirmed break above the 114 level will likely continue the rally towards the 120 level. A confirmed break above the 120 level will likely open the way for further upside towards the 140 area.
+
+The monthly chart below further shows the movement of the US dollar index within the ascending channel. The chart shows that the index has moved above the 10- and 20-month moving averages and has continued to gain since September 2026. The index gained 2.41% in November and 2.9% in December.
+
+A break above the descending trendline that stretches from the highs of September 2022 suggests that the index may continue to rally towards the 110 level in the short term. The expectations of a Fed rate hike suggest that the US dollar may remain strong in 2027 and the technical picture supports the bullish outlook.
+
+In my base case, the Fed is expected to raise rates twice by a quarter percentage point during 2027. This would lift the target range to 4.50%-4.75%. The persistent inflation and strong economic growth support this outlook. But the Fed could raise rates further if price pressures remain stronger than expected. The higher-than-expected rate hikes may keep the US dollar stronger and push the index towards 110 and then 120. The strong US dollar may keepEURUSDbearish andUSDCHFandUSDJPYbullish.
+
+The Fed could pause if inflation cools and growth slows. A pause would give officials time to assess the effects of earlier increases. It could happen after further rate hikes.
+
+Rate cuts would become more likely if inflation falls steadily while employment and consumer spending weaken. The timing and size of any cuts would depend on the economic data. This could support EUR/USD and push USD/CHF and USD/JPY lower, if other central banks ease more slowly. But a severe global slowdown could still attract demand for the dollar as a safe haven.
+
+The first policy meeting of 2027 is scheduled for 26-27 January. Its next meeting takes place on 16-17 March. Officials will also publish updated economic and interest rate projections in March 2027.
+
+The employment report for December is scheduled for 8 January while theCPIinflation data for December will follow on 13 January. Both reports will arrive before the Fed meeting in January and could influence the decision. The PCE inflation figures for December are scheduled for 28 January, one day after the policy announcement.
+
+Investors should watch inflation, employment and consumer spending in 2027. The persistent price pressure would support further hikes and push the US dollar towards the resistance areas. A sustained slowdown in inflation and demand would strengthen the case for a pause.
+
+In my view, the Fed may make two further quarter-point rate hikes in 2027, followed by a pause. This would take the target range to 4.50%-4.75%. The persistent inflation and strong economic growth support this outlook. But the weak hiring could limit how far the Fed raises rates. A steady drop in inflation and consumer demand could bring an earlier pause or eventual cuts. The large government borrowing needs could also keep Treasury yields elevated after the Fed stops raising rates.
+
+Further tightening could support the US dollar if US rates rise more than markets expect. From the technical perspective, the US dollar faces resistance at 110 in 2027. A sustained break above this level could open the way towards 114 and then 120. However, these gains would need support from economic data and price action.
 
 --------------------------------------------------
 
