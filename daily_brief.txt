@@ -1,7 +1,7 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: December 31, 2026 — 16:13
-Articles from: 2026-11-01 to today
+Generated: January 01, 2027 — 01:19
+Articles from: 2026-11-02 to today
 ======================================================================
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -3057,7 +3057,7 @@ Lower highs near the $42.94 pivot point still cap the upside. My bias is a sligh
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: BRUCE POWERS
-Articles in last 60 days: 51
+Articles in last 60 days: 52
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Silver (XAG/USD) Price Forecast: Long-Term Breakout Faces Its First Major Test
@@ -3924,6 +3924,23 @@ Although support may hold and lead to a bounce, the bearish trend structure and 
 Several lows from a consolidation range established in 2025 offer levels where support could emerge if the November low is broken. They include $3,311, $3,246, and a higher swing low at the 2025 rangeâs lower boundary at $3,120. That lower level is more significant since it is a higher swing low, while the other two levels are less distinct since they fall within the 2025 consolidation range.
 
 With only one day remaining in 2026, gold is on track to close the month with a bearish monthly candle, near the low of the period. The range for December is contained within the range for November, establishing an inside month. A break below the monthâs low could confirm bearish continuation and open the way for a test of the November low and a continuation toward the next support levels.
+
+If youâd like to know more about how to trade gold and silver, please visit oureducational area.
+
+--------------------------------------------------
+
+Title : Gold (XAU/USD) Price Forecast: Support Holds as Bearish Trend Persists
+Date  : 2026-12-31
+
+Goldfound support at a slightly new low of $3,509 during Thursdayâs session, where buyers emerged and drove a rally to a two-day high of $3,594. The session is on track to end with a bullish outside day and a close in the upper third of the dayâs range. Support was found near the 78.6% Fibonacci retracement of the prior advance, an anticipated area for a potential reversal.
+
+However, despite Thursdayâs bullish reversal signal, the broader technical picture remains bearish, and further confirmation of support is needed. A recovery above the initial resistance level at the 10-day moving average would provide the first indication that buyers are beginning to regain control.
+
+Nonetheless, both the short-term and long-term technical patterns remain bearish. Gold remains below initial dynamic resistance represented by the 10-day moving average near $3,601, and that average was successfully tested as resistance on Thursday. It marks the first level that needs to be exceeded before there could be additional signs of strength. The recent interim swing high near $3,663 is the key structural resistance level. A recovery above it would signal a bullish reversal for the short-term decline. Such a development could lead to an advance toward higher resistance targets, starting with a minor swing high at $3,748.
+
+Since the breakdown from a rising wedge a few weeks ago, a rebound has yet to test prior support as resistance. That retest therefore remains a possibility. The falling 50-day moving average, currently near $3,779, represents a key upside target if buyers can regain control. However, it is now below the recent lower swing high of $3,855 that defines the declining trend structure, where strong resistance is anticipated, at least on an initial test.
+
+If Thursdayâs higher swing low of $3,509 holds, it could provide a foundation for a recovery above the 50-day moving average and higher prices. But unless that occurs, further testing of a support zone that extends to the November low of $3,426 remains possible. A break below this zone would suggest that lower potential support levels near $3,311, $3,246, and $3,120 could come into play. Until buyers overcome the initial resistance levels, however, the risk of another test of lower support remains.
 
 If youâd like to know more about how to trade gold and silver, please visit oureducational area.
 
@@ -9092,123 +9109,8 @@ If youâd like to know more about how to trade gold and silver, please visit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: JAMES HYERCZYK
-Articles in last 60 days: 143
+Articles in last 60 days: 145
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Title : The Week Ahead: AI Earnings, U.S. Midterms and Jobs Data Test U.S. Stocks
-Date  : 2026-11-01
-
-U.S. stocks closed lower last week as the AI trade came under pressure. The Dow Jones Industrial Average closed at 51,770.31, down 0.85%. The Nasdaq Composite finished at 25,437.00, down 2.00%, while the S&P 500 closed at 7,580.07, down 0.57%.
-
-The Federal Reserve held the federal funds target range at 3.75%-4.00% and upgraded its assessment of the economy. Third-quarterGDPgrew at a 3.4% annualized pace versus expectations for 3.0%, while Septemberheadline PCEinflation rose to 3.6% year-over-year andCore PCEincreased to 3.1%.
-
-The AI trade lost leadership after mixed results fromAlphabetandAmazon, whileIntelfell nearly 29% on Friday. With more than half of S&P 500 companies reporting third-quarter results, earnings were on pace to rise 31.6%, but investors are focusing on whether AI spending is producing revenue, earnings and cash flow.
-
-The congressional elections, earnings fromApple,AMD,PalantirandQualcomm, Fed speakers and Fridayâs employment report are the major catalysts. Data-center regulation concerns and labor-market reports will also be in focus.
-
-Monday, November 2
-
-Earnings Before the Open
-
-Check Point Software (CHKP), est. EPS 2.48Cipher Mining (CIFR), est. EPS -0.25Fox Corporation (FOXA), est. EPS 2.08IDEXX Labs (IDXX), est. EPS 3.72Tempus AI (TEM), est. EPS -0.09
-
-Economic Releases
-
-14:45 GMT, Final Manufacturing PMI, forecast 56.0 (prior 56.0)15:00 GMT, ISM Manufacturing PMI, forecast 54.7 (prior 54.5)15:00 GMT, Construction Spending m/m, forecast 0.3% (prior 0.9%)15:00 GMT, ISM Manufacturing Prices, forecast 77.2 (prior 77.9)Tentative, Loan Officer Survey
-
-Earnings After the Close
-
-Apple (AAPL), est. EPS $1.98 per shareFabrinet (FN), est. EPS 4.19Lattice Semiconductor (LSCC), est. EPS 0.55onsemi (ON), est. EPS 0.88Palantir Technologies (PLTR), est. EPS 0.41Roku (ROKU), est. EPS 0.53
-
-Apple reports its first earnings under CEO John Ternus. Wall Street expects year-over-year earnings growth of 7% to $1.98 per share on 11% revenue growth to $113.3 billion.
-
-Tuesday, November 3
-
-Earnings Before the Open
-
-DigitalOcean (DOCN), est. EPS 0.32Dynatrace (DT), est. EPS 0.49Fiserv (FISV), est. EPS 1.72Marathon Petroleum (MPC), est. EPS 25.37Shopify (SHOP), est. EPS 0.47
-
-Economic Releases
-
-15:00 GMT, JOLTS Job Openings, forecast 7.11M (prior 7.08M)15:00 GMT, Factory Orders m/m, forecast 1.2% (prior 0.1%)RCM/TIPP Economic Optimism, forecast 46.2 (prior 46.8)All Day, Omdia Total Vehicle Sales, forecast 15.9M (prior 16.0M)All Day, Congressional Elections
-
-Earnings After the Close
-
-Advanced Micro Devices (AMD), est. EPS $1.94 per shareAmgen (AMGN), est. EPS 5.79Arista Networks (ANET), est. EPS 1.08Astera Labs (ALAB), est. EPS 1.19Super Micro Computer (SMCI), est. EPS 1.20Skyworks Solutions (SWKS), est. EPS 1.27
-
-Wall Street expects AMD to post annual EPS growth of 62% to $1.94 on 42% revenue growth to $13.1 billion. Traders will focus on enterprise CPU demand, AI accelerators, server sales and the outlook for MI350 and MI450 products.
-
-Wednesday, November 4
-
-Earnings Before the Open
-
-CVS Health (CVS), est. EPS 1.66Datadog (DDOG), est. EPS 0.64GlobalFoundries (GFS), est. EPS 0.51McDonaldâs (MCD), est. EPS 3.38Uber (UBER), est. EPS 0.86
-
-Economic Releases
-
-13:15 GMT, ADP Non-Farm Employment Change, forecast 68K (prior 90K)13:30 GMT, Trade Balance, forecast -107.9B (prior -105.6B)14:45 GMT, Final Services PMI, forecast 57.9 (prior 57.9)15:00 GMT, ISM Services PMI, forecast 54.9 (prior 54.9)
-
-Earnings After the Close
-
-AppLovin (APP), est. EPS 4.04Arm Holdings (ARM), est. EPS 0.47CAVA Group (CAVA), est. EPS 0.12Qualcomm (QCOM), est. EPS 2.17Snap (SNAP), est. EPS 0.00
-
-Thursday, November 5
-
-Earnings Before the Open
-
-ConocoPhillips (COP), est. EPS 3.05Cummins (CMI), est. EPS 8.21Duke Energy (DUK), est. EPS 1.86Parker-Hannifin (PH), est. EPS 8.21The Cigna Group (CI), est. EPS 7.52
-
-Economic Releases
-
-10:30 GMT, Challenger Job Cuts y/y, prior -19.9%13:30 GMT, Unemployment Claims, forecast 197K (prior 194K)13:30 GMT, Prelim Nonfarm Productivity q/q, forecast 2.8% (prior 1.4%)13:30 GMT, Prelim Unit Labor Costs q/q, forecast 0.3% (prior 1.2%)15:30 GMT, Natural Gas Storage, prior 80B
-
-Earnings After the Close
-
-Airbnb (ABNB), est. EPS 2.85Axon (AXON), est. EPS 1.89Cloudflare (NET), est. EPS 0.34DraftKings (DKNG), est. EPS -0.39EOG Resources (EOG), est. EPS 4.47
-
-Friday, November 6
-
-Earnings Before the Open
-
-Charter Communications (CHTR), est. EPS 9.51Humana (HUM), est. EPS -1.00Moderna (MRNA), est. EPS -1.10Oklo (OKLO), est. EPS -0.27Under Armour (UAA), est. EPS -0.01
-
-Economic Releases
-
-13:30 GMT, Average Hourly Earnings m/m, forecast 0.3% (prior 0.1%)13:30 GMT, Non-Farm Employment Change, forecast 63K (prior 29K)13:30 GMT, Unemployment Rate, forecast 4.2% (prior 4.2%)15:00 GMT, Prelim UoM Consumer Sentiment, forecast 47.8 (prior 48.0)15:00 GMT, Prelim UoM Inflation Expectations, prior 4.7%20:00 GMT, Consumer Credit m/m, forecast 12.0B (prior 8.3B)
-
-Earnings After the Close
-
-No reports scheduled.
-
-Thursday, November 5
-
-Beth Hammack, Cleveland Fed President, 13:50 GMTFOMC Member Barkin Speaks, 14:10 GMT
-
-Friday, November 6
-
-FOMC Member Williams Speaks, 09:30 GMTFOMC Member Musalem Speaks, 14:10 GMTFOMC Member Bowman Speaks, 17:15 GMT
-
-Traders will monitor the speakers after the Fed held rates steady at 3.75%-4.00%, upgraded its assessment of the economy and continued to stress that inflation remains too high.
-
-Weekly Dow Jones Industrial Average Index
-
-Dow Jones: 51,770.31 (-0.85%), Support at 50,546.54, 52-week SMA 50,062.55, 49,900.81, 48,875.73, 45,678.06, 45,057.28, 43,538.41 and 36,611.78; Resistance at 52,645.44, 53,140.77 and 54,744.33.
-
-Weekly Nasdaq Composite Index
-
-Nasdaq: 25,437.00 (-2.00%), Support at 52-week SMA 24,648.77, 24,425.34, 24,206.50, 23,376.67, 21,253.39, 20,690.25, 19,726.62 and 14,784.03; Resistance at 25,684.95, 25,802.96, 26,074.05 and 27,722.75.
-
-Weekly S&P 500 Index
-
-S&P 500: 7,580.07 (-0.57%), Support at 7,507.77, 7,313.92, 7,237.85, 52-week SMA 7,207.06, 7,080.72, 6,900.46, 6,339.78, 6,316.91, 5,984.66 and 4,835.04; Resistance at 7,844.52.
-
-All major indices remain above rising 52-week SMAs, confirming an intact long-term uptrend.
-
-The congressional elections, Apple and AMD earnings, reports from Palantir and Qualcomm, Fed speakers and Fridayâs employment report will drive the week. Labor-market data will provide the next major read on job growth, wages and unemployment after the Fed cited resilient economic conditions and elevated inflation.
-
-AI spending, capital expenditures, financing and free cash flow remain the key earnings issues. Strong results and evidence that AI spending is producing revenue could bring buyers back to technology, while weak guidance or renewed financing concerns could keep the Nasdaq under pressure and place its support levels in play.
-
---------------------------------------------------
 
 Title : Gold News: XAUUSD Rebounds as Oil Plunge Pressures Fed Hike Expectations
 Date  : 2026-11-02
@@ -16612,152 +16514,177 @@ More Information in ourEconomic Calendar.
 
 --------------------------------------------------
 
+Title : Nasdaq 100 and S&P500: Futures Break Support as Stock Market Selloff Deepens
+Date  : 2026-12-31
+
+TheS&P 500andNasdaq-100are sharply lower Thursday as risingTreasury yieldsand a jump inoil pricesadd to pressure on technology shares. The selling comes on the final trading day of 2026, with both indexes heading for their weakest annual performance since 2022.
+
+The S&P 500 was trading near 7250.67, down 1.10%, while the Nasdaq-100 lost 1.32% to 27191.07. Both indexes have given up ground this week, cutting into their gains for the year.
+
+The 10-year Treasury yield climbed to 5.196%, adding pressure to growth stocks as traders continued to weigh the outlook for Federal Reserve interest rates.
+
+Investors moved away from companies tied to the artificial intelligence trade.Anthropicfell more than 6%, whileCoreWeavelost 4% andBloom Energydropped 3%.Micron Technologydeclined 2%.
+
+Cybersecurity stocks also pulled back after a strong run. TheGlobal X Cybersecurity ETFretreated from the 52-week high it reached Wednesday, whileOktaandPalo Alto Networksmoved lower.
+
+The losses followed weeks of concern about AI spending and tighter chip-export controls. The new U.S. export rules are set to become law on January 1.
+
+Brent crudejumped nearly 7% to $90.20 after a report that President Donald Trump was considering fresh military strikes on Iran. No final decision had been made, and the timing and scale of any action remained unclear.
+
+United Airlinesshares fell as oil prices rose.Freeport-McMoRanmoved in the opposite direction after Trump announced a 15% tariff on refined copper imports beginning January 1.
+
+TheFedâs December meeting minutesshowed that almost all participants expected additional rate increases to be appropriate under their baseline outlooks.
+
+The stock market is closed Friday for New Yearâs Day. Traders will return next week to a calendar that includes theDecember employment reporton January 8. A strong report could reinforce expectations for further Fed tightening, while weaker data could give traders a reason to reassess the rate outlook.
+
+March E-mini S&P 500 Index futuresare sharply lower Thursday after breaking below the 50-day moving average and the intermediate 50% level at 7449.75.
+
+The main trend is down according to the daily swing chart. The new lower main top is 7499.75 after buyers failed to take out the previous main top at 7508.00. A trade through 7499.75 will change the main trend to up. The nearest main swing bottom is 6922.25.
+
+The minor trend changed to down when sellers took out the minor bottom at 7344.25. The change in trend also shifted momentum to the downside.
+
+The intermediate retracement zone at 7449.75 to 7574.25 is resistance. The 50-day moving average at 7462.35 and the 200-day moving average at 7562.91 are inside this zone.
+
+The long-term retracement zone at 7257.00 to 7086.75 is potential support. The short-term retracement zone at 7211.00 to 7142.75 is inside this area.
+
+March E-mini Nasdaq-100 Index futuresare sharply lower Thursday after crossing below the 50-day moving average and the long-term 50% level at 27877.75.
+
+The main trend is up according to the daily swing chart. A trade through the new main top at 28389.50 will signal a resumption of the uptrend. The main trend will change to down on a trade through 25811.50.
+
+The minor trend changed to down when sellers took out the minor bottom at 27577.75. The change in trend also shifted momentum to the downside.
+
+The market is trading inside the long-term retracement zone at 27877.75 to 26911.00. The short-term retracement zone at 26818.75 to 26448.00 is another potential downside target.
+
+The 50-day moving average at 27863.51 is resistance. The intermediate retracement zone at 28611.00 to 29404.50 is additional resistance. The 200-day moving average at 29047.14 is inside this zone.
+
+My bias has shifted to the downside after the index failed to overcome the 50-day moving average and broke below the intermediate 50% level at 7449.75. Taking out the minor bottom at 7344.25 changed the minor trend to down and added to the downside momentum.
+
+A sustained move below 7344.25 will support my bearish outlook. The next potential target is the long-term 50% level at 7257.00, followed by the short-term retracement zone at 7211.00 to 7142.75.
+
+A sustained move back above 7344.25 will weaken my downside bias. Recovering the 50% level at 7449.75 and the 50-day moving average at 7462.35 will shift my bias back to the upside. Taking out the new main top at 7499.75 will change the main trend to up.
+
+My bias has shifted to the downside after the index crossed below the 50-day moving average at 27863.51 and the long-term 50% level at 27877.75. Taking out the minor bottom at 27577.75 changed the minor trend to down and shifted momentum to the downside.
+
+A sustained move below 27577.75 will support my bearish outlook. The next potential target is the long-term 61.8% level at 26911.00, followed by the short-term retracement zone at 26818.75 to 26448.00.
+
+A sustained move back above 27577.75 will weaken my downside bias. Recovering the 50-day moving average and the long-term 50% level at 27877.75 will shift my bias back to the upside. Taking out the main top at 28389.50 will signal a resumption of the uptrend.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
+Title : Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%
+Date  : 2026-12-31
+
+Goldis trading higher Thursday despite a stronger U.S. dollar and a sharp rise in Treasury yields. Buyers stepped in after an early break, but the moves in both markets show that the pressures gold has faced this year remain in place.
+
+The rebound may be driven in part by technical buying after a prolonged decline. Thin holiday trading and year-end position squaring could also be contributing, although the price action does not establish who is buying.
+
+Gold recovered after testing the long-term 50% level at $3526.83. The question is whether buyers can hold that recovery when trading returns to a normal pace.
+
+TheU.S. Dollar Indexrose to 107.466 Thursday and was trading near 107.431 at 19:15 GMT. That put it within reach of the February 2025 high at 107.661.
+
+The dollar has held above the recent top at 106.650, keeping its breakout intact. A sustained advance toward 107.661 would leave gold facing pressure from a currency that has shown little sign of retreating.
+
+A stronger dollar makes gold more expensive for buyers using other currencies. Thursdayâs gold rally has come despite that headwind.
+
+The10-year Treasury yieldclimbed to 5.208% at 19:16 GMT, moving above the recent highs at 5.103% and 5.109%, as well as the November top at 5.172%.
+
+The move keeps the bond market working against gold. Higher Treasury yields give investors a greater return from bonds while gold pays no interest.
+
+If the yield holds above those former highs, gold buyers may have to contend with continued pressure from both the dollar and the bond market. A retreat in either could give the recovery more room.
+
+TheFederal Reserveâs December meeting minutesshowed that almost all participants expected further rate increases to be appropriate under their baseline outlooks. Most judged that progress toward the Fedâs 2% inflation goal had stalled.
+
+That outlook has not stopped Thursdayâs gold rebound. But with the dollar and yields both higher, the recovery looks more consistent with a response to technical support than a clear change in the rate outlook. Whether it attracts follow-through buying will be the next test.
+
+Spot goldis higher Thursday after falling to an intraday low at $3509.15. Buyers drove the market back above the long-term 50% level at $3526.83, putting gold in a position to form a potentially bullish closing price reversal bottom.
+
+The main trend is down according to the daily swing chart. A trade through the main top at $3854.38 will change the main trend to up. Taking out todayâs low at $3509.15 will signal a resumption of the downtrend.
+
+The minor trend is also down. A trade through the minor top at $3662.57 will change the minor trend to up and could shift momentum to the upside.
+
+The closing price reversal bottom at $3426.80 remains intact. It formed below the long-term 50% level at $3526.83.
+
+Spot gold is testing the retracement zone at $3578.28 to $3625.07. The next retracement zone is $3787.76 to $3872.94. The 50-day moving average at $3779.79 is just below this area.
+
+My bias began the session to the downside, but the recovery from $3509.15 and the move back above $3526.83 have caught my attention. After a prolonged decline from the December main top at $3854.38, gold is in the window of time for a potentially bullish closing price reversal bottom.
+
+The pattern is still developing. I am watching for a higher close, a close above the opening and a close above the midpoint of todayâs trading range. If the pattern forms, follow-through confirmation would be the next step. Confirmation would shift my bias to the upside.
+
+A sustained move above the 61.8% level at $3578.28 would support the recovery. Taking out the 50% level at $3625.07 would be another sign of strength. A trade through the minor top at $3662.57 would change the minor trend to up and could shift momentum to the upside.
+
+On the downside, a sustained move back below $3526.83 would weaken the recovery. Taking out todayâs low at $3509.15 would signal a resumption of the downtrend and could lead to a test of the closing price reversal bottom at $3426.80.
+
+If youâd like to know more about how totrade gold, please visit our educational area.
+
+--------------------------------------------------
+
+Title : Dow Jones and S&P500: Oil Rally Adds Pressure to Year-End Stock Selloff
+Date  : 2026-12-31
+
+U.S. stocksfell Thursday as a sharp rise in oil prices added to selling pressure on the final trading day of 2026. The major averages were headed for a fourth straight decline, cutting into their gains for the year.
+
+TheDow Jones Industrial Averagedropped 560 points, or 1.1%, while theS&P 500fell 1.2%. TheNasdaq Compositelost 1.5%, leading the major indexes lower.
+
+BrentandU.S. West Texas Intermediate crude futuresjumped more than 6% after TheNew York Timesreported that the White House was considering a fresh round of major strikes on Iran. The Pentagon declined to comment, according to CNBC.
+
+Higher oil prices add another concern for stock traders already dealing with elevated interest rates. A sustained rise in crude could put more pressure on costs and inflation, making theFederal Reserveâs jobmore difficult.
+
+Copper futuresjumped 10% after President Donald Trump announced a 15% tariff on refined copper imports beginning January 1. The tariff is scheduled to rise to 30% a year later.
+
+The move brought buyers into mining shares.Freeport-McMoRangained nearly 14%, even as the broader stock market fell.
+
+For the major indexes, however, the gains in miners were not enough to offset the broader selling. Traders were also weighing questions about the outlook for artificial intelligence investment and the effect of higher interest rates on the economy.
+
+Despite the late-year selling, the major averages remained on track to finish 2026 higher. TheS&P 500was up 5.8% for the year, theNasdaqhad gained 4.8% and the Dow was up 2.8% at the time of the report.
+
+Those gains have come under pressure this week. TheDowand S&P 500 were each down more than 2%, while the Nasdaq was heading for a 3% weekly decline.
+
+The U.S. stock market will be closed Friday for New Yearâs Day. Buyers will return next week facing the same questions about oil, interest rates and technology shares that have weighed on the final sessions of 2026.
+
+TheDow Jones Industrial Averageis sharply lower at mid-session Thursday, trading below its 50-day and 200-day moving averages.
+
+The main trend is down according to the daily swing chart. A trade through the main top at 51429.33 will change the main trend to up. Taking out the main bottom at 47513.97 will signal a resumption of the downtrend.
+
+The minor trend changed to down when sellers took out the minor bottom at 49585.40. The change in trend also shifted momentum to the downside.
+
+The long-term retracement zone at 49900.81 to 48757.73 is support. The Dow is trading inside this zone after crossing below the 50% level at 49900.81.
+
+The intermediate retracement zone at 51129.15 to 51982.33 is resistance. The 50-day moving average at 50787.42 and the 200-day moving average at 50941.58 are also resistance.
+
+TheS&P 500 Indexis sharply lower at mid-session Thursday, trading below its 50-day and 200-day moving averages.
+
+The main trend is up according to the daily swing chart. A trade through the recent top at 7436.95 will signal a resumption of the uptrend. A trade through the main bottom at 6885.91 will change the main trend to down.
+
+The minor trend changed to down when sellers took out the minor bottom at 7277.36. The change in trend also shifted momentum to the downside.
+
+The intermediate retracement zone at 7363.59 to 7477.08 is controlling the near-term direction. The index is trading below the 50% level at 7363.59.
+
+The 50-day moving average at 7376.91 and the 200-day moving average at 7404.57 are resistance.
+
+The short-term retracement zone at 7159.81 to 7094.40 is potential support. The long-term retracement zone at 7080.71 to 6900.45 is additional support.
+
+My bias remains to the downside with the main and minor trends down and the Dow trading below the long-term 50% level at 49900.81. The move through 49585.40 strengthened my bearish outlook.
+
+A sustained move below 49900.81 will support my downside bias. The next potential target is the long-term 61.8% level at 48757.73, followed by the main bottom at 47513.97.
+
+A sustained move back above 49900.81 will weaken my downside bias. Recovering the 50-day moving average at 50787.42 and the 200-day moving average at 50941.58 will shift my bias back to the upside.
+
+My bias remains to the downside after the S&P 500 crossed below the intermediate 50% level at 7363.59. Taking out the minor bottom at 7277.36 changed the minor trend to down and strengthened my bearish outlook.
+
+A sustained move below 7277.36 will support my downside bias. The next potential target is the short-term retracement zone at 7159.81 to 7094.40.
+
+A sustained move back above 7277.36 will weaken my downside bias. Recovering the 50% level at 7363.59 and both the 50-day moving average at 7376.91 and the 200-day moving average at 7404.57 will shift my bias back to the upside.
+
+More Information in ourEconomic Calendar.
+
+--------------------------------------------------
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 113
+Articles in last 60 days: 111
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Title : S&P 500 Price Forecast: AI Spending Fears Put 7,500 Support at Risk
-Date  : 2026-11-01
-
-TheS&P 500failed to break above 7,800 and continued to drop last week. This decline was led by the technology stocks as investors are concerned about the heavy investment in AI. However, the energy stocks continue to surge as the escalation of tensions in the Middle East has pushed energy costs higher. But the heavy investment in AI has provided support to the heavy industry. Weak consumption and tighter financial conditions increase uncertainty about the recovery in the S&P 500.
-
-Industrial production of consumer durables is declining as seen in the chart below. The chart shows that industrial production has continued to decline since 2022 and remains in a negative trend.
-
-But manufacturersâ new orders for non-defense capital goods have been surging since September 2025. This may be driven by the boom in AI capital spending.
-
-There is a weakness in consumer related freight which is offset by booming heavy industry fueled by AI capex, defense spending and high energy prices. The volumes in food and beverage are down sharply.
-
-A slowdown in housing sales is a further drag on freight volumes of construction materials, furniture and appliances. The chart below shows that the US pending home sales dropped to 11.3% in September 2026.
-
-But heavy industry is absolutely ripping right now. The massive surge in AI capital spending has not only lifted industrial construction but is also driving major infrastructure buildout to support it. The military defense spending is driven by rising geopolitical tensions after Russiaâs invasion of Ukraine in 2022 and has accelerated due to war with Iran.
-
-Despite the strong consolidation in the S&P 500 during the past three months, the S&P 500 Energy Index has surged higher. The energy index has formed constructive price action.
-
-This constructive price action is seen in the inverted head and shoulders formation, with the head formed in June 2026 and the shoulders formed in April and August 2026. The index broke above the neckline of this pattern and continued to surge higher above the 1,075 level.
-
-The breakout after the constructive price action suggests that the energy stocks may remain strong in the next few weeks and months.
-
-This surge is also supported by crude oil prices.Brent oilhas pushed near the key resistance area of $120. A break above $120 will likely suggest strong rally toward $150. The escalating tensions in the Middle East further support this outlook.
-
-But the strong surge in energy shares is offset by weakness in the technology sector of the S&P 500. The chart below shows that the S&P 500 Information Technology Index has broken below the breakout level of 7,100 and continues to drop lower.
-
-The technology index still remains bullish but is now moving lower in the short term towards key support. The technology index may move towards the 6,000 and 6,500 levels. This means that technology stocks may still face pressure in the short term.
-
-The Chicago Fed Financial Conditions Index has been moving in negative direction since 2023. But the latest rebound from support has pushed the index above the descending trend line.
-
-There has been no new low since January 2026 and the index is now forming bottom after breaking from the descending trend line. This suggests that if the index moves above â0.46, it will suggest tightening of financial conditions.
-
-The chart below shows that U.S. GDP expanded at annualized rate of 3.4% in Q3. This is much higher than the 2.2% increase in Q2 and is above expectations of 3.2%. This positive momentum may come from private domestic investment due to heavy investment in AI.
-
-The S&P 500 dropped on Friday and remains under bearish pressure in the short term after failing to break above the 7,800 level. This pressure is coming from technology stocks which have experienced a strong drop as seen by the S&P 500 Information Technology Index.Nvidia Corp (NVDA)dropped by 4.2% andIntel Corp. (INTC)plunged 28.6%.
-
-But around 82% of the S&P 500 companies that have reported their Q3 results have beaten earnings forecasts. This suggests that investors are becoming more concerned about spending on AI, valuations and future cash returns despite strong earnings.
-
-I think that strong earnings need to come with credible returns on AI spending before they can produce lasting recovery in technology shares.
-
-From a technical perspective, the S&P 500 has formed strong resistance at the 7,800 level and consolidated below this level during past three months. The index has now broken below the 50-day SMA and is approaching the 7,500 level.
-
-This support level is defined by the descending trend line that stretches from the June 2026 highs. A break below the 7,500 level may push the index towards the 200-day SMA at the 7,300 level.
-
-Despite this correction from the key level, the outlook for the S&P 500 still remains bullish. This bullish outlook is seen in the inverted head and shoulders formation in 2025 and then V-shaped recovery pattern in March 2026.
-
-Multiple bullish patterns within the ascending broadening wedge suggest a constructive pattern. The support near 7,300 is also defined by the ascending broadening wedge pattern that stretches from the July 2025 lows. The index must break above the 7,800 level to push towards the 8,000 level.
-
-The short-term consolidation in the S&P 500 is further observed using the chart below. The chart shows that the index has been consolidating between the 7,400 and 7,800 levels during the past few months.
-
-However, the RSI has broken below the midline, which suggests negative trend in the short term. Therefore, a break below the 7,500 level may push the index towards the 7,300 area.
-
-The importance of 7,300 is further observed on another chart. The chart shows that this level is defined by the ascending trend line that stretches from the October 2025 highs. Therefore, a break below 7,300 will likely open the way for further drop towards the 7,000 level.
-
-The U.S. industry is booming, driven by AI capital spending, defense spending and energy supplies. But private consumption is falling as food and beverage freight volumes are down. The housing market is also dropping. The expansion of industrial activity is lifting nominal GDP growth which may remain strong in the short term.
-
-The surge in activity increases the demand for financing, which suggests tightening financial conditions and may push interest rates higher. But the problem is that if consumers start to suffer, they will eventually affect the outlook for top tier as sales decline and credit defaults rise.
-
-I expect that long-term Treasury yields will continue to rise and interest rates may remain high in the short to medium term. This condition may keep the U.S. dollar strong in the short term. This may further create uncertainty for S&P 500. This uncertainty is further driven by the weakness in the technology stocks as investors question the returns on heavy AI spending. But strength in the energy sector and heavy industry offers some support to the index.
-
-I think that technology companies may need to show some clear returns on AI spending which may produce a bottom in stocks and support strong recovery in the S&P 500.
-
-The S&P 500 needs to break above the 7,800 level to open the way for further upside towards the 8,000 level. But the immediate support in S&P 500 remains near 7,500. The next key support is 7,300. A break below 7,300 will open the way for further downside towards the 7,000 area. In my opinion, the direction of the S&P 500 in the short term remains uncertain. The index needs to break one of these levels to find next move.
-
-Read more:Oil and Earnings Risks Test the Path to 55,000
-
---------------------------------------------------
-
-Title : BOJ Interest Rate Forecast: Inflation Keeps Another Hike in Play
-Date  : 2026-11-01
-
-The BOJ kept interest rates at 1.25% but another hike is still possible. Inflation remains high and wages continue to rise. Weak consumer spending may delay the next move. I think that a clear sign of a rate hike could help the recovery in the yen. However, high interest rates in the U.S. may limit the gains.
-
-The Federal Reserve left the interest rates unchanged at 3.75%-4% in October as expected. Kevin Warsh provided no real guidance about interest rates and said that the inflation remains too high. But Governor Lisa Cook and Cleveland Fed President Beth Hammack voted for rate hike despite the upcoming midterm elections.
-
-Fed Chair Kevin Warsh mentioned that politics played no role in the FOMC decision. He also said that the economy is expanding at a strong pace. Despite elevated uncertainty, domestic spending has been strong which is underpinned by strong productivity growth and robust capital investment.
-
-The chart below shows that industrial production of consumer durables has been declining since 2021.
-
-But manufacturersâ new orders for non defense capital goods excluding aircraft have grown since 2025. This is driven by the boom in AI capital spending.
-
-The manufacturersâ new orders for durable goods also show strong industrial outlook.
-
-The boom in U.S. industry is driven by AI capital spending, defense spending and energy supplies. But private consumption remains flat as food and beverage freight volumes are down sharply. The chart below shows that the housing market has also dropped significantly.
-
-The expansion in industrial activity is lifting GDP growth as seen in the chart below.
-
-The increase in activity increases the demand for finance, tightens financial conditions and pushes interest rates up as demand outpaces supply.
-
-The Bank of Japan also kept the policy rate unchanged at 1.25% in October with 8-1 vote. There was only one member who voted for the increase in the interest rate to 1.5%. This suggests that the pressure for tighter policy still remains within the board.
-
-The BOJ also said that underlying inflation now matches the 2% target and retained plans to increase rates further as conditions allow. The bank lifted the fiscal 2027 core inflation forecast to 2.6% from 2.4%. This keeps possibility of another hike by the BOJ open but the bank has made no commitment on timing.
-
-The latest inflation data from Japan also supports this outlook. The chart below shows that core inflation in Tokyo eased to 2.6% in October as compared to 2.7% in September. But it remains above the 1.2% recorded in May 2026.
-
-The service producer price index in Japan increased to 3.7% in September. The chart below shows that the service inflation has remained strong since December 2025. This suggests that inflation remains persistent in the economy.
-
-The labor market also suggests that the BOJ has some room to raise interest rates in future. The chart below shows that the unemployment rate dropped to 2.4% in September 2026 as compared with 2.5% in August 2026.
-
-Meanwhile, the jobs to applicants ratio increased to 1.19 in September. This means that employers reported available jobs of 119 for every 100 applicants.
-
-The cash earnings also remain strong at 3.9%. The purchasing power remains strong which can support spending. But shortages in labor can keep pressure on companies to increase pay. These developments suggest that the likelihood of another hike is high.
-
-But the growth data also suggest measured pace. The chart below shows that the preliminary industrial production increased by 2.2% in September.
-
-But retail sales dropped 0.7% from August which marks the second consecutive monthly decline.
-
-Consumer confidence also dropped to the 35 level in October from 35.4.
-
-Crude oil prices remain strong near the resistance levels. The high cost of energy remains a risk to the purchasing power of households and company profits. These data suggest that the possibility of further hike by the BOJ remains in play.
-
-I think that if expectations for Japanese rate increases relative to Federal Reserve, ECB and Bank of England rise, this could support the yen and weigh on USDJPY, EURJPY and GBPJPY.
-
-From a technical perspective,USDJPYhas been trading within the ascending broadening wedge pattern that stretches from the April 2025 lows. The pair hit a low at the 152.88 level in September and produced strong rebound towards the 159 level.
-
-Now, the pair is consolidating in a tight range between the 159 and 156 levels and is looking for the next direction. A break above 159 may push the pair towards 160, which is the key level for the short-term direction.
-
-But a break below 156 may push the pair towards the long-term support region of 154 to 155. A break below 154 may push the pair toward 152, which is the key support level to decide the direction for the pair in the medium term. A break below 152 may introduce deeper correction towards the 145 area.
-
-The daily chart for USDJPY also shows that the immediate trend in the pair was broken in July 2026 at the 159 level. The pair has now hit the strong support area near the 153 level and produced rebound. However, the pair failed to break above the 200-day SMA and is now consolidating below it to find the next move. A break above 159 will likely push the pair further to the upside.
-
-However, if the pair breaks below 156, it may challenge the 152 level on the downside. The RSI is also consolidating around the midline and shows uncertainty in the short term.
-
-From a technical perspective,EURJPYhas been trading within a bullish trend since the lows of March 2022. The pair started a correction after marking a high in April 2026 and has now reached the strong support region of 173 to 175. A confirmed break below 173 will likely open the way for further drop towards the 166 level.
-
-On the other hand, a strong recovery from the current support region to above the 180 level will open the way for further upside towards the key resistance at 188. A confirmed break above 188 will open the way for strong rally in the pair. EURJPY remains in strong bullish trend as long as the pair holds the ascending trend line in the 173 to 175 region.
-
-The daily chart forGBPJPYshows that the pair formed a low at the strong support level of 207 on 30 September 2026. The pair produced a bullish hammer candle at this support. This bullish hammer candle pushed the pair towards the 50-day SMA, where the pair is now consolidating.
-
-GBPJPY remains above the ascending trend line that stretches from the lows of 8 September 2026. The price is now challenging the 50-day SMA. The RSI also remains above the midline which suggests positive movement in the short term.
-
-A break above 212 may push the pair toward the 200-day SMA at 213. A confirmed break above 213 will likely open the way for further upside towards 217.
-
-Inflation in Japan remains persistent, and wage growth is high. This provides reasons for BOJ to increase interest rates again. But weak retail sales and consumer confidence slow the pace of the increase. In my view, the Japanese Yen may strengthen if the expectation of interest rates in Japan increases relative to the major central banks. Therefore, the outlook depends on how the gap between the interest rates in Japan changes relative to other central banks.
-
-The technical picture remains mixed across yen pairs. A break below 156 in USDJPY may push the pair to the support zone of 154-155 and then 152. But a break above the 160 level in USDJPY may initiate a strong rally in the pair.
-
-On the other hand, a break below 173 in EURJPY may open the way for the pair to 166. But a break above 180 may open the way for further upside toward the 188 level. For GBPJPY, the pair needs to hold the 207 level to maintain bullish outlook in the short term.
-
-Read more:Oil Rally Fuels December Fed Hike Risks
-
---------------------------------------------------
 
 Title : Silver Price Forecast: Tech Sell-Off Raises Risk of a Drop to $45
 Date  : 2026-11-02
