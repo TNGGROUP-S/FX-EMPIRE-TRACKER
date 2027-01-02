@@ -1,6 +1,6 @@
 ======================================================================
 GOLD ANALYST ROUND TABLE — 60 DAY ARCHIVE
-Generated: January 02, 2027 — 05:47
+Generated: January 02, 2027 — 15:14
 Articles from: 2026-11-03 to today
 ======================================================================
 
@@ -16507,7 +16507,7 @@ More Information in ourEconomic Calendar.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ANALYST: MUHAMMAD UMAIR
-Articles in last 60 days: 110
+Articles in last 60 days: 111
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Title : Gold Price Forecast: Prices Slip Ahead of US Midterm Elections
@@ -21417,6 +21417,79 @@ Anthropicâs stock price faces strong resistance at the 2026 high near $161.
 I would expect considerable volatility in Anthropicâs share price as the business continues to grow. Higher margins and continued strong demand for each successive tranche of shares released could push the share price higher. But the rising costs, reduced levels of spend by customers and a lower sales multiple may lead to further declines.
 
 Many of these factors will apply to OpenAI if it comes to market. It has obvious attractions in terms of scale and rate of revenue growth, but also significant losses and a high valuation. Anthropic demonstrates that there is an appetite to pay up for AI businesses, but in 2027 each company will have to demonstrate the ability to translate its growth into value for shareholders.
+
+--------------------------------------------------
+
+Title : S&P 500 and Dow Jones Forecast: Trumpâs Tariffs May Limit Gains in 2027
+Date  : 2027-01-02
+
+TheS&P 500andDow Jones Industrial Averageenter 2027 with strong earnings expectations but face fresh pressure from tariffs and interest rates. The S&P 500 ended 2026 at 7,265.61, while the Dow Jones closed at 49,363.4. The main question for 2027 is whether the growth in profits can offset higher costs and further tightening by theFederal Reserve.
+
+President Trump announced on December 31 that he would raise tariffs on certain Canadian autos and auto parts. The tariff on passenger vehicles will increase to 35% from 25%, and the tariff on a range of core auto parts will increase to 35%. To the extent that the goods are eligible for preferential treatment under the USMCA, the tariff will apply to non-US content only. The effective date of the tariffs will be set out in a notice to be issued by the Department of Commerce, with the tariffs taking effect no later than one week after publication.
+
+Auto and auto-part producers and their suppliers could be adversely affected to some degree in 2027 and could elect to bear the additional cost, pass it on to customers, or alter their sourcing patterns. These alternatives could be negative, either for unit sales volumes or profit margins. A number of companies with significant auto operations are constituents of the S&P 500. Many industrials and other companies in the Dow could also be impacted.
+
+Copper will also be affected. Imports of covered refined copper products have been subject to a 15% tariff since January 1, 2027, with the tariff increasing to 30% from January 1, 2028. The price of copper spiked by over 10% on the news, to over $6 a pound.
+
+Copper is a significant input into many types of electrical and other plant and equipment. It is also used in the electricity supply network and computer servers, so there is a clear link to expenditure on AI. Producers of copper in the US would be expected to receive higher prices as a result, but purchasers of copper and copper products could see reduced profit margins to the extent that they were unable to increase their own selling prices.
+
+With overall US manufacturing production down 0.2% in November and total industrial production down 0.1%, there is little sign of buoyant levels of activity going into the imposition of these additional tariffs. So it may prove difficult for manufacturers generally to increase selling prices sufficiently to offset increased input costs. Hence, profits in the industrial sector will be a key area to watch for the Dow Jones.
+
+There may be an investment boost as well. Under a presidential proclamation issued on December 31, companies with approved plans to expand US production capacity for automobiles and automobile engines could receive reduced tariffs on limited quantities of comparable imports. To qualify, construction or expansion would have to commence no later than December 31, 2027. More core auto parts would have to be sourced from the US. This may translate into additional orders for machinery and construction activity, depending on the amount and timing of any such investments.
+
+For now, the agreement with China reduces the risk of a further ratcheting up of trade tensions. Chinaâs Ministry of Commerce stated on December 24 that both countries had agreed to extend their current trade arrangements through July 10, 2027, with implementing notices to be issued. That should be helpful in making business decisions, but it only pushes out to mid-year one area of uncertainty facing US exporters and others doing business with China.
+
+Higher oil prices are another area of potential cost increases in 2027. As of year-end,WTI oilwas quoted at $80.87 andBrent oilat $90.33, which are over 40% higher than the opening price of 2026. Continued high levels of oil prices would add to shipping and other costs of doing business in 2027 and impact the purchasing power of consumers. Renewed US-Israeli strikes on Iran on January 2 add to concerns about regional energy supplies. Further escalation could disrupt shipments of oil and increase inflation pressure in 2027.
+
+Inflation remains the main link between higher costs and stock valuations. The chart below shows that the headline PCE inflation was at 3.8% in November and core inflation at 3.4%. This suggests that inflation remains well above the Fedâs 2% goal. The sustained increase in tariff and energy costs could slow progress in 2027.
+
+Themeeting minutesreleased on December 30 showed that almost all participants expected further increases would likely be appropriate under their baseline outlooks. The market expects further hikes in early 2027 as discussed in previous analysis.
+
+Moreover, the elevated yields increase competition from bonds and reduce the present value of future profits. That can pressure growth shares in the S&P 500. The expensive borrowing also raises the hurdle for industrial expansion, which matters for the Dow.
+
+Economic growth provides a cushion. The chart below shows that the real GDP growth accelerated to the annualized rate of 4.3% in Q3, from 2.2% in Q2.
+
+Real final sales to private domestic purchasers increased by 5.5% at an annualized rate. This measure combines consumer spending and private fixed investment. This points to strong domestic demand. This demand would support sales in 2027, but it could also give the Fed room to raise rates.
+
+ â
+
+Real consumer spending increased 0.3% in November after falling 0.1% in October. Real disposable income also increased 0.3%. The growth in income helps support spending without relying entirely on borrowing or savings. This offers support for consumer businesses in both indexes. The risk is that higher prices and financing costs gradually weaken that demand.
+
+The labor data give a mixed signal. The weak hiring could eventually slow spending, but one soft payroll report does not establish a broad downturn. The next employment report is due on January 8, which will provide an early test of the 2027 outlook.
+
+The chart below shows that the real investment in computers and peripheral equipment rose about 15.9% from the second quarter to the third. Its annual-rate level increased from $364.2 billion to $422.1 billion in chained 2017 dollars. It points to robust levels of demand for IT hardware. The question for 2027 is whether these outlays will translate into sufficient growth to warrant additional investment.
+
+The expectations of earnings leave room for gains, but they also create a clear test.FactSetestimates projected S&P 500 earnings growth of 16.4% in 2027 and revenue growth of 9.9%. Excluding Nvidia and Micron, expected S&P 500 earnings growth for 2027 would be 9.5%. Disappointment in AI demand or a rise in costs faster than sales may impact the forecasts.
+
+From a technical perspective, the S&P 500 remains in a strong bullish trend in the long term. The monthly chart below shows that the S&P 500 has been trading within a bullish trend since the lows in 2009.
+
+The correction in the S&P 500 after October 2026 has hit strong support at the 20-month SMA near the 6,800-6,900 area. After hitting this support, the index rebounded and closed December 2026 at the 7,265.61 level.
+
+If the S&P 500 breaks below 6,800 in 2027, it may open the way for deeper correction towards the 6,000-6,200 area, which has been a key area on a long-term basis. After hitting this support, the S&P 500 may initiate another rally towards the record highs.
+
+The chart shows that several major corrections in the S&P 500 have been followed by strong rallies. The 50-month SMA provides a long-term reference for potential support, but sell-offs can extend below it.
+
+For example, the low formed in October 2011 was right at the 50-month SMA. Then, the low in February 2016 was formed at 1,810.10 at the 50-month SMA. The low of 2,346.58 in December 2018 was again at the 50-month SMA. Then the index again produced a low during the COVID-19 crisis and triggered a strong rally.
+
+The 50-month SMA has been providing long-term support for the index. If the index continues to drop towards the 6,000-6,200 area, the 50-month SMA may approach this zone within the first half of 2027.
+
+The daily chart for the S&P 500 shows that the index failed to break above the key resistance at 7,500 and continues to drop below the 200-day SMA. The double bottom pattern above 6,900 will fail if the index continues to drop below the 6,900 level. But a confirmed break above 7,500 may open the way for another rally towards the 7,800 area. Overall, the price action remains constructive in the short term. The S&P 500 must hold 6,900 in the short term to avoid a deeper correction towards the 6,000-6,200 region.
+
+Another chart for the S&P 500 shows that the 50-day and 200-day SMAs are now intersecting at resistance between the 7,400 and 7,500 levels. A confirmed break above this resistance area may push the index higher. But a break below 6,800 will suggest a deeper correction.
+
+The weekly chart for the Dow Jones shows that the index has been trading within the ascending broadening wedge pattern since January 2024. The index produced a high in August 2026 near the 55,000 level and triggered a strong drop towards the 47,500 level. A confirmed break below 47,500 will suggest another drop towards the 45,000 area.
+
+The weekly chart shows that the last week of December 2026 was negative. The index lost 2.25% in the final trading week of 2026 to close the year below the 50,000 level. This suggests that the index may face further downside in early 2027 before the next strong movement in the index. The long-term support in the Dow Jones remains at the 45,000 level. A break below 45,000 will open the way for a further drop towards the 38,500 area.
+
+But the formation of an inverted head and shoulders pattern from the last quarter of 2021 to the last quarter of 2023 suggests bullish price action above the 30,000 level in the long term.
+
+The daily chart for the Dow Jones also shows a rejection in the index near the 50-day SMA. The index failed to break above the key resistance in the 51,400 area. The rounding top formation suggests that the index faces pressure in the short term. The index may continue to drop lower in early 2027 to find the next bottom.
+
+The S&P 500 and Dow Jones could face an uneven start to 2027. The high tariffs and energy costs could squeeze profit margins, while further Fed rate hikes could weigh on stock valuations. Strong consumer spending and earnings growth offer support. However, companies will need to keep sales growing and control costs to support the recovery.
+
+The technical outlook also calls for caution. The S&P 500 needs to stay above the support zone of 6,800-6,900. On the other hand, 47,500 remains a key level for the Dow Jones. A break below these areas could trigger a deeper decline in these indices. But a recovery above 7,500 in the S&P 500 and 51,400 in the Dow would improve the outlook in the short term and strengthen the case for another rally.
+
+Read more:AI Rally in Nasdaq Faces US-China Trade Risks in 2027
 
 --------------------------------------------------
 
